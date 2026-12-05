@@ -58,7 +58,23 @@ var PTXT = {gratis:'Gratis', confirmar:'Precio sin confirmar', pago:'Paga'};
 function pill(e){
   return '<span class="pill ' + (PCLS[e.precio] || 'p-confirmar') + '">' + esc(e.pill || PTXT[e.precio] || 'Precio sin confirmar') + '</span>';
 }
-function estadoPill(e){ return enCurso(e) ? '<span class="pill now">En curso</span>' : ''; }
+function estadoPill(e){ return enCurso(e) ? '<span class="pill now"><span class="live" aria-hidden="true"></span>En curso</span>' : ''; }
+/* Hoja de calendario: número del día y mes abreviado, la firma visual de la app. */
+function hoja(s){
+  var d = D(s), mes = d.toLocaleDateString('es-AR', {month:'short'}).replace('.', '');
+  return '<span class="hoja" aria-hidden="true"><b>' + d.getDate() + '</b><i>' + esc(mes) + '</i></span>';
+}
+function rotuloDia(s){
+  var h = iso(hoy()), m = iso(addDays(hoy(), 1));
+  var dia = fmt(s, {weekday:'long'});
+  var extra = s === h ? 'Hoy' : s === m ? 'Mañana' : '';
+  return '<h2><span class="sr-only">' + esc(fmtDia(s)) + '</span><span aria-hidden="true">' + esc(dia) + '</span></h2>' +
+    (extra ? '<span class="cuando-rel">' + extra + '</span>' : '');
+}
+var ICO = {
+  izq: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>',
+  der: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>'
+};
 
 function pasa(e){
   if(filtro === 'gratis' && e.precio !== 'gratis') return false;
@@ -108,7 +124,7 @@ function renderLista(){
     var g = diaGrupo(e);
     if(g !== last){
       last = g;
-      h += '<div class="day"><h2>' + esc(fmtDia(g)) + '</h2></div><div class="list">';
+      h += '<div class="day">' + hoja(g) + rotuloDia(g) + '</div><div class="list">';
     }
     h += '<a class="ev" href="#evento-' + encodeURIComponent(e.id) + '" data-go>' +
       '<div class="t">' + esc(e.t) + '</div>' +
@@ -175,7 +191,7 @@ function navList(e){ return VISIBLES.indexOf(e) > -1 ? VISIBLES : EVENTOS; }
 
 function renderDetalle(e){
   var list = navList(e), idx = list.indexOf(e);
-  var h = '<button type="button" class="back" id="back">← Todos los eventos</button>';
+  var h = '<button type="button" class="back" id="back">' + ICO.izq + 'Todos los eventos</button>';
   h += '<span class="tag">' + esc(e.zona) + ' · ' + esc(e.cat) + '</span><h1>' + esc(e.t) + '</h1>';
   h += '<div class="pills">' + pill(e) + estadoPill(e) + '</div>';
 
@@ -205,8 +221,8 @@ function renderDetalle(e){
       return '<li>' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + name + '</a>' : name) + '</li>';
     }).join('') + '</ul>';
   }
-  h += '<div class="nav"><button type="button" id="prev"' + (idx <= 0 ? ' disabled' : '') + '>← Anterior</button>' +
-    '<button type="button" id="next"' + (idx >= list.length-1 ? ' disabled' : '') + '>Siguiente →</button></div>';
+  h += '<div class="nav"><button type="button" id="prev"' + (idx <= 0 ? ' disabled' : '') + '>' + ICO.izq + 'Anterior</button>' +
+    '<button type="button" id="next"' + (idx >= list.length-1 ? ' disabled' : '') + '>Siguiente' + ICO.der + '</button></div>';
   elDet.innerHTML = h;
   document.title = e.t + ' · Eventos';
 }
