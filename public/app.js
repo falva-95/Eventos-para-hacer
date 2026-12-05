@@ -58,9 +58,10 @@ function diaLargo(s){ return cap(fmt(s, {weekday:'long', day:'numeric', month:'l
 function diaCorto(s){ var d = D(s); return DOW[d.getDay()] + ' ' + d.getDate(); }
 function diaMes(s){ var d = D(s); return d.getDate() + ' ' + MES[d.getMonth()]; }
 
-/* Feriados nacionales dentro del rango que cubre la app (mes-día). */
-var FERIADOS = {'12-07':1, '12-08':1, '12-25':1, '01-01':1};
-function esFeriado(s){ return !!FERIADOS[s.slice(5)]; }
+/* Feriados fijos de diciembre y enero (mes-día) y días puntuales por fecha completa. */
+var FERIADOS = {'12-08':'Feriado', '12-25':'Feriado', '01-01':'Feriado'};
+var DIAS_ESPECIALES = {'2026-12-07':'No laborable'};
+function rotuloEspecial(s){ return DIAS_ESPECIALES[s] || FERIADOS[s.slice(5)] || ''; }
 
 /* ---------- categorías ---------- */
 var GRUPOS = [
@@ -254,7 +255,7 @@ function htmlDia(d){
   var r = delDia(d), h = iso(hoy()), m = iso(addDays(hoy(), 1));
   var rel = [];
   if(d === h) rel.push('Hoy'); else if(d === m) rel.push('Mañana');
-  if(esFeriado(d)) rel.push('Feriado');
+  if(rotuloEspecial(d)) rel.push(rotuloEspecial(d));
   var n = r.agenda.length;
   var html = '<div class="day-head"><h2>' + esc(diaLargo(d)) + '</h2>' +
     (rel.length ? '<span class="rel">' + rel.join(' · ') + '</span>' : '') +

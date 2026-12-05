@@ -179,6 +179,7 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
 .p-gratis{color:var(--ok);font-weight:600}
 .p-pago{color:var(--ink);font-weight:600}
 .p-confirmar{color:var(--muted)}
+.hasta{white-space:nowrap}
 .hasta::before{content:" · "}
 @media (hover:hover) and (pointer:fine){
   .row,.row-c{transition:transform 140ms var(--ease-out),background-color 160ms ease}
