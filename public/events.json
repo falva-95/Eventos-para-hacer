@@ -107,6 +107,35 @@
    ]
   },
   {
+   "id": "daniel-caesar-obras",
+   "t": "Daniel Caesar en el Estadio Obras",
+   "zona": "CABA",
+   "barrio": "Núñez",
+   "lugarCorto": "Estadio Obras, Núñez",
+   "cat": "Recital",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, 19 h",
+   "lugar": "Estadio Obras Sanitarias",
+   "dir": "Av. del Libertador 7395, Núñez",
+   "precio": "pago",
+   "precioTxt": "Entradas en AllAccess; precio a confirmar.",
+   "res": "El cantante canadiense de R&B, en una sala mediana y no en un estadio.",
+   "desc": "Daniel Caesar toca en Buenos Aires en el Estadio Obras. Es la única fecha en la ciudad que lista Indie Hoy.",
+   "prog": [],
+   "nota": "Al cierre de la nota, Indie Hoy decía entradas próximamente; verificar disponibilidad en AllAccess.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/daniel-caesar-en-argentina/",
+     "Indie Hoy, agenda"
+    ],
+    [
+     "https://www.riotimesonline.com/what-to-do-in-buenos-aires-in-december-2026/",
+     "The Rio Times, diciembre 2026"
+    ]
+   ]
+  },
+  {
    "id": "el-felix-salon-quinta-trabucco",
    "t": "El Félix: 56.º Salón de Artes Visuales",
    "zona": "Zona norte",
@@ -283,6 +312,31 @@
     [
      "https://www.vicentelopez.gov.ar/cultura/evento/nosferatu-el-vampiro/",
      "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "id": "kaloian-santos-cuerda-mecanica",
+   "t": "Kaloian Santos: muestra de fotografía en Cuerda Mecánica",
+   "zona": "CABA",
+   "barrio": "Villa Urquiza",
+   "lugarCorto": "Cuerda Mecánica, Villa Urquiza",
+   "cat": "Muestras",
+   "ini": "2026-12-05",
+   "fin": "2026-12-31",
+   "cuando": "Hasta fin de año, en el horario del centro cultural (horario a confirmar)",
+   "lugar": "Cuerda Mecánica",
+   "dir": "Juramento 4686, Villa Urquiza",
+   "precio": "confirmar",
+   "precioTxt": "Sin precio publicado; confirmar con el espacio.",
+   "res": "Excusa para conocer un centro cultural independiente de Villa Urquiza.",
+   "desc": "Exposición de fotografía de Kaloian Santos, inaugurada en el Festival C y abierta hasta fin de año en Cuerda Mecánica.",
+   "prog": [],
+   "nota": "La nota no da horarios de visita: consultar al espacio antes de ir.",
+   "fuentes": [
+    [
+     "https://perfil.com/arte-cultura/festival-c-vuelve-a-villa-urquiza-con-moreno-veloso-juan-quintero-y-musica-en-vivo-gratis-amcdr4e8ZM7w",
+     "Perfil, 10/11/2026"
     ]
    ]
   },
@@ -948,6 +1002,32 @@
    ]
   },
   {
+   "id": "blind-cata-perfumeria",
+   "t": "BLIND: cata de perfumes con café y pastelería japonesa",
+   "zona": "CABA",
+   "barrio": "Chacarita",
+   "lugarCorto": "BLIND Lab, Fraga 316",
+   "cat": "Cata",
+   "ini": "2026-12-06",
+   "fin": "2027-01-04",
+   "cuando": "Desde el domingo 6 de diciembre; turnos a las 14, 15:30 y 17 h",
+   "lugar": "BLIND Lab, fragancias de autor y café de especialidad",
+   "dir": "Fraga 316, CABA",
+   "precio": "pago",
+   "pill": "$66.500",
+   "precioTxt": "Entrada general $66.500 en Fever.",
+   "res": "Una cata distinta: perfumes de autor maridados con café y pastelería japonesa, en grupo chico.",
+   "desc": "Cata guiada de perfumería de 90 minutos: rueda olfativa, familias, notas y acordes, y las materias primas de dos fragancias propias. Cierra con un maridaje de pastelería japonesa y café de especialidad. Grupos reducidos.",
+   "prog": [],
+   "nota": "Fever lo publica del 6 de diciembre al 30 de mayo; los días disponibles se ven en el selector. El barrio es aproximado por la dirección.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/309632/en",
+     "Fever, BLIND Sensory Experience"
+    ]
+   ]
+  },
+  {
    "zona": "CABA",
    "prog": [],
    "nota": "",
@@ -1586,6 +1666,33 @@
    "dir": "Cnel. Niceto Vega 5510, Palermo"
   },
   {
+   "id": "nave-timbrica-vivero",
+   "t": "La Nave Tímbrica en Vivero Bar",
+   "zona": "Zona norte",
+   "barrio": "San Isidro",
+   "muni": "San Isidro",
+   "lugarCorto": "Vivero Bar, Bajo de San Isidro",
+   "cat": "Música",
+   "ini": "2026-12-09",
+   "fin": "2026-12-09",
+   "cuando": "Miércoles 9 de diciembre, horario a confirmar",
+   "lugar": "Vivero Bar (primer piso)",
+   "dir": "Primera Junta 1094, primer piso, Bajo de San Isidro",
+   "precio": "pago",
+   "pill": "$20.000",
+   "precioTxt": "Entrada desde $20.000 en Fever.",
+   "res": "Plan corto de música en vivo en un bar chico del Bajo de San Isidro.",
+   "desc": "Show en vivo en Vivero, bar de música del Bajo de San Isidro que programa de miércoles a sábado. La fecha aparece en la cartelera de Vivero en Fever con entradas desde $20.000.",
+   "prog": [],
+   "nota": "El listado no muestra la hora; los otros shows de Vivero en Fever empiezan a las 21 o 21:30. Fever no muestra el año, pero lista solo fechas próximas.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/859852",
+     "Fever, Vivero Bar"
+    ]
+   ]
+  },
+  {
    "id": "lagos-vorterix-2026",
    "t": "Lagos en Teatro Vorterix",
    "zona": "CABA",
@@ -2034,6 +2141,33 @@
    "barrio": "Martínez"
   },
   {
+   "id": "the-police-station-vivero",
+   "t": "The Police Station en Vivero Bar",
+   "zona": "Zona norte",
+   "barrio": "San Isidro",
+   "muni": "San Isidro",
+   "lugarCorto": "Vivero Bar, Bajo de San Isidro",
+   "cat": "Música",
+   "ini": "2026-12-11",
+   "fin": "2026-12-11",
+   "cuando": "Viernes 11 de diciembre, horario a confirmar",
+   "lugar": "Vivero Bar (primer piso)",
+   "dir": "Primera Junta 1094, primer piso, Bajo de San Isidro",
+   "precio": "pago",
+   "pill": "$20.000",
+   "precioTxt": "Entrada desde $20.000 en Fever.",
+   "res": "Plan corto de música en vivo en un bar chico del Bajo de San Isidro.",
+   "desc": "Show en vivo en Vivero, bar de música del Bajo de San Isidro que programa de miércoles a sábado. La fecha aparece en la cartelera de Vivero en Fever con entradas desde $20.000.",
+   "prog": [],
+   "nota": "El listado no muestra la hora; los otros shows de Vivero en Fever empiezan a las 21 o 21:30. Fever no muestra el año, pero lista solo fechas próximas.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/859852",
+     "Fever, Vivero Bar"
+    ]
+   ]
+  },
+  {
    "id": "camerata-tempo-primo",
    "t": "Camerata Tempo Primo",
    "zona": "Zona norte",
@@ -2175,6 +2309,32 @@
    "barrio": "Martínez"
   },
   {
+   "id": "gran-premio-carlos-pellegrini-2026",
+   "t": "Gran Premio Internacional Carlos Pellegrini",
+   "zona": "Zona norte",
+   "barrio": "San Isidro",
+   "muni": "San Isidro",
+   "lugarCorto": "Hipódromo de San Isidro",
+   "cat": "Deporte",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, de 11 a 21:30",
+   "lugar": "Hipódromo de San Isidro",
+   "dir": "Av. Márquez 800, San Isidro",
+   "precio": "confirmar",
+   "precioTxt": "Entradas y lugares preferenciales en Eventbrite; precio a confirmar.",
+   "res": "La carrera más importante del turf sudamericano: un día de verano largo en el hipódromo.",
+   "desc": "Nueva edición del Gran Premio Carlos Pellegrini, con cuatro carreras internacionales de primer nivel y actividades durante toda la jornada.",
+   "prog": [],
+   "nota": "La ficha no muestra precios ni qué incluye cada ubicación.",
+   "fuentes": [
+    [
+     "https://www.eventbrite.com.ar/e/gran-premio-internacional-carlos-pellegrini-2026-tickets-2004966953129",
+     "Eventbrite, Hipódromo de San Isidro"
+    ]
+   ]
+  },
+  {
    "id": "grand-market-open-navidad-pilar",
    "t": "Grand Market Open: mercado de Navidad con bandas",
    "zona": "Zona norte",
@@ -2245,6 +2405,33 @@
    ]
   },
   {
+   "id": "dientes-de-manuel-vivero",
+   "t": "Los Dientes de Manuel en Vivero Bar",
+   "zona": "Zona norte",
+   "barrio": "San Isidro",
+   "muni": "San Isidro",
+   "lugarCorto": "Vivero Bar, Bajo de San Isidro",
+   "cat": "Música",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, horario a confirmar",
+   "lugar": "Vivero Bar (primer piso)",
+   "dir": "Primera Junta 1094, primer piso, Bajo de San Isidro",
+   "precio": "pago",
+   "pill": "$20.000",
+   "precioTxt": "Entrada desde $20.000 en Fever.",
+   "res": "Plan corto de música en vivo en un bar chico del Bajo de San Isidro.",
+   "desc": "Show en vivo en Vivero, bar de música del Bajo de San Isidro que programa de miércoles a sábado. La fecha aparece en la cartelera de Vivero en Fever con entradas desde $20.000.",
+   "prog": [],
+   "nota": "El listado no muestra la hora; los otros shows de Vivero en Fever empiezan a las 21 o 21:30. Fever no muestra el año, pero lista solo fechas próximas.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/859852",
+     "Fever, Vivero Bar"
+    ]
+   ]
+  },
+  {
    "zona": "CABA",
    "prog": [],
    "nota": "",
@@ -2269,6 +2456,31 @@
    "lugarCorto": "Niceto Club, Palermo",
    "lugar": "Niceto Club",
    "dir": "Cnel. Niceto Vega 5510, Palermo"
+  },
+  {
+   "id": "recoveco-tango-samba-inmersiva",
+   "t": "Orígenes del tango y el samba: experiencia en un estudio de grabación",
+   "zona": "CABA",
+   "barrio": "San Nicolás",
+   "lugarCorto": "Recoveco Records, San Nicolás",
+   "cat": "Alternativo",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, 18 h",
+   "lugar": "Recoveco Records",
+   "dir": "Recoveco Records, San Nicolás (dirección en la entrada)",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en Eventbrite; precio a confirmar.",
+   "res": "Música en vivo dentro de un estudio de grabación, un formato poco común.",
+   "desc": "Experiencia inmersiva sobre los orígenes del tango y el samba dentro de un estudio de grabación.",
+   "prog": [],
+   "nota": "Solo se vio el listado de Eventbrite: confirmar precio, dirección y detalles en la ficha.",
+   "fuentes": [
+    [
+     "https://www.eventbrite.com.ar/e/origenes-del-tango-y-el-samba-experiencia-inmersiva-estudio-de-grabacion-tickets-1316470772519",
+     "Eventbrite"
+    ]
+   ]
   },
   {
    "id": "rochi-igarzabal-boleros-trabucco",
@@ -2452,6 +2664,31 @@
    "dir": "Cnel. Niceto Vega 5510, Palermo"
   },
   {
+   "id": "milonga-cc25-dic13",
+   "t": "La Milonga del CC25",
+   "zona": "CABA",
+   "barrio": "Villa Urquiza",
+   "lugarCorto": "CC 25 de Mayo, Villa Urquiza",
+   "cat": "Baile",
+   "ini": "2026-12-13",
+   "fin": "2026-12-13",
+   "cuando": "Domingo 13 de diciembre, 13 h",
+   "lugar": "Centro Cultural 25 de Mayo, Sala Redonda",
+   "dir": "Av. Triunvirato 4444, Villa Urquiza",
+   "precio": "gratis",
+   "precioTxt": "Gratis con reserva; cupo de 100 lugares.",
+   "res": "Milonga de barrio en una sala histórica, gratis y con cupo chico.",
+   "desc": "Milonga semanal de los domingos en la Sala Redonda del Centro Cultural 25 de Mayo.",
+   "prog": [],
+   "nota": "La agenda indica 13 h; confirmar horario y reservar.",
+   "fuentes": [
+    [
+     "https://bushdrum.com/ba/event/162528/la-milonga-del-cc25?lang=en",
+     "Bushdrum, Centro Cultural 25 de Mayo"
+    ]
+   ]
+  },
+  {
    "id": "jazz-room-nueva-orleans-dic13",
    "t": "The Jazz Room: viaje a Nueva Orleans",
    "zona": "CABA",
@@ -2555,6 +2792,33 @@
     [
      "https://www.vicentelopez.gov.ar/cultura/evento/juego-vivo-leones/",
      "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "id": "luis-salinas-vivero-san-isidro",
+   "t": "Luis Salinas en Vivero Bar",
+   "zona": "Zona norte",
+   "barrio": "San Isidro",
+   "muni": "San Isidro",
+   "lugarCorto": "Vivero Bar, Bajo de San Isidro",
+   "cat": "Música",
+   "ini": "2026-12-16",
+   "fin": "2026-12-16",
+   "cuando": "Miércoles 16 de diciembre, 21:30",
+   "lugar": "Vivero Bar (primer piso)",
+   "dir": "Primera Junta 1094, primer piso, Bajo de San Isidro",
+   "precio": "pago",
+   "pill": "$35.000",
+   "precioTxt": "Preventa 1: $35.000 (mesa, pista o barra); preventa 2 de mesa a $40.000. En Fever.",
+   "res": "Uno de los grandes guitarristas argentinos, en formato íntimo y a diez minutos de casa.",
+   "desc": "Luis Salinas toca una noche íntima en Vivero, un bar de música en vivo del Bajo de San Isidro, mezclando folclore, tango y jazz contemporáneo. El show dura unas dos horas y media.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://feverup.com/m/859852",
+     "Fever, Vivero Bar"
     ]
    ]
   },
@@ -2838,6 +3102,33 @@
     [
      "https://buenosaires.gob.ar/descubrir/concierto-de-navidad",
      "Buenos Aires Ciudad, agenda"
+    ]
+   ]
+  },
+  {
+   "id": "del-norte-big-band-vivero",
+   "t": "Del Norte Big Band en Vivero Bar",
+   "zona": "Zona norte",
+   "barrio": "San Isidro",
+   "muni": "San Isidro",
+   "lugarCorto": "Vivero Bar, Bajo de San Isidro",
+   "cat": "Música",
+   "ini": "2026-12-18",
+   "fin": "2026-12-18",
+   "cuando": "Viernes 18 de diciembre, 21 h",
+   "lugar": "Vivero Bar (primer piso)",
+   "dir": "Primera Junta 1094, primer piso, Bajo de San Isidro",
+   "precio": "pago",
+   "pill": "$20.000",
+   "precioTxt": "Entrada $20.000 (mesa, pista o barra). En Fever.",
+   "res": "Big band de jazz, del swing clásico al jazz moderno, para un viernes con amigos.",
+   "desc": "Orquesta independiente de jazz en formato big band, con repertorio que va del swing al jazz moderno, música latinoamericana y temas propios. Tocó en Bebop Club, el Festival de Jazz de San Isidro y el Teatro Niní Marshall.",
+   "prog": [],
+   "nota": "La ficha dice 21 h pero el selector de horarios muestra 21:30: confirmar.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/859855",
+     "Fever, Vivero Bar"
     ]
    ]
   },
@@ -3412,6 +3703,31 @@
    ]
   },
   {
+   "id": "baglietto-vitale-auditorio-belgrano",
+   "t": "Baglietto y Vitale: Bodas de Coral",
+   "zona": "CABA",
+   "barrio": "Belgrano",
+   "lugarCorto": "Auditorio de Belgrano",
+   "cat": "Recital",
+   "ini": "2026-12-26",
+   "fin": "2026-12-26",
+   "cuando": "Sábado 26 de diciembre, 21 h",
+   "lugar": "Auditorio de Belgrano",
+   "dir": "Virrey Loreto 2348, Belgrano",
+   "precio": "pago",
+   "precioTxt": "Entradas en Ticketek y en la boletería del teatro; precio a confirmar.",
+   "res": "Cierre de gira de un dúo clásico, en una sala de tamaño justo en Belgrano.",
+   "desc": "Juan Carlos Baglietto y Lito Vitale cierran la gira de Bodas de Coral, el disco por sus 35 años juntos, con banda en vivo y puesta especial. Incluye una versión nueva de Yo soy aquel, de Raphael.",
+   "prog": [],
+   "nota": "Precio sin publicar en la nota.",
+   "fuentes": [
+    [
+     "https://mercado.com.ar/rincon-cultural/baglietto-y-vitale-cierran-el-ano-con-bodas-de-coral-en-el-auditorio-de-belgrano",
+     "Mercado, nota del 27/11/2026"
+    ]
+   ]
+  },
+  {
    "zona": "CABA",
    "prog": [],
    "nota": "",
@@ -3437,6 +3753,33 @@
    ]
   },
   {
+   "id": "helena-cullen-vivero-san-isidro",
+   "t": "Helena Cullen: La belleza de ser aprendiz",
+   "zona": "Zona norte",
+   "barrio": "San Isidro",
+   "muni": "San Isidro",
+   "lugarCorto": "Vivero Bar, Bajo de San Isidro",
+   "cat": "Música",
+   "ini": "2026-12-26",
+   "fin": "2026-12-26",
+   "cuando": "Sábado 26 de diciembre, 21:30",
+   "lugar": "Vivero Bar (primer piso)",
+   "dir": "Primera Junta 1094, primer piso, Bajo de San Isidro",
+   "precio": "pago",
+   "pill": "$30.000",
+   "precioTxt": "Entrada $30.000 más $4.500 de cargo (mesa, pista o barra). En Fever.",
+   "res": "Una fiesta musical para despedir el año entre Navidad y Año Nuevo, en un lugar chico.",
+   "desc": "Helena Cullen presenta La belleza de ser aprendiz en Vivero, pensado como una fiesta para cerrar 2026 y recibir 2027. La acompañan Broder Bastos, Diego Alejandro, Abel Rogantini y Martín Cecconi. Dura unas dos horas.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://feverup.com/m/859856",
+     "Fever, Vivero Bar"
+    ]
+   ]
+  },
+  {
    "zona": "CABA",
    "prog": [],
    "nota": "La agenda indica domingos de diciembre; confirmar cada fecha en la web.",
@@ -3458,6 +3801,31 @@
     [
      "https://malba.org.ar/en",
      "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "id": "black-monday-stand-up",
+   "t": "Black Monday, stand up",
+   "zona": "CABA",
+   "barrio": "Villa Crespo",
+   "lugarCorto": "Aguirre 700, Villa Crespo",
+   "cat": "Humor",
+   "ini": "2026-12-28",
+   "fin": "2026-12-28",
+   "cuando": "Lunes 28 de diciembre, 20:30",
+   "lugar": "Sala de stand up en Aguirre 700",
+   "dir": "Aguirre 700, CABA",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en Eventbrite; precio a confirmar.",
+   "res": "Stand up en sala chica para el lunes muerto entre Navidad y Año Nuevo.",
+   "desc": "Función de stand up de los lunes, con más de un horario esa noche.",
+   "prog": [],
+   "nota": "Solo se vio el listado de Eventbrite: confirmar elenco, precio y segundo horario.",
+   "fuentes": [
+    [
+     "https://www.eventbrite.com.ar/e/black-monday-stand-up-tickets-1981813145467",
+     "Eventbrite"
     ]
    ]
   },
