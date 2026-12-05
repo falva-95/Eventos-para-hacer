@@ -1505,6 +1505,31 @@
    "barrio": "Villa Adelina"
   },
   {
+   "id": "croque-madame-te-navidad",
+   "t": "Té navideño en el Palacio Paz",
+   "zona": "CABA",
+   "barrio": "Retiro",
+   "lugarCorto": "Croque Madame, Retiro",
+   "cat": "Gastronomía",
+   "ini": "2026-12-08",
+   "fin": "2026-12-27",
+   "cuando": "Del martes 8 al domingo 27 de diciembre",
+   "lugar": "Croque Madame, Palacio Paz",
+   "dir": "Av. Santa Fe 750, Retiro",
+   "precio": "confirmar",
+   "precioTxt": "Precio a consultar. Reservas por Woki.",
+   "res": "Té de tarde con scones y macarons en el jardín de un palacio.",
+   "desc": "Edición navideña del Té Premium con sándwiches, brioches, cookies de jengibre, scones y macarons. Se sirve en el jardín de planta baja o en el salón del segundo piso.",
+   "prog": [],
+   "nota": "No encontré precio ni horario.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
    "id": "despabilate-amor-35mm-york",
    "t": "Despabilate amor, en 35 mm",
    "zona": "Zona norte",
@@ -2677,6 +2702,31 @@
    "barrio": "Palermo"
   },
   {
+   "id": "paseo-navidad-plaza-sicilia",
+   "t": "Paseo de Navidad en Plaza Sicilia",
+   "zona": "CABA",
+   "barrio": "Palermo",
+   "lugarCorto": "Plaza Sicilia, Palermo",
+   "cat": "Navidad",
+   "ini": "2026-12-17",
+   "fin": "2026-12-20",
+   "cuando": "Del jueves 17 al domingo 20 de diciembre",
+   "lugar": "Plaza Sicilia",
+   "dir": "Plaza Sicilia, Av. del Libertador y Av. Sarmiento, Palermo",
+   "precio": "confirmar",
+   "precioTxt": "Sin precio en la fuente.",
+   "res": "Cuatro días de propuesta navideña al aire libre en los bosques de Palermo.",
+   "desc": "La agenda oficial de la Ciudad anota un Paseo de Navidad en Plaza Sicilia del 17 al 20 de diciembre. No detalla las propuestas ni los horarios.",
+   "prog": [],
+   "nota": "No encontré horarios ni propuestas. La página no imprime el año.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/diciembre",
+     "Descubrir BA, diciembre"
+    ]
+   ]
+  },
+  {
    "zona": "CABA",
    "prog": [],
    "nota": "",
@@ -3208,6 +3258,160 @@
    "barrio": "Martínez"
   },
   {
+   "id": "somos-asado-nochebuena",
+   "t": "Nochebuena a leña en Somos Asado",
+   "zona": "CABA",
+   "barrio": "Villa Crespo",
+   "lugarCorto": "Somos Asado, Villa Crespo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-24",
+   "fin": "2026-12-24",
+   "cuando": "Jueves 24 de diciembre, 20 h",
+   "lugar": "Somos Asado",
+   "dir": "Scalabrini Ortiz 651, Villa Crespo",
+   "precio": "pago",
+   "pill": "USD 200",
+   "precioTxt": "USD 200 por persona, con seña por WhatsApp.",
+   "res": "Nochebuena con fuego y horno de barro en el patio de una vieja fábrica.",
+   "desc": "Cóctel de bienvenida, raciones, asado de costilla orgánico de pastura y mesa dulce con brindis. Incluye vino, agua, gaseosas, café y té. Va de 20 a 1 h.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "roux-nochebuena",
+   "t": "Nochebuena de pasos en Roux",
+   "zona": "CABA",
+   "barrio": "Recoleta",
+   "lugarCorto": "Roux, Recoleta",
+   "cat": "Gastronomía",
+   "ini": "2026-12-24",
+   "fin": "2026-12-24",
+   "cuando": "Jueves 24 de diciembre",
+   "lugar": "Roux",
+   "dir": "Peña 2300, Recoleta",
+   "precio": "confirmar",
+   "precioTxt": "Precio a consultar en el restaurante.",
+   "res": "Menú de Martín Rebaudino con un vino de Bodega Lagarde en cada paso.",
+   "desc": "Pescados, carnes y productos de estación plato a plato, cada uno con su vino. Cierra con petit fours y espumante del Valle de Uco.",
+   "prog": [],
+   "nota": "No encontré precio ni hora.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "casal-catalunya-nochebuena",
+   "t": "Nochebuena en el Casal de Catalunya",
+   "zona": "CABA",
+   "barrio": "San Telmo",
+   "lugarCorto": "Casal de Catalunya, San Telmo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-24",
+   "fin": "2026-12-24",
+   "cuando": "Jueves 24 de diciembre",
+   "lugar": "El Casal de Catalunya",
+   "dir": "Chacabuco 863, San Telmo",
+   "precio": "pago",
+   "pill": "$150.000",
+   "precioTxt": "$150.000 por persona, bebidas sin alcohol libres.",
+   "res": "Cena mediterránea en una casona modernista con vitrales.",
+   "desc": "Entradas, principales, postres, mesa dulce y brindis con recetas tradicionales y productos del mar, en una casona histórica de San Telmo.",
+   "prog": [],
+   "nota": "La nota da un menú para Navidad y Año Nuevo sin separar fechas. No encontré la hora.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "hilton-pilar-nochebuena",
+   "t": "Nochebuena en Hilton Pilar",
+   "zona": "Zona norte",
+   "barrio": "Pilar",
+   "lugarCorto": "Hilton Pilar",
+   "cat": "Gastronomía",
+   "ini": "2026-12-24",
+   "fin": "2026-12-24",
+   "cuando": "Jueves 24 de diciembre, 20:30",
+   "lugar": "Hilton Pilar, La Hacienda Grill",
+   "dir": "Ruta 8 km 60,5, Pilar",
+   "precio": "confirmar",
+   "precioTxt": "Tarifas a consultar, con opción de alojamiento.",
+   "res": "Cuatro pasos a la parrilla y la opción de quedarse a dormir con pileta.",
+   "desc": "Cena en La Hacienda Grill con bienvenida navideña, cuatro pasos y ojo de bife al rescoldo, con alternativa vegetariana. Los paquetes pueden sumar alojamiento, desayuno y piletas.",
+   "prog": [],
+   "nota": "No encontré el precio.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "la-cabrera-nochebuena",
+   "t": "Nochebuena en La Cabrera",
+   "zona": "CABA",
+   "barrio": "Palermo",
+   "lugarCorto": "La Cabrera, Palermo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-24",
+   "fin": "2026-12-24",
+   "cuando": "Jueves 24 de diciembre",
+   "lugar": "La Cabrera",
+   "dir": "José Antonio Cabrera 5127, Palermo",
+   "precio": "pago",
+   "pill": "$160.000",
+   "precioTxt": "$160.000 por persona. Reservas en su sitio.",
+   "res": "Los clásicos de las Fiestas pasados por la parrilla, con vitel toné de wagyu.",
+   "desc": "Empanada cortada a cuchillo, vitel toné de wagyu, bife de chorizo con manteca Café de París y, de postre, helado de Brie y whisky.",
+   "prog": [],
+   "nota": "No encontré la hora.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "sagardi-navidad",
+   "t": "Nochebuena vasca en Sagardi",
+   "zona": "CABA",
+   "barrio": "San Telmo",
+   "lugarCorto": "Sagardi, San Telmo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-24",
+   "fin": "2026-12-24",
+   "cuando": "Jueves 24 de diciembre",
+   "lugar": "Sagardi San Telmo",
+   "dir": "Humberto Primo 319, San Telmo",
+   "precio": "pago",
+   "pill": "$245.000",
+   "precioTxt": "$245.000 por persona.",
+   "res": "Pasos de cocina vasca con atún rojo, langostino jumbo y wagyu.",
+   "desc": "Menú de varios pasos con productos del mar y recetas del País Vasco, wagyu argentino y tarta de queso con dulces navideños. La carta suma cavas catalanas y malbecs del Valle de Uco.",
+   "prog": [],
+   "nota": "La nota da un menú para Navidad y Año Nuevo sin separar fechas. No encontré la hora.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
    "zona": "CABA",
    "prog": [],
    "nota": "",
@@ -3254,6 +3458,135 @@
     [
      "https://malba.org.ar/en",
      "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "id": "somos-asado-ano-nuevo",
+   "t": "Año Nuevo a leña en Somos Asado",
+   "zona": "CABA",
+   "barrio": "Villa Crespo",
+   "lugarCorto": "Somos Asado, Villa Crespo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-31",
+   "fin": "2026-12-31",
+   "cuando": "Jueves 31 de diciembre",
+   "lugar": "Somos Asado",
+   "dir": "Scalabrini Ortiz 651, Villa Crespo",
+   "precio": "pago",
+   "pill": "USD 300",
+   "precioTxt": "USD 300 por persona, con seña.",
+   "res": "Bife madurado a leña y música con cotillón después de medianoche.",
+   "desc": "Cóctel de bienvenida, tartar de lomo madurado, bife de novillo madurado y mesa dulce con espumante para el brindis. Después de las 12 sigue con música y cotillón.",
+   "prog": [],
+   "nota": "No encontré la hora de inicio.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "crizia-ano-nuevo",
+   "t": "Año Nuevo en Crizia",
+   "zona": "CABA",
+   "barrio": "Palermo",
+   "lugarCorto": "Crizia, Palermo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-31",
+   "fin": "2026-12-31",
+   "cuando": "Jueves 31 de diciembre",
+   "lugar": "Crizia",
+   "dir": "Fitz Roy 1819, Palermo",
+   "precio": "pago",
+   "pill": "$775.000",
+   "precioTxt": "$775.000 por persona, 10% menos en efectivo. Propina aparte.",
+   "res": "Mar y tierra en pasos, con caviar, centolla y maridaje de Catena Zapata y El Enemigo.",
+   "desc": "Menú del chef Gabriel Oggero con ostras, centolla de Ushuaia, trucha patagónica y wagyu argentino, con maridaje premium. Tiene opciones vegetarianas y sin TACC.",
+   "prog": [],
+   "nota": "No encontré la hora.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "casal-catalunya-ano-nuevo",
+   "t": "Año Nuevo en el Casal de Catalunya",
+   "zona": "CABA",
+   "barrio": "San Telmo",
+   "lugarCorto": "Casal de Catalunya, San Telmo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-31",
+   "fin": "2026-12-31",
+   "cuando": "Jueves 31 de diciembre",
+   "lugar": "El Casal de Catalunya",
+   "dir": "Chacabuco 863, San Telmo",
+   "precio": "pago",
+   "pill": "$150.000",
+   "precioTxt": "$150.000 por persona, bebidas sin alcohol libres.",
+   "res": "Cena mediterránea en una casona modernista con vitrales.",
+   "desc": "Entradas, principales, postres, mesa dulce y brindis con recetas tradicionales y productos del mar, en una casona histórica de San Telmo.",
+   "prog": [],
+   "nota": "La nota da un menú para Navidad y Año Nuevo sin separar fechas. No encontré la hora.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "faena-ano-nuevo",
+   "t": "Año Nuevo en el Faena",
+   "zona": "CABA",
+   "barrio": "Puerto Madero",
+   "lugarCorto": "Faena, Puerto Madero",
+   "cat": "Gastronomía",
+   "ini": "2026-12-31",
+   "fin": "2026-12-31",
+   "cuando": "Jueves 31 de diciembre",
+   "lugar": "Faena Buenos Aires",
+   "dir": "Martha Salotti 445, Puerto Madero",
+   "precio": "pago",
+   "pill": "USD 700",
+   "precioTxt": "USD 700 por persona.",
+   "res": "Open house con estaciones de mariscos, carnes a la leña, quesos y vinos.",
+   "desc": "El hotel arma un recorrido por estaciones de pescados y mariscos, carnes a la leña, quesos y charcutería, con postres y cócteles de autor. Te movés por el salón en vez de quedarte en la mesa.",
+   "prog": [],
+   "nota": "No encontré la hora.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "hilton-pilar-ano-nuevo",
+   "t": "Año Nuevo en Hilton Pilar",
+   "zona": "Zona norte",
+   "barrio": "Pilar",
+   "lugarCorto": "Hilton Pilar",
+   "cat": "Fiesta",
+   "ini": "2026-12-31",
+   "fin": "2026-12-31",
+   "cuando": "Jueves 31 de diciembre, 20:30",
+   "lugar": "Hilton Pilar, Salón Mediterráneo",
+   "dir": "Ruta 8 km 60,5, Pilar",
+   "precio": "confirmar",
+   "precioTxt": "Tarifas a consultar, con opción de alojamiento.",
+   "res": "Buffet, barra de tragos, DJ y músicos en vivo para despedir el año en Pilar.",
+   "desc": "Buffet por estaciones, barra de tragos y vinos, mesa dulce y café. Después siguen DJ y músicos en vivo. El paquete puede sumar alojamiento y desayuno.",
+   "prog": [],
+   "nota": "No encontré el precio.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
+     "Time Out Buenos Aires"
     ]
    ]
   },
@@ -3305,6 +3638,32 @@
    "fuentes": [
     [
      "https://www.timeout.com/es/buenos-aires/planazos-para-recibir-ano-nuevo-en-buenos-aires-sofitel-recoleta-enero-sheraton",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "sagardi-ano-nuevo",
+   "t": "Año Nuevo vasco en Sagardi",
+   "zona": "CABA",
+   "barrio": "San Telmo",
+   "lugarCorto": "Sagardi, San Telmo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-31",
+   "fin": "2026-12-31",
+   "cuando": "Jueves 31 de diciembre",
+   "lugar": "Sagardi San Telmo",
+   "dir": "Humberto Primo 319, San Telmo",
+   "precio": "pago",
+   "pill": "$245.000",
+   "precioTxt": "$245.000 por persona.",
+   "res": "Pasos de cocina vasca con atún rojo, langostino jumbo y wagyu.",
+   "desc": "Menú de varios pasos con productos del mar y recetas del País Vasco, wagyu argentino y tarta de queso. La carta suma cavas catalanas y malbecs del Valle de Uco.",
+   "prog": [],
+   "nota": "La nota da un menú para Navidad y Año Nuevo sin separar fechas. No encontré la hora.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/ano-nuevo-navidad-como-festejar-donde-celebrar",
      "Time Out Buenos Aires"
     ]
    ]
