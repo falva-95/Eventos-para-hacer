@@ -463,7 +463,7 @@ function listaGuardados(){
 function renderBadge(){
   var n = listaGuardados().prox.length, b = $('planesN');
   b.hidden = !n; b.textContent = n ? String(n) : '';
-  $('openPlanes').setAttribute('aria-label', n ? 'Mis planes, ' + n + (n === 1 ? ' guardado' : ' guardados') : 'Mis planes');
+  $('tabPlanes').setAttribute('aria-label', n ? 'Mis planes, ' + n + (n === 1 ? ' guardado' : ' guardados') : 'Mis planes');
 }
 function renderPlanes(){
   var g = listaGuardados();
@@ -498,12 +498,13 @@ function abrirPlanes(){
     return;
   }
   listScroll = window.scrollY;
-  transicion('fwd', render);
+  fundido(render);
 }
 function cerrarPlanes(){
   vista = 'lista';
   renderLista();
-  transicion('back', function(){ render(); $('openPlanes').focus({preventScroll:true}); });
+  fundido(render);
+  $('tabPlanes').focus({preventScroll:true});
 }
 /* Vuelve a dibujar las listas después de guardar, quitar u ocultar. */
 function refrescarListas(){
@@ -669,17 +670,70 @@ function cerrarHoja(){
 })();
 
 /* ---------- búsqueda ---------- */
+function buscando(){ return !$('searchBar').hidden; }
 function abrirBusqueda(){
   $('headTitle').hidden = true; $('searchBar').hidden = false;
+  window.scrollTo(0, 0);
   elQ.focus();
+  marcarTabs();
 }
-function cerrarBusqueda(){
+function cerrarBusqueda(foco){
   query = ''; elQ.value = '';
   $('searchBar').hidden = true; $('headTitle').hidden = false;
   renderLista();
   moverIndicador('start');
-  $('openSearch').focus({preventScroll:true});
+  marcarTabs();
+  if(foco !== false) $('tabBuscar').focus({preventScroll:true});
 }
+
+/* ---------- barra inferior ---------- */
+var elTabs = $('tabs');
+function tabActual(){
+  if(vista === 'planes') return 'planes';
+  return buscando() ? 'buscar' : 'agenda';
+}
+function marcarTabs(){
+  var t = tabActual();
+  Array.prototype.forEach.call(elTabs.querySelectorAll('.tab'), function(b){
+    if(b.dataset.tab === t) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+  });
+}
+/* Cambio de pestaña: el contenido aparece con opacidad, sin desplazamiento (también con movimiento reducido). */
+function fundido(fn){
+  fn();
+  var v = !elPlanes.hidden ? elPlanes : elLista;
+  if(v.animate) v.animate([{opacity:0},{opacity:1}], {duration:150, easing:EASE_OUT});
+}
+function arriba(){ window.scrollTo({top:0, behavior: reduce.matches ? 'auto' : 'smooth'}); }
+function irAgenda(){
+  if(vista === 'planes'){
+    vista = 'lista';
+    fundido(function(){ render(); if(buscando()) cerrarBusqueda(false); });
+    return;
+  }
+  if(buscando()){ fundido(function(){ cerrarBusqueda(false); }); return; }
+  arriba();
+}
+function irBuscar(){
+  if(vista === 'planes'){
+    vista = 'lista';
+    fundido(function(){ render(); abrirBusqueda(); });
+    return;
+  }
+  if(buscando()){ elQ.focus(); return; }
+  fundido(abrirBusqueda);
+}
+function irPlanes(){
+  if(!DATA) return;
+  if(vista === 'planes'){ arriba(); return; }
+  abrirPlanes();
+}
+elTabs.addEventListener('click', function(ev){
+  var b = ev.target.closest('.tab'); if(!b) return;
+  if(b.dataset.tab === 'agenda') irAgenda();
+  else if(b.dataset.tab === 'buscar') irBuscar();
+  else irPlanes();
+});
 
 /* ---------- .ics ---------- */
 function icsText(s){
@@ -801,10 +855,13 @@ function render(){
   if(e){
     renderDetalle(e);
     elLista.hidden = true; elPlanes.hidden = true; elDet.hidden = false;
+    elTabs.hidden = true;
     window.scrollTo(0, 0);
   } else {
     desdeLista = false;
     elDet.hidden = true;
+    elTabs.hidden = false;
+    marcarTabs();
     if(vista === 'planes'){
       document.title = 'Mis planes · Eventos';
       renderPlanes();
@@ -879,13 +936,10 @@ document.addEventListener('keydown', function(ev){
   if(!elPlanes.hidden){ cerrarPlanes(); return; }
   if(!$('searchBar').hidden && !elLista.hidden) cerrarBusqueda();
 });
-$('openPlanes').addEventListener('click', abrirPlanes);
-$('closePlanes').addEventListener('click', cerrarPlanes);
 elPlanesList.addEventListener('click', function(ev){
   if(clickMarca(ev)) return;
   if(ev.target.closest('[data-go]')){ planesScroll = window.scrollY; desdeLista = true; }
 });
-$('openSearch').addEventListener('click', abrirBusqueda);
 $('closeSearch').addEventListener('click', cerrarBusqueda);
 $('searchBar').addEventListener('submit', function(ev){ ev.preventDefault(); elQ.blur(); });
 elQ.addEventListener('input', function(){

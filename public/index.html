@@ -26,13 +26,6 @@
     <header class="head" id="head">
       <div class="head-row" id="headTitle">
         <h1>Eventos para hacer</h1>
-        <button type="button" class="icon-btn" id="openPlanes" aria-label="Mis planes">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.75h10a1 1 0 011 1V20.5l-6-4.25-6 4.25V4.75a1 1 0 011-1z"/></svg>
-          <span class="badge" id="planesN" hidden></span>
-        </button>
-        <button type="button" class="icon-btn" id="openSearch" aria-label="Buscar">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
-        </button>
       </div>
       <form class="head-row searchbar" id="searchBar" role="search" hidden>
         <label for="q" class="sr-only">Buscar eventos</label>
@@ -82,7 +75,6 @@
     <header class="head">
       <div class="head-row">
         <h1>Mis planes</h1>
-        <button type="button" class="text-btn" id="closePlanes">Cerrar</button>
       </div>
       <p class="sub">Guardados en este dispositivo</p>
     </header>
@@ -91,6 +83,23 @@
 
   <section id="detalle" class="det view" hidden></section>
 </main>
+
+<nav class="tabs" id="tabs" aria-label="Secciones">
+  <div class="tabs-in">
+    <button type="button" class="tab" id="tabAgenda" data-tab="agenda" aria-current="page">
+      <span class="tab-ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>
+      <span class="tab-txt">Agenda</span>
+    </button>
+    <button type="button" class="tab" id="tabBuscar" data-tab="buscar">
+      <span class="tab-ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span>
+      <span class="tab-txt">Buscar</span>
+    </button>
+    <button type="button" class="tab" id="tabPlanes" data-tab="planes">
+      <span class="tab-ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.75h10a1 1 0 011 1V20.5l-6-4.25-6 4.25V4.75a1 1 0 011-1z"/></svg><span class="badge" id="planesN" hidden></span></span>
+      <span class="tab-txt">Mis planes</span>
+    </button>
+  </div>
+</nav>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden>
   <span class="toast-msg" id="toastMsg"></span>

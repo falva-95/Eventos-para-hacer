@@ -103,7 +103,7 @@ function ok(c, m){ console.log((c?'PASS ':'FAIL ') + m); if(!c) fails++; }
     await p.click('#clear'); await p.waitForTimeout(200);
     // search
     await p.click('.day[data-d="2026-12-05"]'); await p.waitForTimeout(450);
-    await p.click('#openSearch');
+    await p.click('#tabBuscar');
     ok(await p.isVisible('#q') && await p.isHidden('#headTitle'), 'search bar replaces header');
     await p.fill('#q', 'concierto'); await p.waitForTimeout(200);
     const groups = await p.$$eval('.res-day', els=>els.map(e=>e.textContent));
@@ -118,7 +118,7 @@ function ok(c, m){ console.log((c?'PASS ':'FAIL ') + m); if(!c) fails++; }
     ok(await p.isVisible('#lista') && await p.$eval('#q', e=>e.value)==='concierto', 'back to search results');
     await p.click('#closeSearch'); await p.waitForTimeout(200);
     ok(await p.isVisible('#strip') && await p.isVisible('#headTitle') && (await p.$$('.day-head')).length===1, 'cancel returns to day view');
-    await p.click('#openSearch'); await p.fill('#q', 'tigre'); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+    await p.click('#tabBuscar'); await p.fill('#q', 'tigre'); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
     ok(await p.isVisible('#headTitle'), 'Esc closes search');
     // detail from day
     await p.click('.agenda .row >> nth=2'); await p.waitForTimeout(500);

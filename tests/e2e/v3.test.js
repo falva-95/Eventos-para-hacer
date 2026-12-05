@@ -41,8 +41,8 @@ async function day(p, d){ await p.click(`.day[data-d="${d}"]`); await wait(p, 45
     await load(p);
 
     // --- Mis planes vacío
-    ok(await p.isVisible('#openPlanes') && await p.$eval('#planesN', e => e.hidden), 'planes button, no badge when empty');
-    await p.click('#openPlanes'); await wait(p, 350);
+    ok(await p.isVisible('#tabPlanes') && await p.$eval('#planesN', e => e.hidden), 'planes button, no badge when empty');
+    await p.click('#tabPlanes'); await wait(p, 350);
     ok(await p.isVisible('#planes') && await p.isHidden('#lista'), 'Mis planes view opens');
     ok(/Todavía no guardaste planes/.test(await p.$eval('#planes', e => e.textContent)), 'empty state copy');
     await p.keyboard.press('Escape'); await wait(p, 350);
@@ -84,8 +84,8 @@ async function day(p, d){ await p.click(`.day[data-d="${d}"]`); await wait(p, 45
     ok(await p.$eval('#save', e => e.getAttribute('aria-pressed') === 'true' && /Guardado/.test(e.textContent)), 'detail Guardado state');
     await p.click('#back'); await wait(p, 450);
     ok(await p.isVisible('#planes'), 'back returns to Mis planes');
-    await p.click('#closePlanes'); await wait(p, 350);
-    ok(await p.isVisible('#lista'), 'Cerrar closes Mis planes');
+    await p.click('#tabAgenda'); await wait(p, 350);
+    ok(await p.isVisible('#lista'), 'Agenda tab closes Mis planes');
 
     // --- Persiste al recargar
     await load(p);
@@ -99,7 +99,7 @@ async function day(p, d){ await p.click(`.day[data-d="${d}"]`); await wait(p, 45
     await p.route('**/events.json', r => r.fulfill({ contentType:'application/json', body: JSON.stringify(mod) }));
     await load(p);
     ok((await p.$$(item('nelken-line'))).length === 0, 'removed event not in agenda');
-    await p.click('#openPlanes'); await wait(p, 350);
+    await p.click('#tabPlanes'); await wait(p, 350);
     const gone = await p.$eval('#planes .item:has(a.row[href="#evento-nelken-line"])', e => e.textContent).catch(() => '');
     ok(/Ya no figura en la agenda actual/.test(gone), 'removed saved still shown with note');
     s = await store(p);
@@ -122,7 +122,7 @@ async function day(p, d){ await p.click(`.day[data-d="${d}"]`); await wait(p, 45
     ok(await p.$eval('.day[data-d="2026-12-13"]', e => e.classList.contains('has')) && (await p.$$('a.row[href="#evento-muestras-centros"]')).length === 1, 'Deshacer unhides');
     await p.click('a.row[href="#evento-muestras-centros"]'); await wait(p, 450);
     await p.click('#hide'); await wait(p, 450);
-    await p.click('#openSearch'); await p.fill('#q', 'muestras'); await wait(p, 200);
+    await p.click('#tabBuscar'); await p.fill('#q', 'muestras'); await wait(p, 200);
     ok((await p.$$('a.row[href="#evento-muestras-centros"]')).length === 0, 'hidden gone from search');
     await p.click('#closeSearch'); await wait(p, 200);
     await day(p, '2026-12-13');
@@ -206,7 +206,7 @@ async function day(p, d){ await p.click(`.day[data-d="${d}"]`); await wait(p, 45
     await load(p);
     s = await store(p);
     ok(!s.guardados['viejo'] && !s.ocultos['oculto-viejo'] && s.guardados['reciente'], 'cleanup removes > 7 days old');
-    await p.click('#openPlanes'); await wait(p, 350);
+    await p.click('#tabPlanes'); await wait(p, 350);
     ok(await p.$eval('#planes details.pasaron', e => !e.open && /Ya pasaron/.test(e.textContent) && /Hace poco/.test(e.textContent)), 'Ya pasaron collapsed block');
     ok(await p.$eval('#planesN', e => e.textContent) === '2', 'badge counts upcoming only');
     await p.keyboard.press('Escape'); await wait(p, 300);
