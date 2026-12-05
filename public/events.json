@@ -6,84 +6,157 @@
  "nota": "Datos de la agenda oficial de la Ciudad, notas municipales y medios. Lo marcado como sin confirmar no figura en la fuente: verificalo antes de ir.",
  "eventos": [
   {
-   "id": "ciudad-joven",
-   "t": "Festival Ciudad Joven BA",
    "zona": "CABA",
-   "lugarCorto": "Floralis Genérica, Recoleta",
-   "cat": "Festival",
+   "prog": [],
+   "nota": "Muestra hasta el 29/3/2027. Horario exacto a confirmar en la web.",
+   "id": "belkis-ayon-malba",
+   "t": "Belkis Ayón: Mito y desobediencia",
+   "cat": "Muestras",
+   "ini": "2026-12-05",
+   "fin": "2027-01-04",
+   "cuando": "Todo diciembre, en el horario del museo (desde las 12 h)",
+   "precio": "confirmar",
+   "precioTxt": "Incluida en la entrada al museo; valor a confirmar en la web de Malba.",
+   "res": "La gran grabadora cubana, con sus colografías en blanco y negro sobre el mito abakuá.",
+   "desc": "Exposición de la artista cubana Belkis Ayón en Malba, abierta hasta el 29 de marzo de 2027. Convive con la colección Costantini, que es permanente.",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "Horarios y precio a confirmar; la fuente no los publica.",
+   "id": "blow-up-reloaded",
+   "t": "Blow Up Reloaded, experiencia inflable",
+   "barrio": "Palermo",
+   "lugarCorto": "La Rural, Palermo",
+   "cat": "Muestras",
+   "ini": "2026-12-05",
+   "fin": "2027-01-04",
+   "cuando": "Hasta el lunes 4 de enero, todos los días; horario a confirmar",
+   "lugar": "Pabellón Frers, La Rural",
+   "dir": "Av. Santa Fe 4363, Palermo",
+   "precio": "pago",
+   "precioTxt": "Entrada paga; el valor no figura en la fuente.",
+   "res": "Una experiencia sensorial de inflables gigantes para ir con chicos o con amigos.",
+   "desc": "Blow Up Reloaded es un recorrido por instalaciones inflables de unos 60 minutos en el Pabellón Frers de La Rural, del 26 de noviembre de 2026 al 4 de enero de 2027.",
+   "fuentes": [
+    [
+     "https://bairessecreta.com/que-hacer-diciembre-buenos-aires/",
+     "Buenos Aires Secreta"
+    ]
+   ]
+  },
+  {
+   "id": "chejoviadas-veronese-munro",
+   "t": "Chejoviadas, de Daniel Veronese",
+   "zona": "Zona norte",
+   "barrio": "Munro",
+   "lugarCorto": "CC Munro",
+   "cat": "Teatro",
    "ini": "2026-12-05",
    "fin": "2026-12-05",
-   "cuando": "Sábado 5 de diciembre, de 16:30 o 17 a 24 h (las fuentes difieren)",
-   "lugar": "Plaza de las Naciones Unidas, junto a la Floralis Genérica",
-   "dir": "Av. Pres. Figueroa Alcorta 2301, Recoleta",
+   "cuando": "Sábado 5 de diciembre, 20 h",
+   "lugar": "Centro Cultural Munro",
+   "dir": "Vélez Sarsfield 4650, Munro",
    "precio": "gratis",
-   "precioTxt": "Gratis, entrada libre.",
-   "res": "Los Totora festejan 25 años, con DJ, juegos y comida al aire libre.",
-   "desc": "Nueva edición del festival de la Ciudad pensado para adolescentes y jóvenes. El show central es Los Totora, que celebran sus 25 años con invitados sorpresa, y hay un set del DJ Kirāmomo. Además hay karaoke con premios, juegos de kermés, máquina de baile, cabina de fotos, puestos de comida y más de 15 espacios con actividades.",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, con reserva en turnos.vicentelopez.gov.ar desde tres días antes (18 h) o en boletería una hora antes.",
+   "res": "Una obra de Daniel Veronese gratis, a quince minutos de la General Paz.",
+   "desc": "Escrita y dirigida por Daniel Veronese: ocho actores encerrados en un espacio del que creen no poder salir, donde todo se vuelve motivo de disputa. Dura dos horas y se recomienda desde los 13 años.",
    "prog": [],
-   "nota": "Si llueve, pasa al domingo 6, según una de las notas.",
+   "nota": "",
    "fuentes": [
     [
-     "https://linda.buenosaires.gob.ar/eventos/festival-ciudad-joven-ba",
-     "Festival Ciudad Joven BA, Linda"
-    ],
-    [
-     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
-     "Fin de semana largo en Buenos Aires, Ciudad Capital"
+     "https://www.vicentelopez.gov.ar/cultura/evento/chejoviadas/",
+     "Municipio de Vicente López"
     ]
    ]
   },
   {
-   "id": "cocina-italiana",
-   "t": "Festival de Cocina Italiana",
    "zona": "CABA",
-   "lugarCorto": "Hipódromo de Palermo",
-   "cat": "Gastronomía",
-   "ini": "2026-12-05",
-   "fin": "2026-12-06",
-   "cuando": "Sábado 5 y domingo 6 de diciembre, 12 a 23 h",
-   "lugar": "Hipódromo de Palermo, acceso por Av. del Libertador y Dorrego",
-   "dir": "Av. del Libertador 4101, Palermo",
-   "precio": "gratis",
-   "precioTxt": "Entrada gratuita. La comida y la bebida se pagan aparte.",
-   "res": "Pizzas, pastas, gelato, mercado italiano y exhibición de Vespas y Fiat 600.",
-   "desc": "Puestos con pizzas, pastas, risottos, gelato y tiramisú, además de aperitivos. Hay un mercado de productos italianos, sets de DJ y una exhibición de Vespas y Fiat 600 clásicos.",
    "prog": [],
-   "nota": "Una de las notas dice que la ficha oficial no informa el precio de la entrada. Otras dos lo describen como entrada gratuita.",
+   "nota": "La agenda no detalla horarios por película; confirmar en malba.org.ar.",
+   "id": "ciclo-imamura-malba",
+   "t": "Ciclo Shohei Imamura en Malba Cine",
+   "cat": "Cine",
+   "ini": "2026-12-05",
+   "fin": "2026-12-17",
+   "cuando": "Hasta el jueves 17 de diciembre, funciones desde las 18 h",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en la boletería online de Malba; el valor no figura en la agenda.",
+   "res": "Una rareza en pantalla grande: el cine crudo y desbordado del japonés Imamura.",
+   "desc": "Malba Cine dedica un ciclo al director japonés Shohei Imamura del 3 al 17 de diciembre. En paralelo corre Diciembre negro, un ciclo de cinco policiales.",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
    "fuentes": [
     [
-     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
-     "Fin de semana largo en Buenos Aires, Ciudad Capital"
-    ],
-    [
-     "https://eleconomista.com.ar/actualidad/que-hacer-fin-semana-buenos-aires-planes-gratis-don-osvaldo-huracan-n100167",
-     "Qué hacer el fin de semana, El Economista"
+     "https://malba.org.ar/en",
+     "Malba, agenda"
     ]
    ]
   },
   {
-   "id": "luteria",
-   "t": "Luthería en Buenos Aires",
-   "zona": "CABA",
-   "lugarCorto": "Usina del Arte, La Boca",
-   "cat": "Música",
+   "id": "el-felix-salon-quinta-trabucco",
+   "t": "El Félix: 56.º Salón de Artes Visuales",
+   "zona": "Zona norte",
+   "barrio": "Florida",
+   "lugarCorto": "Quinta Trabucco, Florida",
+   "cat": "Muestras",
    "ini": "2026-12-05",
-   "fin": "2026-12-07",
-   "cuando": "Sábado 5 al lunes 7 de diciembre, 14 a 20 h",
-   "lugar": "Usina del Arte, La Boca",
-   "dir": "Agustín R. Caffarena 1, La Boca",
+   "fin": "2027-01-17",
+   "cuando": "Miércoles a domingos de 10 a 18 h, hasta el 17 de enero",
+   "lugar": "Quinta Trabucco",
+   "dir": "Carlos Francisco Melo 3050, Florida",
    "precio": "gratis",
-   "precioTxt": "Gratis.",
-   "res": "Constructores de instrumentos de todo el país, charlas y microconciertos.",
-   "desc": "Muestra de luthiers de distintas regiones del país, que exhiben instrumentos construidos a mano. Incluye charlas y microconciertos para escuchar cómo suenan.",
+   "pill": "Gratis",
+   "precioTxt": "Entrada libre y gratuita.",
+   "res": "29 obras elegidas entre 706 postulaciones, en una quinta con parque.",
+   "desc": "El salón municipal de artes visuales de Vicente López reúne pintura, dibujo, textil, collage, fotografía y escultura. El primer premio fue para Ana Audivert y el premio Artista de Vicente López para Mariana López. Jurado: Irene Banchero, Mariana Gallegos del Santo y Sol Ganim.",
    "prog": [],
-   "nota": "El lunes 7 es la última jornada. El martes 8 la Usina del Arte cierra por el feriado.",
+   "nota": "",
    "fuentes": [
     [
-     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
-     "Fin de semana largo en Buenos Aires, Ciudad Capital"
+     "https://www.vicentelopez.gov.ar/evento/el-felix-56-o-salon-de-artes-visuales-fernan-felix-de-amador/",
+     "Municipio de Vicente López"
     ]
    ]
+  },
+  {
+   "id": "feria-plaza-mitre",
+   "t": "Feria de artesanos de Plaza Mitre",
+   "zona": "Zona norte",
+   "lugarCorto": "Plaza Mitre, San Isidro",
+   "cat": "Feria",
+   "ini": "2026-12-05",
+   "fin": "2026-12-31",
+   "cuando": "Todos los sábados, domingos y feriados",
+   "lugar": "Plaza Mitre, frente a la Catedral",
+   "dir": "Av. del Libertador 16301, San Isidro",
+   "precio": "confirmar",
+   "precioTxt": "La fuente no aclara el precio de entrada, que suele ser libre en una feria de plaza.",
+   "res": "Feria artesanal fija de fin de semana, frente a la Catedral.",
+   "desc": "Feria de artesanos frente a la Catedral, en la plaza principal del partido. Es un buen cierre después de caminar por el casco histórico y las barrancas.",
+   "prog": [],
+   "nota": "La fuente no da el horario.",
+   "fuentes": [
+    [
+     "https://economiasustentable.com/noticias/san-isidro-que-ver-y-hacer-en-una-excursion-desde-la-ciudad-de-buenos-aires/amp/",
+     "Qué ver y hacer en San Isidro, Economía Sustentable"
+    ]
+   ],
+   "muni": "San Isidro",
+   "barrio": "San Isidro"
   },
   {
    "id": "feria-migra",
@@ -113,7 +186,130 @@
      "https://www.timeout.com/es/buenos-aires/agenda-semana",
      "Agenda de la semana, Time Out"
     ]
+   ],
+   "barrio": "San Telmo"
+  },
+  {
+   "id": "ciudad-joven",
+   "t": "Festival Ciudad Joven BA",
+   "zona": "CABA",
+   "lugarCorto": "Floralis Genérica, Recoleta",
+   "cat": "Festival",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, de 16:30 o 17 a 24 h (las fuentes difieren)",
+   "lugar": "Plaza de las Naciones Unidas, junto a la Floralis Genérica",
+   "dir": "Av. Pres. Figueroa Alcorta 2301, Recoleta",
+   "precio": "gratis",
+   "precioTxt": "Gratis, entrada libre.",
+   "res": "Los Totora festejan 25 años, con DJ, juegos y comida al aire libre.",
+   "desc": "Nueva edición del festival de la Ciudad pensado para adolescentes y jóvenes. El show central es Los Totora, que celebran sus 25 años con invitados sorpresa, y hay un set del DJ Kirāmomo. Además hay karaoke con premios, juegos de kermés, máquina de baile, cabina de fotos, puestos de comida y más de 15 espacios con actividades.",
+   "prog": [],
+   "nota": "Si llueve, pasa al domingo 6, según una de las notas.",
+   "fuentes": [
+    [
+     "https://linda.buenosaires.gob.ar/eventos/festival-ciudad-joven-ba",
+     "Festival Ciudad Joven BA, Linda"
+    ],
+    [
+     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
+     "Fin de semana largo en Buenos Aires, Ciudad Capital"
+    ]
+   ],
+   "barrio": "Recoleta"
+  },
+  {
+   "id": "cocina-italiana",
+   "t": "Festival de Cocina Italiana",
+   "zona": "CABA",
+   "lugarCorto": "Hipódromo de Palermo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-05",
+   "fin": "2026-12-06",
+   "cuando": "Sábado 5 y domingo 6 de diciembre, 12 a 23 h",
+   "lugar": "Hipódromo de Palermo, acceso por Av. del Libertador y Dorrego",
+   "dir": "Av. del Libertador 4101, Palermo",
+   "precio": "gratis",
+   "precioTxt": "Entrada gratuita. La comida y la bebida se pagan aparte.",
+   "res": "Pizzas, pastas, gelato, mercado italiano y exhibición de Vespas y Fiat 600.",
+   "desc": "Puestos con pizzas, pastas, risottos, gelato y tiramisú, además de aperitivos. Hay un mercado de productos italianos, sets de DJ y una exhibición de Vespas y Fiat 600 clásicos.",
+   "prog": [],
+   "nota": "Una de las notas dice que la ficha oficial no informa el precio de la entrada. Otras dos lo describen como entrada gratuita.",
+   "fuentes": [
+    [
+     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
+     "Fin de semana largo en Buenos Aires, Ciudad Capital"
+    ],
+    [
+     "https://eleconomista.com.ar/actualidad/que-hacer-fin-semana-buenos-aires-planes-gratis-don-osvaldo-huracan-n100167",
+     "Qué hacer el fin de semana, El Economista"
+    ]
+   ],
+   "barrio": "Palermo"
+  },
+  {
+   "id": "herzog-woyzeck-nosferatu-york",
+   "t": "Herzog en el York: Woyzeck y Nosferatu",
+   "zona": "Zona norte",
+   "barrio": "Olivos",
+   "lugarCorto": "Cine York, Olivos",
+   "cat": "Cine",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, 18 h y 20:30",
+   "lugar": "Cine Teatro York",
+   "dir": "Juan Bautista Alberdi 895, Olivos",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta completar la sala.",
+   "res": "Doble programa de Herzog con Klaus Kinski en una sala de barrio, sin pagar.",
+   "desc": "Sigue el ciclo dedicado a Werner Herzog en el Cine Teatro York de Olivos. A las 18 h pasa Woyzeck (1979), la adaptación de Büchner, y a las 20:30 su versión de Nosferatu (1978) con Kinski e Isabelle Adjani. Ambas desde los 16 años.",
+   "prog": [
+    [
+     "18 h",
+     "Woyzeck (1979)"
+    ],
+    [
+     "20:30",
+     "Nosferatu, el vampiro (1978)"
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/woyzeck/",
+     "Municipio de Vicente López"
+    ],
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/nosferatu-el-vampiro/",
+     "Municipio de Vicente López"
+    ]
    ]
+  },
+  {
+   "id": "luteria",
+   "t": "Luthería en Buenos Aires",
+   "zona": "CABA",
+   "lugarCorto": "Usina del Arte, La Boca",
+   "cat": "Música",
+   "ini": "2026-12-05",
+   "fin": "2026-12-07",
+   "cuando": "Sábado 5 al lunes 7 de diciembre, 14 a 20 h",
+   "lugar": "Usina del Arte, La Boca",
+   "dir": "Agustín R. Caffarena 1, La Boca",
+   "precio": "gratis",
+   "precioTxt": "Gratis.",
+   "res": "Constructores de instrumentos de todo el país, charlas y microconciertos.",
+   "desc": "Muestra de luthiers de distintas regiones del país, que exhiben instrumentos construidos a mano. Incluye charlas y microconciertos para escuchar cómo suenan.",
+   "prog": [],
+   "nota": "El lunes 7 es la última jornada. El martes 8 la Usina del Arte cierra por el feriado.",
+   "fuentes": [
+    [
+     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
+     "Fin de semana largo en Buenos Aires, Ciudad Capital"
+    ]
+   ],
+   "barrio": "La Boca"
   },
   {
    "id": "naesqui",
@@ -137,7 +333,8 @@
      "https://www.timeout.com/es/buenos-aires/agenda-semana",
      "Agenda de la semana, Time Out"
     ]
-   ]
+   ],
+   "barrio": "Villa Ortúzar"
   },
   {
    "id": "nelken-line",
@@ -161,66 +358,167 @@
      "https://www.timeout.com/es/buenos-aires/agenda-semana",
      "Agenda de la semana, Time Out"
     ]
+   ],
+   "barrio": "La Boca"
+  },
+  {
+   "id": "paseo-costa-peatonal-finde-largo",
+   "t": "Paseo de la Costa sin autos, fin de semana largo",
+   "zona": "Zona norte",
+   "barrio": "Olivos",
+   "lugarCorto": "Paseo de la Costa, Vicente López",
+   "cat": "Paseo",
+   "ini": "2026-12-05",
+   "fin": "2026-12-08",
+   "cuando": "Del sábado 5 al martes 8 de diciembre, todo el día (cerrado al tránsito hasta las 7 h del 9)",
+   "lugar": "Paseo de la Costa",
+   "dir": "Costanera de Vicente López, entre Olivos y La Lucila",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Acceso libre.",
+   "res": "Cuatro días de costanera peatonal junto al río para caminar, pedalear o hacer picnic.",
+   "desc": "El municipio cierra el Paseo de la Costa al tránsito vehicular durante todo el fin de semana largo. En la misma costa funcionan con horario de verano (6 a 23 h) el Observatorio de Aves, el Parque Natural La Lucila y el Paseo del Viento, y a la altura de Urquiza y el río se hace el festival Viví Circular.",
+   "prog": [],
+   "nota": "Corte desde el viernes 4 a las 19 h hasta el miércoles 9 a las 7 h.",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/paseo-de-la-costa/",
+     "Municipio de Vicente López"
+    ]
    ]
   },
   {
-   "id": "trucha-recoleta",
-   "t": "Trucha en el Centro Cultural Recoleta",
+   "id": "popfest-parque-norte-2026",
+   "t": "Popfest de Radio Pop 101.5",
    "zona": "CABA",
-   "lugarCorto": "Capilla del Recoleta",
+   "barrio": "Belgrano",
+   "lugarCorto": "Parque Norte, Costanera Norte",
+   "cat": "Festival",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, de 13 h a cerca de la medianoche",
+   "lugar": "Parque Norte",
+   "dir": "Av. Cantilo y Güiraldes, frente a Ciudad Universitaria",
+   "precio": "pago",
+   "pill": "pago",
+   "precioTxt": "Entrada paga. La nota no informa precios; hay cuotas sin interés con Mercado Pago y descuentos con Mastercard del Banco Nación.",
+   "res": "Once artistas en un día al aire libre, con Juanes y La Delio Valdez al cierre.",
+   "desc": "Festival de la radio Pop 101.5 en Parque Norte. Puertas a las 13 h y shows desde las 13:30 con Guido Morán, La Valenti, Denisse Romano, Koino Yokan, Coti, Ángela Leiva, Estelares, Turf, Conociendo Rusia, Juanes y La Delio Valdez. Se llega con los colectivos 28, 33, 37, 42, 45, 107 y 160 o en tren a Ciudad Universitaria (Belgrano Norte).",
+   "prog": [
+    [
+     "13:30",
+     "Guido Morán"
+    ],
+    [
+     "14:10",
+     "La Valenti"
+    ],
+    [
+     "14:50",
+     "Denisse Romano"
+    ],
+    [
+     "15:40",
+     "Koino Yokan"
+    ],
+    [
+     "16:30",
+     "Coti"
+    ],
+    [
+     "17:30",
+     "Ángela Leiva"
+    ],
+    [
+     "18:35",
+     "Estelares"
+    ],
+    [
+     "19:45",
+     "Turf"
+    ],
+    [
+     "20:55",
+     "Conociendo Rusia"
+    ],
+    [
+     "22:15",
+     "Juanes"
+    ],
+    [
+     "23:30",
+     "La Delio Valdez"
+    ]
+   ],
+   "nota": "Los horarios pueden ajustarse. La nota no dice dónde se compran las entradas ni cuánto cuestan. Parque Norte queda en la Costanera, dentro del barrio de Belgrano.",
+   "fuentes": [
+    [
+     "https://mercado.com.ar/agenda/popfest-reunira-a-once-artistas-en-parque-norte-el-sabado-5-de-diciembre",
+     "Revista Mercado"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "Time Out había listado el show el 2/12; Indie Hoy y Songkick lo dan el 5/12.",
+   "pill": "Desde $68.000",
+   "id": "rata-blanca-movistar",
+   "t": "Rata Blanca en el Movistar Arena",
+   "cat": "Recital",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, 21 h",
+   "precio": "pago",
+   "precioTxt": "Entradas desde $68.000 en la web del Movistar Arena.",
+   "res": "El heavy metal clásico argentino, con La leyenda del hada y el mago a todo volumen.",
+   "desc": "Rata Blanca toca en el Movistar Arena el sábado 5 de diciembre a las 21 h. Las entradas se venden solo por la web del estadio.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/rata-blanca-movistar-arena-2026/",
+     "Indie Hoy, agenda"
+    ],
+    [
+     "https://www.songkick.com/venues/4150369-movistar-arena",
+     "Songkick, Movistar Arena"
+    ]
+   ],
+   "barrio": "Villa Crespo",
+   "lugarCorto": "Movistar Arena, Villa Crespo",
+   "lugar": "Movistar Arena",
+   "dir": "Humboldt 450, Villa Crespo"
+  },
+  {
+   "id": "sonido-konex-dic5",
+   "t": "Sonido Konex: Buenos Vampiros, Nina Suárez y Tomates en Verano",
+   "zona": "CABA",
+   "barrio": "Abasto",
+   "lugarCorto": "Ciudad Cultural Konex, Abasto",
    "cat": "Música",
    "ini": "2026-12-05",
    "fin": "2026-12-05",
-   "cuando": "Sábado 5 de diciembre, 19:30",
-   "lugar": "Capilla del Centro Cultural Recoleta",
-   "dir": "Junín 1930, Recoleta",
-   "precio": "gratis",
-   "precioTxt": "Gratis para argentinos y residentes. Ingreso por orden de llegada hasta agotar la capacidad.",
-   "res": "La banda presenta su último disco, \"A Ramiro\", con más de ocho músicos.",
-   "desc": "Recital de Trucha dentro del ciclo \"Canciones al atardecer\". Presenta su último disco, \"A Ramiro\", con más de ocho músicos en escena.",
-   "prog": [],
-   "nota": "Se hace aunque llueva.",
-   "fuentes": [
-    [
-     "https://eleconomista.com.ar/actualidad/que-hacer-fin-semana-buenos-aires-planes-gratis-don-osvaldo-huracan-n100167",
-     "Qué hacer el fin de semana, El Economista"
-    ]
-   ]
-  },
-  {
-   "id": "vivi-circular",
-   "t": "Viví Circular",
-   "zona": "Zona norte",
-   "lugarCorto": "Costa de Vicente López",
-   "cat": "Ambiente",
-   "ini": "2026-12-05",
-   "fin": "2026-12-07",
-   "cuando": "Sábado 5 al lunes 7 de diciembre, 10 a 19 h",
-   "lugar": "Urquiza y el río, Vicente López",
-   "dir": "Urquiza y el río",
-   "precio": "gratis",
-   "precioTxt": "Gratis, acceso libre para todo público.",
-   "res": "Talleres, yoga, bicicleteada y emprendimientos sustentables frente al río.",
-   "desc": "Sexta edición del festival de cuidado del ambiente. Combina talleres, clases al aire libre y emprendimientos sustentables en la costa de Vicente López.",
+   "cuando": "Sábado 5 de diciembre, 19 h",
+   "lugar": "Ciudad Cultural Konex",
+   "dir": "Sarmiento 3131, Abasto",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en entradas.cckonex.org; la nota no informa el precio.",
+   "res": "Tres bandas emergentes en el ciclo del Konex que muestra lo nuevo del rock alternativo.",
+   "desc": "Sonido Konex es el ciclo que celebra la escena musical emergente, con proyectos de rock y música alternativa seleccionados para cada edición. Esta fecha reúne a Buenos Vampiros, Nina Suárez y Tomates en Verano.",
    "prog": [
     [
-     "Sábado 5",
-     "10 h limpieza de la costa · 11:30 y 16:30 h yoga · 13 a 17 h taller de huerta y biodiversidad, cada hora"
-    ],
-    [
-     "Domingo 6",
-     "11 h bicicleteada por la costa · 11:30 y 16:30 h yoga · 13 a 17 h taller de movilidad, cada hora"
-    ],
-    [
-     "Lunes 7",
-     "11:30 y 16:30 h yoga · 13 a 17 h taller de compost, cada hora"
+     "19 h",
+     "Buenos Vampiros, Nina Suárez y Tomates en Verano"
     ]
    ],
-   "nota": "Si llueve, se suspende. No figura qué emprendimientos participan.",
+   "nota": "Precio a confirmar. La dirección sale de otra nota de Buenos Aires Secreta sobre el Konex.",
    "fuentes": [
     [
-     "https://www.sprensalibre.com/2026/12/festival-vivi-circular.html",
-     "Festival Viví Circular"
+     "https://indiehoy.com/noticias/sonido-konex-en-diciembre-fecha-bandas-y-entradas-2026/",
+     "Indie Hoy"
+    ],
+    [
+     "https://bairessecreta.com/que-hacer-diciembre-buenos-aires/",
+     "Buenos Aires Secreta"
     ]
    ]
   },
@@ -246,83 +544,8 @@
      "https://www.locally.com.ar/2026/12/04/fin-de-semana-largo-7-propuestas-para-disfrutar-de-tigre-nordelta-y-villa-nueva",
      "Fin de semana largo en Tigre y Nordelta, Locally"
     ]
-   ]
-  },
-  {
-   "id": "pink-floyd-bahia",
-   "t": "Tributo a Pink Floyd, THE END",
-   "zona": "Zona norte",
-   "lugarCorto": "Bahía Grande, Nordelta",
-   "cat": "Recital",
-   "ini": "2026-12-05",
-   "fin": "2026-12-05",
-   "cuando": "Sábado 5 de diciembre, desde las 20:30",
-   "lugar": "Anfiteatro del Faro, Bahía Grande, Nordelta",
-   "dir": "Bahía Grande, Nordelta (la nota no da calle)",
-   "precio": "gratis",
-   "precioTxt": "Libre y gratuita.",
-   "res": "Una banda tributo toca los clásicos de Pink Floyd al aire libre.",
-   "desc": "Espectáculo de la banda THE END, dedicada a la música de Pink Floyd, en el anfiteatro de la bahía.",
-   "prog": [],
-   "nota": "",
-   "fuentes": [
-    [
-     "https://www.locally.com.ar/2026/12/04/fin-de-semana-largo-7-propuestas-para-disfrutar-de-tigre-nordelta-y-villa-nueva",
-     "Fin de semana largo en Tigre y Nordelta, Locally"
-    ]
-   ]
-  },
-  {
-   "id": "tango-para-tres",
-   "t": "Tango para tres",
-   "zona": "Zona norte",
-   "lugarCorto": "Auditorio municipal, Tigre",
-   "cat": "Espectáculo",
-   "ini": "2026-12-05",
-   "fin": "2026-12-05",
-   "cuando": "Sábado 5 de diciembre, 20 h",
-   "lugar": "Auditorio Municipal Raúl \"Ruso\" Wildemer, Tigre",
-   "dir": "Blandengues 2525, esquina Avellaneda, Tigre",
-   "precio": "gratis",
-   "precioTxt": "Gratis, según Norte Informa.",
-   "res": "Espectáculo de tango en el auditorio municipal de Tigre.",
-   "desc": "Función incluida en la agenda del Municipio de Tigre. Las fuentes lo describen como un espectáculo de tango y teatro.",
-   "prog": [],
-   "nota": "No encontré sinopsis ni elenco.",
-   "fuentes": [
-    [
-     "https://norteinforma.com.ar/que-hacer-zona-norte-5-6-diciembre-2026/",
-     "Qué hacer en Zona Norte, Norte Informa"
-    ]
-   ]
-  },
-  {
-   "id": "lumiton",
-   "t": "Visita al Museo Lumiton y cine",
-   "zona": "Zona norte",
-   "lugarCorto": "Munro, Vicente López",
-   "cat": "Cine",
-   "ini": "2026-12-05",
-   "fin": "2026-12-05",
-   "cuando": "Sábado 5 de diciembre, 17 y 18 h",
-   "lugar": "Museo Lumiton, Munro",
-   "dir": "Sargento Cabral 2354, Munro",
-   "precio": "gratis",
-   "precioTxt": "Actividad no arancelada. Hay que inscribirse online antes.",
-   "res": "Visita guiada al estudio de cine histórico y proyección con Tita Merello.",
-   "desc": "Recorrido guiado por el museo, que funciona en la casona de los antiguos estudios Lumiton, seguido por la proyección de \"Noches de Buenos Aires\" (75 minutos), con Tita Merello.",
-   "prog": [],
-   "nota": "Con inscripción previa en el formulario de Lumiton.",
-   "fuentes": [
-    [
-     "https://www.sprensalibre.com/2026/12/verano-activo.html",
-     "Agenda cultural de Vicente López"
-    ],
-    [
-     "https://norteinforma.com.ar/que-hacer-zona-norte-5-6-diciembre-2026/",
-     "Qué hacer en Zona Norte, Norte Informa"
-    ]
-   ]
+   ],
+   "barrio": "Nordelta"
   },
   {
    "id": "talleres-si",
@@ -380,7 +603,112 @@
      "Agenda navideña de San Isidro, Norte en Línea"
     ]
    ],
-   "muni": "San Isidro"
+   "muni": "San Isidro",
+   "barrio": "Martínez"
+  },
+  {
+   "id": "tango-para-tres",
+   "t": "Tango para tres",
+   "zona": "Zona norte",
+   "lugarCorto": "Auditorio municipal, Tigre",
+   "cat": "Espectáculo",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, 20 h",
+   "lugar": "Auditorio Municipal Raúl \"Ruso\" Wildemer, Tigre",
+   "dir": "Blandengues 2525, esquina Avellaneda, Tigre",
+   "precio": "gratis",
+   "precioTxt": "Gratis, según Norte Informa.",
+   "res": "Espectáculo de tango en el auditorio municipal de Tigre.",
+   "desc": "Función incluida en la agenda del Municipio de Tigre. Las fuentes lo describen como un espectáculo de tango y teatro.",
+   "prog": [],
+   "nota": "No encontré sinopsis ni elenco.",
+   "fuentes": [
+    [
+     "https://norteinforma.com.ar/que-hacer-zona-norte-5-6-diciembre-2026/",
+     "Qué hacer en Zona Norte, Norte Informa"
+    ]
+   ],
+   "barrio": "Tigre"
+  },
+  {
+   "id": "pink-floyd-bahia",
+   "t": "Tributo a Pink Floyd, THE END",
+   "zona": "Zona norte",
+   "lugarCorto": "Bahía Grande, Nordelta",
+   "cat": "Recital",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, desde las 20:30",
+   "lugar": "Anfiteatro del Faro, Bahía Grande, Nordelta",
+   "dir": "Bahía Grande, Nordelta (la nota no da calle)",
+   "precio": "gratis",
+   "precioTxt": "Libre y gratuita.",
+   "res": "Una banda tributo toca los clásicos de Pink Floyd al aire libre.",
+   "desc": "Espectáculo de la banda THE END, dedicada a la música de Pink Floyd, en el anfiteatro de la bahía.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.locally.com.ar/2026/12/04/fin-de-semana-largo-7-propuestas-para-disfrutar-de-tigre-nordelta-y-villa-nueva",
+     "Fin de semana largo en Tigre y Nordelta, Locally"
+    ]
+   ],
+   "barrio": "Nordelta"
+  },
+  {
+   "id": "trucha-recoleta",
+   "t": "Trucha en el Centro Cultural Recoleta",
+   "zona": "CABA",
+   "lugarCorto": "Capilla del Recoleta",
+   "cat": "Música",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, 19:30",
+   "lugar": "Capilla del Centro Cultural Recoleta",
+   "dir": "Junín 1930, Recoleta",
+   "precio": "gratis",
+   "precioTxt": "Gratis para argentinos y residentes. Ingreso por orden de llegada hasta agotar la capacidad.",
+   "res": "La banda presenta su último disco, \"A Ramiro\", con más de ocho músicos.",
+   "desc": "Recital de Trucha dentro del ciclo \"Canciones al atardecer\". Presenta su último disco, \"A Ramiro\", con más de ocho músicos en escena.",
+   "prog": [],
+   "nota": "Se hace aunque llueva.",
+   "fuentes": [
+    [
+     "https://eleconomista.com.ar/actualidad/que-hacer-fin-semana-buenos-aires-planes-gratis-don-osvaldo-huracan-n100167",
+     "Qué hacer el fin de semana, El Economista"
+    ]
+   ],
+   "barrio": "Recoleta"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "Hora y precio no publicados en la fuente; no se pudo abrir la ficha completa.",
+   "id": "valentino-merlo-hipodromo",
+   "t": "Valentino Merlo en el Hipódromo de Palermo",
+   "barrio": "Palermo",
+   "lugarCorto": "Hipódromo de Palermo",
+   "cat": "Recital",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, hora a confirmar",
+   "lugar": "Hipódromo Argentino de Palermo",
+   "dir": "Av. del Libertador 4101, Palermo",
+   "precio": "confirmar",
+   "precioTxt": "Precio y venta a confirmar; la ficha no lo publica.",
+   "res": "Show al aire libre de una de las voces jóvenes del pop argentino.",
+   "desc": "Valentino Merlo toca en el Hipódromo de Palermo el sábado 5 de diciembre, según la agenda de Indie Hoy para el lugar.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/lugares/hipodromo-de-palermo/",
+     "Indie Hoy, Hipódromo de Palermo"
+    ],
+    [
+     "https://indiehoy.com/agenda/valentino-merlo-en-hipodromo-de-palermo/",
+     "Indie Hoy, agenda"
+    ]
+   ]
   },
   {
    "id": "villa-ocampo",
@@ -405,32 +733,297 @@
      "Villa Ocampo, El Cronista"
     ]
    ],
-   "muni": "San Isidro"
+   "muni": "San Isidro",
+   "barrio": "Beccar"
   },
   {
-   "id": "feria-plaza-mitre",
-   "t": "Feria de artesanos de Plaza Mitre",
+   "id": "lumiton",
+   "t": "Visita al Museo Lumiton y cine",
    "zona": "Zona norte",
-   "lugarCorto": "Plaza Mitre, San Isidro",
-   "cat": "Feria",
+   "lugarCorto": "Munro, Vicente López",
+   "cat": "Cine",
    "ini": "2026-12-05",
-   "fin": "2026-12-31",
-   "cuando": "Todos los sábados, domingos y feriados",
-   "lugar": "Plaza Mitre, frente a la Catedral",
-   "dir": "Av. del Libertador 16301, San Isidro",
-   "precio": "confirmar",
-   "precioTxt": "La fuente no aclara el precio de entrada, que suele ser libre en una feria de plaza.",
-   "res": "Feria artesanal fija de fin de semana, frente a la Catedral.",
-   "desc": "Feria de artesanos frente a la Catedral, en la plaza principal del partido. Es un buen cierre después de caminar por el casco histórico y las barrancas.",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, 17 y 18 h",
+   "lugar": "Museo Lumiton, Munro",
+   "dir": "Sargento Cabral 2354, Munro",
+   "precio": "gratis",
+   "precioTxt": "Actividad no arancelada. Hay que inscribirse online antes.",
+   "res": "Visita guiada al estudio de cine histórico y proyección con Tita Merello.",
+   "desc": "Recorrido guiado por el museo, que funciona en la casona de los antiguos estudios Lumiton, seguido por la proyección de \"Noches de Buenos Aires\" (75 minutos), con Tita Merello.",
    "prog": [],
-   "nota": "La fuente no da el horario.",
+   "nota": "Con inscripción previa en el formulario de Lumiton.",
    "fuentes": [
     [
-     "https://economiasustentable.com/noticias/san-isidro-que-ver-y-hacer-en-una-excursion-desde-la-ciudad-de-buenos-aires/amp/",
-     "Qué ver y hacer en San Isidro, Economía Sustentable"
+     "https://www.sprensalibre.com/2026/12/verano-activo.html",
+     "Agenda cultural de Vicente López"
+    ],
+    [
+     "https://norteinforma.com.ar/que-hacer-zona-norte-5-6-diciembre-2026/",
+     "Qué hacer en Zona Norte, Norte Informa"
     ]
    ],
-   "muni": "San Isidro"
+   "barrio": "Munro"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "Muestra hasta el 15/3/2027. Precio de entrada a confirmar en malba.org.ar.",
+   "id": "viva-frida-malba",
+   "t": "Viva Frida en Malba",
+   "cat": "Muestras",
+   "ini": "2026-12-05",
+   "fin": "2027-01-04",
+   "cuando": "Todo diciembre; visitas guiadas miércoles, viernes y sábados, 17 h",
+   "precio": "confirmar",
+   "precioTxt": "La agenda de Malba no publica el valor de la entrada; se compra en la boletería online del museo.",
+   "res": "La muestra de Frida Kahlo del año, con visita guiada tres veces por semana.",
+   "desc": "Malba presenta Viva Frida, exposición dedicada a Frida Kahlo que sigue abierta hasta el 15 de marzo de 2027. Hay visitas guiadas los miércoles, viernes y sábados a las 17 h. Durante el mes el cine del museo también proyecta Frida, naturaleza viva.",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "id": "vivi-circular",
+   "t": "Viví Circular",
+   "zona": "Zona norte",
+   "lugarCorto": "Costa de Vicente López",
+   "cat": "Ambiente",
+   "ini": "2026-12-05",
+   "fin": "2026-12-07",
+   "cuando": "Sábado 5 al lunes 7 de diciembre, 10 a 19 h",
+   "lugar": "Urquiza y el río, Vicente López",
+   "dir": "Urquiza y el río",
+   "precio": "gratis",
+   "precioTxt": "Gratis, acceso libre para todo público.",
+   "res": "Talleres, yoga, bicicleteada y emprendimientos sustentables frente al río.",
+   "desc": "Sexta edición del festival de cuidado del ambiente. Combina talleres, clases al aire libre y emprendimientos sustentables en la costa de Vicente López.",
+   "prog": [
+    [
+     "Sábado 5",
+     "10 h limpieza de la costa · 11:30 y 16:30 h yoga · 13 a 17 h taller de huerta y biodiversidad, cada hora"
+    ],
+    [
+     "Domingo 6",
+     "11 h bicicleteada por la costa · 11:30 y 16:30 h yoga · 13 a 17 h taller de movilidad, cada hora"
+    ],
+    [
+     "Lunes 7",
+     "11:30 y 16:30 h yoga · 13 a 17 h taller de compost, cada hora"
+    ]
+   ],
+   "nota": "Si llueve, se suspende. No figura qué emprendimientos participan.",
+   "fuentes": [
+    [
+     "https://www.sprensalibre.com/2026/12/festival-vivi-circular.html",
+     "Festival Viví Circular"
+    ]
+   ],
+   "barrio": "Villa Urquiza"
+  },
+  {
+   "id": "aguirre-york",
+   "t": "Aguirre, la ira de Dios en el York",
+   "zona": "Zona norte",
+   "barrio": "Olivos",
+   "lugarCorto": "Cine York, Olivos",
+   "cat": "Cine",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre, 20:30",
+   "lugar": "Cine Teatro York",
+   "dir": "Juan Bautista Alberdi 895, Olivos",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta completar la sala.",
+   "res": "El cierre del ciclo Herzog con su película más famosa, en pantalla grande.",
+   "desc": "Herzog y Kinski en la expedición española que busca El Dorado por el Amazonas (1972). Antes, a las 18 h, la misma sala pasa Hechizo de luna (1987) y a las 17 h un programa de cortos hechos en Vicente López. Para mayores de 18.",
+   "prog": [
+    [
+     "17 h",
+     "Programa de cortos de Vicente López"
+    ],
+    [
+     "18 h",
+     "Hechizo de luna"
+    ],
+    [
+     "20:30",
+     "Aguirre, la ira de Dios"
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/aguirre-la-ira-de-dios/",
+     "Municipio de Vicente López"
+    ],
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/hechizo-de-luna/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "id": "lerner-si",
+   "t": "Alejandro Lerner en San Isidro",
+   "zona": "Zona norte",
+   "lugarCorto": "San Isidro",
+   "cat": "Recital",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre (hora sin confirmar)",
+   "lugar": "San Isidro (la nota no da el lugar)",
+   "dir": "No figura",
+   "precio": "confirmar",
+   "precioTxt": "No figura.",
+   "res": "Figura en la agenda de zona norte: repaso de sus clásicos.",
+   "desc": "La agenda cultural de zona norte del domingo 6 lo anuncia como un desfile de sus clásicos en San Isidro. Lerner es el autor de temas como \"Todo a pulmón\".",
+   "prog": [],
+   "nota": "No pude abrir la nota completa: faltan lugar, hora y precio. Hay que verificarlo antes de ir.",
+   "fuentes": [
+    [
+     "https://www.quepasaweb.com.ar/agenda-cultural-de-zona-norte-domingo-6-de-diciembre-agzn/",
+     "Agenda Cultural de Zona Norte, domingo 6, Qué Pasa Web"
+    ]
+   ],
+   "muni": "San Isidro",
+   "barrio": "San Isidro"
+  },
+  {
+   "id": "belgrano-casa-rosada",
+   "t": "Belgrano cobra vida en el Museo",
+   "zona": "CABA",
+   "lugarCorto": "Museo Casa Rosada",
+   "cat": "Teatro musical",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre, 17 h",
+   "lugar": "Museo Casa Rosada",
+   "dir": "Av. Paseo Colón 100, Monserrat",
+   "precio": "gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta agotar la capacidad.",
+   "res": "Adelanto de un musical sobre Manuel Belgrano dentro del museo.",
+   "desc": "Adelanto de \"Belgrano, el musical\", la obra que impulsa Pablo Flores Torres. El museo también tiene abierta la muestra \"Belgrano, la revolución de las ideas\".",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://eleconomista.com.ar/actualidad/que-hacer-fin-semana-buenos-aires-planes-gratis-don-osvaldo-huracan-n100167",
+     "Qué hacer el fin de semana, El Economista"
+    ]
+   ],
+   "barrio": "Monserrat"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "La agenda indica domingos de diciembre; confirmar cada fecha en la web.",
+   "id": "borges-llinas-malba-dic06",
+   "t": "Biografía de Jorge Luis Borges, de Mariano Llinás",
+   "cat": "Cine",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre, 18 h",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en la boletería online de Malba; valor a confirmar.",
+   "res": "El estreno de Llinás sobre Borges, en la sala que mejor cuida el cine argentino.",
+   "desc": "Malba Cine programa los domingos de diciembre a las 18 h el estreno Biografía de Jorge Luis Borges, de Mariano Llinás. Ese mismo día, a las 16 h, se proyecta LS83, de Herman Szwarcbart.",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "",
+   "pill": "Desde $60.000",
+   "id": "diego-torres-movistar",
+   "t": "Diego Torres en el Movistar Arena",
+   "cat": "Recital",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre, 21 h",
+   "precio": "pago",
+   "precioTxt": "Entradas desde $60.000 en movistararena.com.ar.",
+   "res": "Un repaso de clásicos pop para cantar de punta a punta.",
+   "desc": "Diego Torres se presenta el domingo 6 de diciembre a las 21 h en el Movistar Arena. Entradas en la web del lugar.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/diego-torres-movistar-arena-diciembre-2026/",
+     "Indie Hoy, agenda"
+    ]
+   ],
+   "barrio": "Villa Crespo",
+   "lugarCorto": "Movistar Arena, Villa Crespo",
+   "lugar": "Movistar Arena",
+   "dir": "Humboldt 450, Villa Crespo"
+  },
+  {
+   "id": "poe-speakeasy-trastienda-dic6",
+   "t": "Edgar Allan Poe Speakeasy",
+   "zona": "CABA",
+   "barrio": "San Telmo",
+   "lugarCorto": "La Trastienda, San Telmo",
+   "cat": "Teatro",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre, 17 h y 20 h",
+   "lugar": "La Trastienda",
+   "dir": "Balcarce 460, San Telmo",
+   "precio": "pago",
+   "pill": "$41.000",
+   "precioTxt": "Desde $41.000 por persona en Fever (zonas de $41.000 a $60.000). Incluye cuatro cócteles temáticos.",
+   "res": "Teatro gótico con un cóctel distinto para cada cuento de Poe: plan de pareja raro y bien producido.",
+   "desc": "Experiencia de teatro inmersivo en clima de bar clandestino: actores interpretan El corazón delator, El gato negro, El cuervo y La máscara de la muerte roja. Cada relato va acompañado de un cóctel temático incluido en la entrada (hay versión sin alcohol). Dura entre 75 y 80 minutos, es para mayores de 18 y las ubicaciones dentro de cada zona no son numeradas.",
+   "prog": [],
+   "nota": "Fever muestra funciones a las 17 h y a las 20 h pero no aclara cuál corresponde al 6 de diciembre; confirmar al comprar. La próxima fecha es el 17 de enero, fuera de la ventana.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/729243/en",
+     "Fever: Edgar Allan Poe Speakeasy Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "rancheros",
+   "t": "Los Rancheros",
+   "zona": "Zona norte",
+   "lugarCorto": "Centro Cultural San Isidro",
+   "cat": "Música",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre (hora sin confirmar)",
+   "lugar": "Centro Cultural San Isidro",
+   "dir": "No figura",
+   "precio": "confirmar",
+   "precioTxt": "No figura.",
+   "res": "Show en el centro cultural del distrito.",
+   "desc": "Aparece en un agregador de planes de San Isidro, sin descripción.",
+   "prog": [],
+   "nota": "Es lo único que pude verificar: ni hora, ni dirección, ni precio. Mirá la cartelera del centro cultural.",
+   "fuentes": [
+    [
+     "https://oazis.app/es/planes/san-isidro",
+     "Qué hacer en San Isidro, Oazis"
+    ]
+   ],
+   "muni": "San Isidro",
+   "barrio": "San Isidro"
   },
   {
    "id": "noche-puerto",
@@ -471,7 +1064,8 @@
      "https://www.locally.com.ar/2026/12/04/fin-de-semana-largo-7-propuestas-para-disfrutar-de-tigre-nordelta-y-villa-nueva",
      "Fin de semana largo en Tigre y Nordelta, Locally"
     ]
-   ]
+   ],
+   "barrio": "Tigre"
   },
   {
    "id": "los-ombues",
@@ -500,55 +1094,8 @@
      "Qué ver y hacer en San Isidro, Economía Sustentable"
     ]
    ],
-   "muni": "San Isidro"
-  },
-  {
-   "id": "kiki-munro",
-   "t": "Cine: Kiki, entregas a domicilio",
-   "zona": "Zona norte",
-   "lugarCorto": "Centro Cultural Munro",
-   "cat": "Cine",
-   "ini": "2026-12-06",
-   "fin": "2026-12-06",
-   "cuando": "Domingo 6 de diciembre, 16:30",
-   "lugar": "Centro Cultural Munro",
-   "dir": "Vélez Sársfield 4650, Munro",
-   "precio": "gratis",
-   "precioTxt": "Entrada no arancelada, por orden de llegada.",
-   "res": "La película de Miyazaki, doblada al español, para ir en familia.",
-   "desc": "Proyección de la película animada de Hayao Miyazaki, doblada al español, en el ciclo cultural del Municipio de Vicente López.",
-   "prog": [],
-   "nota": "",
-   "fuentes": [
-    [
-     "https://www.sprensalibre.com/2026/12/verano-activo.html",
-     "Agenda cultural de Vicente López"
-    ]
-   ]
-  },
-  {
-   "id": "belgrano-casa-rosada",
-   "t": "Belgrano cobra vida en el Museo",
-   "zona": "CABA",
-   "lugarCorto": "Museo Casa Rosada",
-   "cat": "Teatro musical",
-   "ini": "2026-12-06",
-   "fin": "2026-12-06",
-   "cuando": "Domingo 6 de diciembre, 17 h",
-   "lugar": "Museo Casa Rosada",
-   "dir": "Av. Paseo Colón 100, Monserrat",
-   "precio": "gratis",
-   "precioTxt": "Gratis, por orden de llegada hasta agotar la capacidad.",
-   "res": "Adelanto de un musical sobre Manuel Belgrano dentro del museo.",
-   "desc": "Adelanto de \"Belgrano, el musical\", la obra que impulsa Pablo Flores Torres. El museo también tiene abierta la muestra \"Belgrano, la revolución de las ideas\".",
-   "prog": [],
-   "nota": "",
-   "fuentes": [
-    [
-     "https://eleconomista.com.ar/actualidad/que-hacer-fin-semana-buenos-aires-planes-gratis-don-osvaldo-huracan-n100167",
-     "Qué hacer el fin de semana, El Economista"
-    ]
-   ]
+   "muni": "San Isidro",
+   "barrio": "Beccar"
   },
   {
    "id": "rockeando",
@@ -582,57 +1129,166 @@
      "Agenda Cultural de Zona Norte, domingo 6, Qué Pasa Web"
     ]
    ],
-   "muni": "San Isidro"
+   "muni": "San Isidro",
+   "barrio": "Villa Adelina"
   },
   {
-   "id": "lerner-si",
-   "t": "Alejandro Lerner en San Isidro",
-   "zona": "Zona norte",
-   "lugarCorto": "San Isidro",
-   "cat": "Recital",
-   "ini": "2026-12-06",
-   "fin": "2026-12-06",
-   "cuando": "Domingo 6 de diciembre (hora sin confirmar)",
-   "lugar": "San Isidro (la nota no da el lugar)",
-   "dir": "No figura",
-   "precio": "confirmar",
-   "precioTxt": "No figura.",
-   "res": "Figura en la agenda de zona norte: repaso de sus clásicos.",
-   "desc": "La agenda cultural de zona norte del domingo 6 lo anuncia como un desfile de sus clásicos en San Isidro. Lerner es el autor de temas como \"Todo a pulmón\".",
-   "prog": [],
-   "nota": "No pude abrir la nota completa: faltan lugar, hora y precio. Hay que verificarlo antes de ir.",
-   "fuentes": [
-    [
-     "https://www.quepasaweb.com.ar/agenda-cultural-de-zona-norte-domingo-6-de-diciembre-agzn/",
-     "Agenda Cultural de Zona Norte, domingo 6, Qué Pasa Web"
-    ]
-   ],
-   "muni": "San Isidro"
-  },
-  {
-   "id": "rancheros",
-   "t": "Los Rancheros",
-   "zona": "Zona norte",
-   "lugarCorto": "Centro Cultural San Isidro",
+   "id": "jazz-room-sinatra-dic6",
+   "t": "The Jazz Room: tributo a Sinatra y Armstrong",
+   "zona": "CABA",
+   "barrio": "San Telmo",
+   "lugarCorto": "Torquato Tasso, San Telmo",
    "cat": "Música",
    "ini": "2026-12-06",
    "fin": "2026-12-06",
-   "cuando": "Domingo 6 de diciembre (hora sin confirmar)",
-   "lugar": "Centro Cultural San Isidro",
-   "dir": "No figura",
-   "precio": "confirmar",
-   "precioTxt": "No figura.",
-   "res": "Show en el centro cultural del distrito.",
-   "desc": "Aparece en un agregador de planes de San Isidro, sin descripción.",
+   "cuando": "Domingo 6 de diciembre, 18 h y 21 h",
+   "lugar": "Torquato Tasso",
+   "dir": "Defensa 1575, San Telmo",
+   "precio": "pago",
+   "pill": "$40.500",
+   "precioTxt": "Zona C $40.500, B $57.500 y A $68.000 en Fever. No se venden entradas en el lugar.",
+   "res": "Jazz en vivo en formato club, una hora de swing para una salida de domingo en pareja.",
+   "desc": "Show en vivo que va del swing de Sinatra a la voz y la trompeta de Armstrong, con temas como Fly Me to the Moon y What a Wonderful World. Dura unos 60 minutos y es para mayores de 18. Las ubicaciones dentro de cada zona se ocupan por orden de llegada.",
    "prog": [],
-   "nota": "Es lo único que pude verificar: ni hora, ni dirección, ni precio. Mirá la cartelera del centro cultural.",
+   "nota": "No queda claro qué horario corresponde al 6 de diciembre; confirmar al comprar.",
    "fuentes": [
     [
-     "https://oazis.app/es/planes/san-isidro",
-     "Qué hacer en San Isidro, Oazis"
+     "https://feverup.com/m/566324/en",
+     "Fever: The Jazz Room, Tribute to Frank Sinatra and Louis Armstrong"
+    ]
+   ]
+  },
+  {
+   "id": "jury-experience-robo-collar-dic6",
+   "t": "The Jury Experience: el robo de los 20 millones",
+   "zona": "CABA",
+   "barrio": "San Telmo",
+   "lugarCorto": "Teatro Margarita Xirgu, San Telmo",
+   "cat": "Alternativo",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre, 16 h y 18:30",
+   "lugar": "Teatro Margarita Xirgu (Casal de Catalunya)",
+   "dir": "Chacabuco 875, San Telmo",
+   "precio": "pago",
+   "pill": "$22.400",
+   "precioTxt": "Desde $22.400 en Fever (con 20% de descuento; zonas hasta $40.800).",
+   "res": "Vos sos el jurado: interrogás testigos, votás durante la obra y decidís el veredicto.",
+   "desc": "Juicio inmersivo inspirado en hechos reales sobre el robo del collar de 20 millones de una estrella, con su ex chofer en el banquillo. El público hace de jurado, vota a lo largo de la función y define si es culpable o inocente. Dura unos 60 minutos y es en castellano.",
+   "prog": [],
+   "nota": "Llegar 30 minutos antes: no se permite entrar empezada la función.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/594606/en",
+     "Fever: The Jury Experience, The $20 Million Theft"
+    ]
+   ]
+  },
+  {
+   "id": "consejo-en-vivo",
+   "t": "Consejo en vivo",
+   "zona": "CABA",
+   "lugarCorto": "Costanera Sur",
+   "cat": "Sin confirmar",
+   "ini": "2026-12-07",
+   "fin": "2026-12-07",
+   "cuando": "Lunes 7 de diciembre, según la agenda oficial",
+   "lugar": "Costanera Sur",
+   "dir": "Costanera Sur, CABA",
+   "precio": "confirmar",
+   "precioTxt": "No figura.",
+   "res": "Figura en la agenda oficial sin descripción. Podría ser la Carrera Consejo.",
+   "desc": "La agenda de diciembre de la Ciudad lo lista así, sin texto. Lo único con ese nombre que encontré es la Carrera Consejo, organizada por el Consejo Profesional de Ciencias Económicas porteño. Es una carrera de running (10K, 5K y 3K participativos) con largada en Puerto Madero, cerca de la Costanera Sur.",
+   "prog": [],
+   "nota": "La carrera figura el domingo 6 de diciembre a las 8 h, no el 7, y su página muestra los cupos agotados. No lo pude confirmar. Como evento para mirar o para correr, no lo recomendaría sin verificar.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/diciembre",
+     "Agenda de diciembre, Ciudad de Buenos Aires"
+    ],
+    [
+     "https://consejo.org.ar/carrera-consejo",
+     "Carrera Consejo, Consejo Profesional de Ciencias Económicas"
     ]
    ],
-   "muni": "San Isidro"
+   "barrio": "Costanera"
+  },
+  {
+   "id": "festum-schussheim-rivarola",
+   "t": "FESTUM!, de Renata Schussheim, en Colección Rivarola",
+   "zona": "CABA",
+   "barrio": "San Nicolás",
+   "lugarCorto": "Colección Rivarola, Pasaje Rivarola",
+   "cat": "Alternativo",
+   "ini": "2026-12-07",
+   "fin": "2026-12-11",
+   "cuando": "Lunes 7 a viernes 11 de diciembre, de 17 h a 20 h",
+   "lugar": "Colección Rivarola, El Local",
+   "dir": "Pasaje Rivarola 149, San Nicolás",
+   "precio": "gratis",
+   "precioTxt": "Entrada gratuita en el horario de visita.",
+   "res": "Últimos días para ver objetos y obras de Schussheim en un pasaje con encanto; además sirven como regalos de fiestas distintos.",
+   "desc": "Muestra de obras y objetos en materiales diversos de Renata Schussheim, con curaduría de Romina Del Prete, entre lo lúdico, lo sagrado, lo teatral y lo profano. Time Out destaca que las piezas funcionan como regalos navideños únicos.",
+   "prog": [],
+   "nota": "Cierra el 11 de diciembre. Fuera de ese horario se puede pedir turno por mail a coleccionrivarola.local@gmail.com.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/agenda-semana",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "fiesta-disc-jockeys-xirgu-dic7",
+   "t": "La Fiesta de los Disc Jockeys",
+   "zona": "CABA",
+   "barrio": "San Telmo",
+   "lugarCorto": "Teatro Margarita Xirgu, San Telmo",
+   "cat": "Fiesta",
+   "ini": "2026-12-07",
+   "fin": "2026-12-07",
+   "cuando": "Lunes 7 de diciembre, 20 h",
+   "lugar": "Teatro Margarita Xirgu",
+   "dir": "Chacabuco 875, San Telmo",
+   "precio": "pago",
+   "pill": "$35.000",
+   "precioTxt": "Preventa general $35.000 y VIP $45.000 en Fever.",
+   "res": "Un teatro convertido en pista con los pioneros del DJ argentino: fiesta distinta la víspera del feriado.",
+   "desc": "Alejandro Pont Lezica y Rafael Sarmiento, pioneros de los DJ en Argentina, celebran el formato back to back que inventaron en 1976 en el Roof Garden del Alvear. El teatro se transforma en una gran pista de baile con clásicos; quienes fueron cuentan unas dos horas de baile.",
+   "prog": [],
+   "nota": "Para mayores de 18. El martes 8 es feriado.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/678033",
+     "Fever: La Fiesta de los Disc Jockeys"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "Hora no confirmada: los shows en Niceto suelen empezar entre 20 y 21 h.",
+   "pill": "$20.000",
+   "id": "ryan-niceto",
+   "t": "RYAN presenta Zafarrancho",
+   "cat": "Recital",
+   "ini": "2026-12-07",
+   "fin": "2026-12-07",
+   "cuando": "Lunes 7 de diciembre, 20 h",
+   "precio": "pago",
+   "precioTxt": "Entradas $20.000 en Venti; 20% de descuento con Comunidad Indie Hoy.",
+   "res": "Presentación de disco en el club más emblemático de Palermo Hollywood.",
+   "desc": "RYAN presenta Zafarrancho en Niceto Club el lunes 7 de diciembre, víspera de feriado.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/ryan-en-niceto-club/",
+     "Indie Hoy, agenda"
+    ]
+   ],
+   "barrio": "Palermo",
+   "lugarCorto": "Niceto Club, Palermo",
+   "lugar": "Niceto Club",
+   "dir": "Cnel. Niceto Vega 5510, Palermo"
   },
   {
    "id": "tigre-folk-fest",
@@ -656,7 +1312,8 @@
      "https://www.locally.com.ar/2026/12/04/fin-de-semana-largo-7-propuestas-para-disfrutar-de-tigre-nordelta-y-villa-nueva",
      "Fin de semana largo en Tigre y Nordelta, Locally"
     ]
-   ]
+   ],
+   "barrio": "Tigre"
   },
   {
    "id": "avenida-de-mayo",
@@ -701,35 +1358,34 @@
      "https://bairessecreta.com/festival-feriado-avenida-mayo/",
      "Viva Avenida de Mayo, Baires Secreta"
     ]
-   ]
+   ],
+   "barrio": "Monserrat"
   },
   {
-   "id": "consejo-en-vivo",
-   "t": "Consejo en vivo",
    "zona": "CABA",
-   "lugarCorto": "Costanera Sur",
-   "cat": "Sin confirmar",
-   "ini": "2026-12-07",
-   "fin": "2026-12-07",
-   "cuando": "Lunes 7 de diciembre, según la agenda oficial",
-   "lugar": "Costanera Sur",
-   "dir": "Costanera Sur, CABA",
-   "precio": "confirmar",
-   "precioTxt": "No figura.",
-   "res": "Figura en la agenda oficial sin descripción. Podría ser la Carrera Consejo.",
-   "desc": "La agenda de diciembre de la Ciudad lo lista así, sin texto. Lo único con ese nombre que encontré es la Carrera Consejo, organizada por el Consejo Profesional de Ciencias Económicas porteño. Es una carrera de running (10K, 5K y 3K participativos) con largada en Puerto Madero, cerca de la Costanera Sur.",
    "prog": [],
-   "nota": "La carrera figura el domingo 6 de diciembre a las 8 h, no el 7, y su página muestra los cupos agotados. No lo pude confirmar. Como evento para mirar o para correr, no lo recomendaría sin verificar.",
+   "nota": "Hora del show a confirmar; Songkick indica apertura de puertas 19 h.",
+   "pill": "Desde $35.000",
+   "id": "angela-torres-movistar",
+   "t": "Angela Torres en el Movistar Arena",
+   "cat": "Recital",
+   "ini": "2026-12-08",
+   "fin": "2026-12-09",
+   "cuando": "Martes 8 y miércoles 9 de diciembre, puertas 19 h",
+   "precio": "pago",
+   "precioTxt": "Entradas desde $35.000 en la web del Movistar Arena.",
+   "res": "Dos noches del pop de Angela Torres en el estadio techado más grande de la ciudad.",
+   "desc": "Angela Torres hace dos fechas en el Movistar Arena, el martes 8 (feriado) y el miércoles 9 de diciembre. Apertura de puertas a las 19 h.",
    "fuentes": [
     [
-     "https://buenosaires.gob.ar/descubrir/diciembre",
-     "Agenda de diciembre, Ciudad de Buenos Aires"
-    ],
-    [
-     "https://consejo.org.ar/carrera-consejo",
-     "Carrera Consejo, Consejo Profesional de Ciencias Económicas"
+     "https://www.songkick.com/es/concerts/43257705-angela-torres-at-movistar-arena",
+     "Songkick"
     ]
-   ]
+   ],
+   "barrio": "Villa Crespo",
+   "lugarCorto": "Movistar Arena, Villa Crespo",
+   "lugar": "Movistar Arena",
+   "dir": "Humboldt 450, Villa Crespo"
   },
   {
    "id": "arbol-si",
@@ -763,7 +1419,59 @@
      "Agenda navideña de San Isidro, Norte en Línea"
     ]
    ],
-   "muni": "San Isidro"
+   "muni": "San Isidro",
+   "barrio": "San Isidro"
+  },
+  {
+   "id": "stand-up-vl",
+   "t": "Fer Sanjiao, stand up",
+   "zona": "Zona norte",
+   "lugarCorto": "Vicente López",
+   "cat": "Humor",
+   "ini": "2026-12-08",
+   "fin": "2026-12-08",
+   "cuando": "Martes 8 de diciembre, 21 h",
+   "lugar": "Emily Daniels, Vicente López",
+   "dir": "Av. Maipú 1701, Vicente López",
+   "precio": "pago",
+   "pill": "$15.000",
+   "precioTxt": "$15.000 con ubicación preferencial y consumición. Cupos limitados.",
+   "res": "Show de stand up con consumición incluida.",
+   "desc": "Espectáculo de stand up de Fer Sanjiao. El precio de $15.000 incluye ubicación preferencial y consumición.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://norteinforma.com.ar/que-hacer-zona-norte-5-6-diciembre-2026/",
+     "Qué hacer en Zona Norte, Norte Informa"
+    ]
+   ],
+   "barrio": "Vicente López"
+  },
+  {
+   "id": "jardin-botanico",
+   "t": "Jardín Botánico Carlos Thays",
+   "zona": "CABA",
+   "lugarCorto": "Palermo",
+   "cat": "Paseo",
+   "ini": "2026-12-08",
+   "fin": "2026-12-08",
+   "cuando": "Martes 8 de diciembre, 9:30 a 19 h (ingreso hasta las 18:30)",
+   "lugar": "Jardín Botánico Carlos Thays",
+   "dir": "Av. Santa Fe 3951, Palermo",
+   "precio": "gratis",
+   "precioTxt": "Gratis.",
+   "res": "Paseo de feriado entre plantas, con horario de domingo.",
+   "desc": "El jardín abre con horario de feriado. Es un plan simple para un día de calor: sombra, plantas de todo el mundo y gatos.",
+   "prog": [],
+   "nota": "Puede cerrar por mal clima.",
+   "fuentes": [
+    [
+     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
+     "Fin de semana largo en Buenos Aires, Ciudad Capital"
+    ]
+   ],
+   "barrio": "Palermo"
   },
   {
    "id": "mercado-navidad-si",
@@ -793,54 +1501,127 @@
      "Agenda navideña de San Isidro, Norte en Línea"
     ]
    ],
-   "muni": "San Isidro"
+   "muni": "San Isidro",
+   "barrio": "Villa Adelina"
   },
   {
-   "id": "jardin-botanico",
-   "t": "Jardín Botánico Carlos Thays",
-   "zona": "CABA",
-   "lugarCorto": "Palermo",
-   "cat": "Paseo",
-   "ini": "2026-12-08",
-   "fin": "2026-12-08",
-   "cuando": "Martes 8 de diciembre, 9:30 a 19 h (ingreso hasta las 18:30)",
-   "lugar": "Jardín Botánico Carlos Thays",
-   "dir": "Av. Santa Fe 3951, Palermo",
-   "precio": "gratis",
-   "precioTxt": "Gratis.",
-   "res": "Paseo de feriado entre plantas, con horario de domingo.",
-   "desc": "El jardín abre con horario de feriado. Es un plan simple para un día de calor: sombra, plantas de todo el mundo y gatos.",
-   "prog": [],
-   "nota": "Puede cerrar por mal clima.",
-   "fuentes": [
-    [
-     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
-     "Fin de semana largo en Buenos Aires, Ciudad Capital"
-    ]
-   ]
-  },
-  {
-   "id": "stand-up-vl",
-   "t": "Fer Sanjiao, stand up",
+   "id": "despabilate-amor-35mm-york",
+   "t": "Despabilate amor, en 35 mm",
    "zona": "Zona norte",
-   "lugarCorto": "Vicente López",
-   "cat": "Humor",
-   "ini": "2026-12-08",
-   "fin": "2026-12-08",
-   "cuando": "Martes 8 de diciembre, 21 h",
-   "lugar": "Emily Daniels, Vicente López",
-   "dir": "Av. Maipú 1701, Vicente López",
-   "precio": "pago",
-   "pill": "$15.000",
-   "precioTxt": "$15.000 con ubicación preferencial y consumición. Cupos limitados.",
-   "res": "Show de stand up con consumición incluida.",
-   "desc": "Espectáculo de stand up de Fer Sanjiao. El precio de $15.000 incluye ubicación preferencial y consumición.",
+   "barrio": "Olivos",
+   "lugarCorto": "Cine York, Olivos",
+   "cat": "Cine",
+   "ini": "2026-12-09",
+   "fin": "2026-12-09",
+   "cuando": "Miércoles 9 de diciembre, 20:30",
+   "lugar": "Cine Teatro York",
+   "dir": "Juan Bautista Alberdi 895, Olivos",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta completar la sala.",
+   "res": "Subiela en fílmico, la de los amigos del barrio que se reencuentran 25 años después.",
+   "desc": "Proyección en 35 mm de Despabilate amor (Eliseo Subiela, 1996). Antes, a las 18 h, pasa Un cuento latinoamericano (Juan Manuel Rampoldi, 2015). Desde los 13 años.",
    "prog": [],
    "nota": "",
    "fuentes": [
     [
-     "https://norteinforma.com.ar/que-hacer-zona-norte-5-6-diciembre-2026/",
-     "Qué hacer en Zona Norte, Norte Informa"
+     "https://www.vicentelopez.gov.ar/cultura/evento/despabilate-amor-proyeccion-en-35-mm/",
+     "Municipio de Vicente López"
+    ],
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/un-cuento-latinoamericano/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "Hora no confirmada: los shows en Niceto suelen empezar entre 20 y 21 h.",
+   "pill": "$25.000",
+   "id": "felipe-baldomir-niceto",
+   "t": "Felipe Baldomir en Niceto Club",
+   "cat": "Recital",
+   "ini": "2026-12-09",
+   "fin": "2026-12-09",
+   "cuando": "Miércoles 9 de diciembre, 20 h",
+   "precio": "pago",
+   "precioTxt": "Entradas $25.000 en Venti; 20% de descuento con Comunidad Indie Hoy.",
+   "res": "Canción de autor uruguaya, íntima y luminosa.",
+   "desc": "El cantautor uruguayo Felipe Baldomir toca en Niceto Club el miércoles 9 de diciembre.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/felipe-baldomir-en-niceto-club-2/",
+     "Indie Hoy, agenda"
+    ]
+   ],
+   "barrio": "Palermo",
+   "lugarCorto": "Niceto Club, Palermo",
+   "lugar": "Niceto Club",
+   "dir": "Cnel. Niceto Vega 5510, Palermo"
+  },
+  {
+   "id": "lagos-vorterix-2026",
+   "t": "Lagos en Teatro Vorterix",
+   "zona": "CABA",
+   "barrio": "Colegiales",
+   "lugarCorto": "Teatro Vorterix, Colegiales",
+   "cat": "Recital",
+   "ini": "2026-12-09",
+   "fin": "2026-12-09",
+   "cuando": "Miércoles 9 de diciembre, 21 h (a confirmar)",
+   "lugar": "Teatro Vorterix",
+   "dir": "Av. Federico Lacroze 3455, Colegiales",
+   "precio": "confirmar",
+   "pill": "",
+   "precioTxt": "Precio a confirmar. Vorterix suele vender por AllAccess.",
+   "res": "Lagos en una sala de rock de tamaño medio, con buen sonido y cerca de la estación Federico Lacroze.",
+   "desc": "Lagos se presenta en Teatro Vorterix el miércoles 9 de diciembre, según el calendario de la sala en Songkick.",
+   "prog": [],
+   "nota": "Fuente única (Songkick). No se pudo confirmar hora ni precio; la hora de 21 h es la habitual de la sala, verificar antes de ir.",
+   "fuentes": [
+    [
+     "https://app.songkick.com/venues/1842128-teatro-vorterix",
+     "Songkick, Teatro Vorterix"
+    ]
+   ]
+  },
+  {
+   "id": "mamma-mia-las-ilusiones-munro",
+   "t": "Mamma Mia y El enfermo imaginario, por Las Ilusiones",
+   "zona": "Zona norte",
+   "barrio": "Munro",
+   "lugarCorto": "CC Munro",
+   "cat": "Teatro",
+   "ini": "2026-12-09",
+   "fin": "2026-12-09",
+   "cuando": "Miércoles 9 de diciembre, 19 h y 20:30",
+   "lugar": "Centro Cultural Munro",
+   "dir": "Vélez Sarsfield 4650, Munro",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, con reserva en turnos.vicentelopez.gov.ar desde tres días antes (18 h) o en boletería una hora antes. La reserva sirve para las dos funciones.",
+   "res": "Un musical con canciones de ABBA hecho por una comunidad inclusiva de 20 intérpretes.",
+   "desc": "Las Ilusiones, comunidad inclusiva, presenta su versión de Mamma Mia, comedia musical con los éxitos de ABBA, y antes El enfermo imaginario. Apto todo público.",
+   "prog": [
+    [
+     "19 h",
+     "El enfermo imaginario"
+    ],
+    [
+     "20:30",
+     "Mamma Mia"
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/mamma-mia/",
+     "Municipio de Vicente López"
+    ],
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/el-enfermo-imaginario-tarzan/",
+     "Municipio de Vicente López"
     ]
    ]
   },
@@ -962,6 +1743,245 @@
    ]
   },
   {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "",
+   "id": "malba-finnegan-seitun",
+   "t": "Presentación de Los Finnegan, de Jano Seitún",
+   "cat": "Arte y libros",
+   "ini": "2026-12-09",
+   "fin": "2026-12-09",
+   "cuando": "Miércoles 9 de diciembre, 19 h",
+   "precio": "confirmar",
+   "precioTxt": "Precio a confirmar en la agenda de Malba.",
+   "res": "Lanzamiento de libro en el museo, a la hora del after office.",
+   "desc": "Malba presenta Los Finnegan y la canción de la gran inundación, de Jano Seitún, el miércoles 9 de diciembre a las 19 h.",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "",
+   "pill": "$80.000",
+   "id": "deep-purple-movistar",
+   "t": "Deep Purple en el Movistar Arena",
+   "cat": "Recital",
+   "ini": "2026-12-10",
+   "fin": "2026-12-10",
+   "cuando": "Jueves 10 de diciembre, 21 h",
+   "precio": "pago",
+   "precioTxt": "Entradas $80.000 en movistararena.com.ar.",
+   "res": "Smoke on the Water en vivo con una de las bandas fundacionales del hard rock.",
+   "desc": "Deep Purple toca el jueves 10 de diciembre a las 21 h en el Movistar Arena. Entradas en la web del estadio.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/deep-purple-en-argentina/",
+     "Indie Hoy, agenda"
+    ],
+    [
+     "https://www.timeout.com/buenos-aires/must-see-concerts-music-shows",
+     "Time Out Buenos Aires"
+    ]
+   ],
+   "barrio": "Villa Crespo",
+   "lugarCorto": "Movistar Arena, Villa Crespo",
+   "lugar": "Movistar Arena",
+   "dir": "Humboldt 450, Villa Crespo"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "La agenda de la Ciudad no muestra el año; se infiere 2026. Confirmar antes de ir.",
+   "id": "el-campo-en-mi-ccr-dic10",
+   "t": "El campo en mí y proyección de Extraordinaria",
+   "cat": "Cine",
+   "ini": "2026-12-10",
+   "fin": "2026-12-10",
+   "cuando": "Jueves 10 de diciembre, 18 h",
+   "precio": "confirmar",
+   "precioTxt": "Precio a confirmar en la agenda de la Ciudad.",
+   "res": "Proyección con charla en el Recoleta, al caer la tarde.",
+   "desc": "El Centro Cultural Recoleta programa El campo en mí junto con la proyección del cortometraje Extraordinaria, los jueves 3, 10 y 17 de diciembre a las 18 h.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/el-campo-en-mi-proyeccion-del-cortometraje-extraordinaria",
+     "Buenos Aires Ciudad, agenda"
+    ]
+   ],
+   "barrio": "Recoleta",
+   "lugarCorto": "Centro Cultural Recoleta",
+   "lugar": "Centro Cultural Recoleta",
+   "dir": "Junín 1930, Recoleta"
+  },
+  {
+   "id": "hora-de-los-hornos-york",
+   "t": "La hora de los hornos, completa",
+   "zona": "Zona norte",
+   "barrio": "Olivos",
+   "lugarCorto": "Cine York, Olivos",
+   "cat": "Cine",
+   "ini": "2026-12-10",
+   "fin": "2026-12-10",
+   "cuando": "Jueves 10 de diciembre, 18 h",
+   "lugar": "Cine Teatro York",
+   "dir": "Juan Bautista Alberdi 895, Olivos",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta completar la sala.",
+   "res": "Las cuatro horas del clásico de Solanas y Getino, de un tirón y en sala.",
+   "desc": "Arranca en el York un ciclo dedicado a Fernando Solanas con la trilogía de 1968 sobre neocolonialismo, violencia y liberación, proyectada entera (240 minutos). Desde los 16 años.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/la-hora-de-los-hornos-notas-y-testimonios-sobre-el-neocolonialismo-la-violencia-y-la-liberacion-240/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "id": "mana-river-2026",
+   "t": "Maná en River",
+   "zona": "CABA",
+   "barrio": "Núñez",
+   "lugarCorto": "Estadio Monumental, Núñez",
+   "cat": "Recital",
+   "ini": "2026-12-10",
+   "fin": "2026-12-10",
+   "cuando": "Jueves 10 de diciembre, 21 h",
+   "lugar": "Estadio Monumental (River Plate)",
+   "dir": "Av. Figueroa Alcorta 7597, Núñez",
+   "precio": "pago",
+   "pill": "Desde $70.000",
+   "precioTxt": "Entradas desde $70.000 en AllAccess.",
+   "res": "La banda mexicana vuelve a un estadio porteño con todos sus clásicos.",
+   "desc": "Maná toca en el Monumental de River el jueves 10 de diciembre a las 21 h. Es el último recital grande del año en el estadio antes de los de febrero. Las entradas se venden en AllAccess.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/mana-argentina-river-2026-entradas/",
+     "Indie Hoy"
+    ],
+    [
+     "https://lapaginamillonaria.com/river-plate/despues-de-los-tres-shows-de-lali-esposito-en-river-cuales-son-los-proximos-recitales-que-habra-en-el-estadio-monumental",
+     "La Página Millonaria"
+    ]
+   ]
+  },
+  {
+   "id": "perfume-epumer-munro",
+   "t": "Perfume, una película de María Gabriela Epumer",
+   "zona": "Zona norte",
+   "barrio": "Munro",
+   "lugarCorto": "CC Munro",
+   "cat": "Cine",
+   "ini": "2026-12-10",
+   "fin": "2026-12-10",
+   "cuando": "Jueves 10 de diciembre, 18:30",
+   "lugar": "Centro Cultural Munro",
+   "dir": "Vélez Sarsfield 4650, Munro",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada.",
+   "res": "Una película sobre María Gabriela Epumer, guitarrista de Viudas e Hijas del Rock and Roll y de Charly García.",
+   "desc": "Proyección en el Centro Cultural Munro dentro de la programación de cine del municipio.",
+   "prog": [],
+   "nota": "Sala tomada del listado de la agenda municipal (mismo espacio que el resto de las funciones del CC Munro); conviene confirmar en la ficha.",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/wp-json/wp/v2/evento?per_page=100",
+     "Municipio de Vicente López, agenda"
+    ],
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/perfume-una-pelicula-de-maria-gabriela-epumer/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [
+    [
+     "19 h",
+     "Annemarie (Mariana Sanguinetti)"
+    ],
+    [
+     "20:30",
+     "Machado (Julián Tagle)"
+    ]
+   ],
+   "nota": "",
+   "id": "estrenos-viernes-malba-dic11",
+   "t": "Annemarie y Machado: estrenos argentinos en Malba",
+   "cat": "Cine",
+   "ini": "2026-12-11",
+   "fin": "2026-12-11",
+   "cuando": "Viernes 11 de diciembre, 19 h y 20:30",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en la boletería online de Malba; valor a confirmar.",
+   "res": "Doble programa de cine argentino reciente para arrancar el viernes.",
+   "desc": "Malba Cine proyecta Annemarie, de Mariana Sanguinetti, a las 19 h, y Machado, de Julián Tagle, a las 20:30.",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "id": "solanas-la-nube-sur-york",
+   "t": "Solanas en el York: La nube en 35 mm y Sur",
+   "zona": "Zona norte",
+   "barrio": "Olivos",
+   "lugarCorto": "Cine York, Olivos",
+   "cat": "Cine",
+   "ini": "2026-12-11",
+   "fin": "2026-12-11",
+   "cuando": "Viernes 11 de diciembre, 18 h y 20:30",
+   "lugar": "Cine Teatro York",
+   "dir": "Juan Bautista Alberdi 895, Olivos",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta completar la sala.",
+   "res": "Dos Solanas en una noche, uno de ellos en fílmico.",
+   "desc": "A las 18 h, La nube (1998) en copia de 35 mm, sobre un teatro independiente que resiste bajo la lluvia. A las 20:30, Sur (1988), el regreso de un preso político al final de la dictadura. Sur es para mayores de 16.",
+   "prog": [
+    [
+     "18 h",
+     "La nube (35 mm)"
+    ],
+    [
+     "20:30",
+     "Sur"
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/la-nube-proyeccion-en-35-mm/",
+     "Municipio de Vicente López"
+    ],
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/sur/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
    "id": "standup-martinez",
    "t": "Stand up gratis, Zona Martínez",
    "zona": "Zona norte",
@@ -985,7 +2005,34 @@
      "Eventos en San Isidro, Eventbrite"
     ]
    ],
-   "muni": "San Isidro"
+   "muni": "San Isidro",
+   "barrio": "Martínez"
+  },
+  {
+   "id": "camerata-tempo-primo",
+   "t": "Camerata Tempo Primo",
+   "zona": "Zona norte",
+   "lugarCorto": "Plaza 9 de Julio, Martínez",
+   "cat": "Concierto",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, 19 h",
+   "lugar": "Plaza 9 de Julio, Martínez",
+   "dir": "Monseñor Larumbe y Necochea, Martínez",
+   "precio": "confirmar",
+   "precioTxt": "Actividad municipal. La fuente no aclara el precio.",
+   "res": "Concierto de cámara al aire libre dentro de la agenda navideña.",
+   "desc": "Presentación de la Camerata Tempo Primo en la plaza de Martínez, parte de la agenda navideña de San Isidro.",
+   "prog": [],
+   "nota": "Si llueve, pasa al domingo 13.",
+   "fuentes": [
+    [
+     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
+     "Agenda navideña de San Isidro, Norte en Línea"
+    ]
+   ],
+   "muni": "San Isidro",
+   "barrio": "Martínez"
   },
   {
    "id": "plan-mariposa",
@@ -1018,32 +2065,59 @@
      "https://ticketing.coolco.io/tickets-ar/es/el-plan-obr-2026",
      "Entradas de Obras, CoolCo"
     ]
+   ],
+   "barrio": "Caballito"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "",
+   "id": "tren-fluvial-malba-dic12",
+   "t": "El tren fluvial, de Lorenzo Ferro y Lucas Vignale",
+   "cat": "Cine",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, 20 h",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en la boletería online de Malba; valor a confirmar.",
+   "res": "Cine argentino nuevo los sábados a la noche, con Los vencedores a continuación.",
+   "desc": "Malba Cine proyecta El tren fluvial, de Lorenzo Ferro y Lucas A. Vignale, los sábados 12, 19 y 26 de diciembre a las 20 h. Los sábados también se dan El fantasma (18 h) y Los vencedores, de Pablo Aparo (22:15).",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
    ]
   },
   {
-   "id": "camerata-tempo-primo",
-   "t": "Camerata Tempo Primo",
+   "id": "expo-carapachay-trabucco",
+   "t": "Expo Carapachay: Habitando lo cotidiano",
    "zona": "Zona norte",
-   "lugarCorto": "Plaza 9 de Julio, Martínez",
-   "cat": "Concierto",
+   "barrio": "Florida",
+   "lugarCorto": "Quinta Trabucco, Florida",
+   "cat": "Muestras",
    "ini": "2026-12-12",
    "fin": "2026-12-12",
-   "cuando": "Sábado 12 de diciembre, 19 h",
-   "lugar": "Plaza 9 de Julio, Martínez",
-   "dir": "Monseñor Larumbe y Necochea, Martínez",
-   "precio": "confirmar",
-   "precioTxt": "Actividad municipal. La fuente no aclara el precio.",
-   "res": "Concierto de cámara al aire libre dentro de la agenda navideña.",
-   "desc": "Presentación de la Camerata Tempo Primo en la plaza de Martínez, parte de la agenda navideña de San Isidro.",
+   "cuando": "Sábado 12 de diciembre, de 16 a 19 h",
+   "lugar": "Quinta Trabucco",
+   "dir": "Carlos Francisco Melo 3050, Florida",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, acceso libre.",
+   "res": "Muestra de un solo día con artistas del barrio y obras que se completan entre todos.",
+   "desc": "Tercera edición de esta muestra de artistas locales elegidos por convocatoria, sobre la vida en el barrio en cinco ejes: recorrer, sentir, recordar, transformar y encontrarnos. Incluye obras colaborativas. Se puede combinar con el show de boleros de las 18 h.",
    "prog": [],
-   "nota": "Si llueve, pasa al domingo 13.",
+   "nota": "",
    "fuentes": [
     [
-     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
-     "Agenda navideña de San Isidro, Norte en Línea"
+     "https://www.vicentelopez.gov.ar/cultura/evento/expo-carapachay/",
+     "Municipio de Vicente López"
     ]
-   ],
-   "muni": "San Isidro"
+   ]
   },
   {
    "id": "hipodromo-gastronomia",
@@ -1072,7 +2146,392 @@
      "Feria del Hipódromo 2025, Canal 26 (edición anterior)"
     ]
    ],
-   "muni": "San Isidro"
+   "muni": "San Isidro",
+   "barrio": "Martínez"
+  },
+  {
+   "id": "grand-market-open-navidad-pilar",
+   "t": "Grand Market Open: mercado de Navidad con bandas",
+   "zona": "Zona norte",
+   "barrio": "Pilar",
+   "lugarCorto": "Pueblo Caamaño, Pilar",
+   "cat": "Feria",
+   "ini": "2026-12-12",
+   "fin": "2026-12-13",
+   "cuando": "Sábado 12 y domingo 13 de diciembre, de 16 a 22 h",
+   "lugar": "Pueblo Caamaño",
+   "dir": "Panamericana ramal Pilar, km 44, Pilar",
+   "precio": "confirmar",
+   "precioTxt": "La nota no informa precio ni forma de acceso.",
+   "res": "Regalos de diseño independiente, comida y una grilla de tributos y bandas en vivo las dos tardes.",
+   "desc": "Edición 21 del Grand Market Open, la feria que nació en la Bahía de Nordelta, ahora como mercado navideño en Pueblo Caamaño. Hay emprendedores, diseño independiente, gastronomía y escenario con show infantil, tributos a Soda Stereo y Bob Marley, Luchi Lescano y rock nacional.",
+   "prog": [
+    [
+     "Sáb 16:30",
+     "Fidel, show infantil"
+    ],
+    [
+     "Sáb 18 h",
+     "Canducci, homenaje a Soda Stereo"
+    ],
+    [
+     "Sáb 19 h",
+     "Avionets"
+    ],
+    [
+     "Sáb 20 h",
+     "Canciones navideñas"
+    ],
+    [
+     "Sáb 21 h",
+     "Luchi Lescano"
+    ],
+    [
+     "Sáb 22 h",
+     "3 O'Clock Reggae, tributo a Bob Marley"
+    ],
+    [
+     "Dom 16 h",
+     "Fidel, show infantil"
+    ],
+    [
+     "Dom 17 h",
+     "Maixena"
+    ],
+    [
+     "Dom 18 h",
+     "Pacific Jam, tributo al rock internacional"
+    ],
+    [
+     "Dom 19 h",
+     "Perrito Bonito"
+    ],
+    [
+     "Dom 20 h",
+     "Manteca, pop y rock nacional"
+    ]
+   ],
+   "nota": "Info en Instagram @grandmarketopen.",
+   "fuentes": [
+    [
+     "https://www.pilaradiario.com/informacion-general/grand-market-open-despide-el-ano-un-mercado-navidad-n5473923",
+     "Pilar de Todos (pilaradiario.com)"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "",
+   "pill": "$45.000",
+   "id": "mimi-maura-niceto",
+   "t": "Mimi Maura en Niceto Club",
+   "cat": "Recital",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, 20 h",
+   "precio": "pago",
+   "precioTxt": "Entradas $45.000 en Venti; 20% de descuento con Comunidad Indie Hoy.",
+   "res": "Ska, rocksteady y soul caribeño con una de las voces más queridas de la escena.",
+   "desc": "Mimi Maura toca en Niceto Club el sábado 12 de diciembre a las 20 h.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/mimi-maura-niceto-club/",
+     "Indie Hoy, agenda"
+    ]
+   ],
+   "barrio": "Palermo",
+   "lugarCorto": "Niceto Club, Palermo",
+   "lugar": "Niceto Club",
+   "dir": "Cnel. Niceto Vega 5510, Palermo"
+  },
+  {
+   "id": "rochi-igarzabal-boleros-trabucco",
+   "t": "Rochi Igarzábal: Himnos del bolero",
+   "zona": "Zona norte",
+   "barrio": "Florida",
+   "lugarCorto": "Quinta Trabucco, Florida",
+   "cat": "Música",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, 18 h",
+   "lugar": "Quinta Trabucco",
+   "dir": "Carlos Francisco Melo 3050, Florida",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, acceso libre.",
+   "res": "Una tarde de boleros para cantar a coro en el parque de la Quinta Trabucco.",
+   "desc": "Rochi Igarzábal presenta un espectáculo de homenaje al bolero con los grandes clásicos del género, pensado para que el público cante con ella. Apto todo público.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/rochi-igarzabal-himnos-del-bolero/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "id": "solanas-el-viaje-york",
+   "t": "Solanas en el York: El viaje",
+   "zona": "Zona norte",
+   "barrio": "Olivos",
+   "lugarCorto": "Cine York, Olivos",
+   "cat": "Cine",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, 18 h y 20:30",
+   "lugar": "Cine Teatro York",
+   "dir": "Juan Bautista Alberdi 895, Olivos",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta completar la sala.",
+   "res": "La road movie latinoamericana de Solanas, con su documental sobre Noé y Pavlovsky antes.",
+   "desc": "A las 18 h, Tres en la deriva del acto creativo (2021), documental con Luis Felipe Noé y Eduardo Pavlovsky. A las 20:30, El viaje (1992), un joven que cruza Latinoamérica en busca de su padre.",
+   "prog": [
+    [
+     "18 h",
+     "Tres en la deriva del acto creativo"
+    ],
+    [
+     "20:30",
+     "El viaje"
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/el-viaje/",
+     "Municipio de Vicente López"
+    ],
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/tres-en-la-deriva-del-acto-creativo/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "La agenda indica domingos de diciembre; confirmar cada fecha en la web.",
+   "id": "borges-llinas-malba-dic13",
+   "t": "Biografía de Jorge Luis Borges, de Mariano Llinás",
+   "cat": "Cine",
+   "ini": "2026-12-13",
+   "fin": "2026-12-13",
+   "cuando": "Domingo 13 de diciembre, 18 h",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en la boletería online de Malba; valor a confirmar.",
+   "res": "El estreno de Llinás sobre Borges, en la sala que mejor cuida el cine argentino.",
+   "desc": "Malba Cine programa los domingos de diciembre a las 18 h el estreno Biografía de Jorge Luis Borges, de Mariano Llinás. Ese mismo día, a las 16 h, se proyecta LS83, de Herman Szwarcbart.",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "id": "candlelight-calamaro-aca-dic13",
+   "t": "Candlelight: tributo a Andrés Calamaro",
+   "zona": "CABA",
+   "barrio": "Palermo",
+   "lugarCorto": "Automóvil Club Argentino, Palermo",
+   "cat": "Música",
+   "ini": "2026-12-13",
+   "fin": "2026-12-13",
+   "cuando": "Domingo 13 de diciembre, 18:30",
+   "lugar": "Automóvil Club Argentino, Auditorio Dr. César C. Carman",
+   "dir": "Av. del Libertador 1850, Palermo",
+   "precio": "pago",
+   "pill": "$41.000",
+   "precioTxt": "Zona C $41.000 y B $58.500 en Fever; el resto figuraba agotado.",
+   "res": "Calamaro, Los Rodríguez y Los Abuelos en versión cuarteto de cuerdas, rodeados de velas en la sede histórica del ACA.",
+   "desc": "El Cuarteto Ámbar interpreta canciones de Andrés Calamaro, Los Rodríguez y Los Abuelos de la Nada, como La parte de adelante, Loco, Estadio Azteca y Flaca, en un auditorio iluminado con velas. Dura unos 60 minutos.",
+   "prog": [],
+   "nota": "Las puertas abren 30 minutos antes.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/748340/en",
+     "Fever: Candlelight Tribute to Andrés Calamaro"
+    ]
+   ]
+  },
+  {
+   "id": "castillo-ambulante-zombie-munro",
+   "t": "Domingo de cine en Munro: El castillo ambulante y Estación Zombie",
+   "zona": "Zona norte",
+   "barrio": "Munro",
+   "lugarCorto": "CC Munro",
+   "cat": "Cine",
+   "ini": "2026-12-13",
+   "fin": "2026-12-13",
+   "cuando": "Domingo 13 de diciembre, 16:30 y 18:30",
+   "lugar": "Centro Cultural Munro",
+   "dir": "Vélez Sarsfield 4650, Munro",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada.",
+   "res": "Miyazaki para la tarde con chicos y después el tren zombi de Seúl a Busan.",
+   "desc": "A las 16:30, El castillo ambulante (Hayao Miyazaki, 2004), apta todo público. A las 18:30, Estación Zombie (2016), para mayores de 16. En simultáneo el York pasa Cuatro bodas y un funeral (18 h).",
+   "prog": [
+    [
+     "16:30",
+     "El castillo ambulante"
+    ],
+    [
+     "18:30",
+     "Estación Zombie"
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/el-castillo-ambulante/",
+     "Municipio de Vicente López"
+    ],
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/estacion-zombie/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "Line up y hora no detallados en la fuente; los shows en Niceto suelen empezar entre 20 y 21 h.",
+   "pill": "$18.000",
+   "id": "festival-plasma-niceto",
+   "t": "Festival Plasma en Niceto Club",
+   "cat": "Recital",
+   "ini": "2026-12-13",
+   "fin": "2026-12-13",
+   "cuando": "Domingo 13 de diciembre, 20 h",
+   "precio": "pago",
+   "precioTxt": "Entradas $18.000 en Venti; 20% de descuento con Comunidad Indie Hoy.",
+   "res": "Varias bandas nuevas en una noche, a precio bajo.",
+   "desc": "El Festival Plasma ocupa Niceto Club el domingo 13 de diciembre.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/?p=873199",
+     "Indie Hoy, agenda"
+    ]
+   ],
+   "barrio": "Palermo",
+   "lugarCorto": "Niceto Club, Palermo",
+   "lugar": "Niceto Club",
+   "dir": "Cnel. Niceto Vega 5510, Palermo"
+  },
+  {
+   "id": "jazz-room-nueva-orleans-dic13",
+   "t": "The Jazz Room: viaje a Nueva Orleans",
+   "zona": "CABA",
+   "barrio": "San Telmo",
+   "lugarCorto": "Torquato Tasso, San Telmo",
+   "cat": "Música",
+   "ini": "2026-12-13",
+   "fin": "2026-12-13",
+   "cuando": "Domingo 13 de diciembre, 18 h y 21 h",
+   "lugar": "Torquato Tasso",
+   "dir": "Defensa 1575, San Telmo",
+   "precio": "pago",
+   "pill": "$37.500",
+   "precioTxt": "Zona C $37.500, B $53.000 y A $63.000 en Fever.",
+   "res": "Jazz de los años veinte con ragtime, bronces y blues en un club histórico de San Telmo.",
+   "desc": "Show en vivo inspirado en el jazz de Nueva Orleans de los años veinte, con St. James Infirmary, When the Saints Go Marching In, Basin Street Blues y Hello Dolly, entre otros. Dura unos 60 minutos y es para mayores de 18.",
+   "prog": [],
+   "nota": "Fever lista 18 h y 21 h sin aclarar cuál corresponde al 13 de diciembre. Recomiendan llegar 30 a 45 minutos antes.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/566325/en",
+     "Fever: The Jazz Room, A Journey to the Heart of New Orleans"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "Hora y precio no publicados en la fuente; confirmar en movistararena.com.ar.",
+   "id": "slayer-movistar",
+   "t": "Slayer, con Kreator y Avernal",
+   "cat": "Recital",
+   "ini": "2026-12-14",
+   "fin": "2026-12-14",
+   "cuando": "Lunes 14 de diciembre, hora a confirmar",
+   "precio": "pago",
+   "precioTxt": "Entradas solo en movistararena.com.ar; la nota no publica precios.",
+   "res": "Slayer vuelve para celebrar 40 años de Reign in Blood, con Kreator de soporte.",
+   "desc": "Slayer vuelve a la Argentina con la gira por los 40 años de Reign in Blood. Abren Kreator y Avernal. Las entradas se venden solo por la web del Movistar Arena.",
+   "fuentes": [
+    [
+     "https://www.ambito.com/espectaculos/slayer-vuelve-la-argentina-como-y-donde-comprar-las-entradas-n6283016",
+     "Ámbito"
+    ],
+    [
+     "https://www.songkick.com/venues/4150369-movistar-arena",
+     "Songkick, Movistar Arena"
+    ]
+   ],
+   "barrio": "Villa Crespo",
+   "lugarCorto": "Movistar Arena, Villa Crespo",
+   "lugar": "Movistar Arena",
+   "dir": "Humboldt 450, Villa Crespo"
+  },
+  {
+   "id": "concierto-catedral",
+   "t": "Gran Concierto de Navidad",
+   "zona": "Zona norte",
+   "lugarCorto": "Catedral de San Isidro",
+   "cat": "Concierto",
+   "ini": "2026-12-16",
+   "fin": "2026-12-16",
+   "cuando": "Miércoles 16 de diciembre, 20 h",
+   "lugar": "Atrio de la Catedral de San Isidro",
+   "dir": "Av. del Libertador 16200, San Isidro",
+   "precio": "confirmar",
+   "precioTxt": "Actividad municipal. En años anteriores fue de entrada libre.",
+   "res": "Orquesta nacional y coro de jóvenes interpretan Navidad Nuestra y Misa Criolla.",
+   "desc": "El concierto central de la Navidad en San Isidro. Tocan la Orquesta Nacional de Música Argentina Juan de Dios Filiberto, dirigida por Ezequiel Silberstein, y el Coro de Jóvenes Lagun Onak, dirigido por Mariano Manzanelli, con los solistas Luz Matas y Gonzalo Llanes Mena. El programa es \"Navidad Nuestra\" y \"Misa Criolla\".",
+   "prog": [],
+   "nota": "Si llueve, se hace dentro de la iglesia con capacidad reducida.",
+   "fuentes": [
+    [
+     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
+     "Agenda navideña de San Isidro, Norte en Línea"
+    ]
+   ],
+   "muni": "San Isidro",
+   "barrio": "San Isidro"
+  },
+  {
+   "id": "juego-vivo-leones-york",
+   "t": "Jazmín López: Juego vivo y Leones",
+   "zona": "Zona norte",
+   "barrio": "Olivos",
+   "lugarCorto": "Cine York, Olivos",
+   "cat": "Cine",
+   "ini": "2026-12-16",
+   "fin": "2026-12-16",
+   "cuando": "Miércoles 16 de diciembre, 20:30",
+   "lugar": "Cine Teatro York",
+   "dir": "Juan Bautista Alberdi 895, Olivos",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta completar la sala.",
+   "res": "La ópera prima de Jazmín López, que pasó por Venecia, en pantalla grande.",
+   "desc": "Se proyectan el corto Juego vivo (2008), filmado en 35 mm en dos tomas, y Leones (2012), cinco amigos que deambulan por un bosque entre juegos de palabras, presentada en la sección Orizzonti de Venecia. Para mayores de 18.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/juego-vivo-leones/",
+     "Municipio de Vicente López"
+    ]
+   ]
   },
   {
    "id": "villancicos",
@@ -1099,29 +2558,81 @@
    ]
   },
   {
-   "id": "concierto-catedral",
-   "t": "Gran Concierto de Navidad",
-   "zona": "Zona norte",
-   "lugarCorto": "Catedral de San Isidro",
-   "cat": "Concierto",
-   "ini": "2026-12-16",
-   "fin": "2026-12-16",
-   "cuando": "Miércoles 16 de diciembre, 20 h",
-   "lugar": "Atrio de la Catedral de San Isidro",
-   "dir": "Av. del Libertador 16200, San Isidro",
-   "precio": "confirmar",
-   "precioTxt": "Actividad municipal. En años anteriores fue de entrada libre.",
-   "res": "Orquesta nacional y coro de jóvenes interpretan Navidad Nuestra y Misa Criolla.",
-   "desc": "El concierto central de la Navidad en San Isidro. Tocan la Orquesta Nacional de Música Argentina Juan de Dios Filiberto, dirigida por Ezequiel Silberstein, y el Coro de Jóvenes Lagun Onak, dirigido por Mariano Manzanelli, con los solistas Luz Matas y Gonzalo Llanes Mena. El programa es \"Navidad Nuestra\" y \"Misa Criolla\".",
+   "id": "cena-carmen-exmasterchef-dic17",
+   "t": "Cena a cuatro manos de dos ex MasterChef en Carmen",
+   "zona": "CABA",
+   "barrio": "Palermo",
+   "lugarCorto": "Carmen, Palermo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-17",
+   "fin": "2026-12-17",
+   "cuando": "Jueves 17 de diciembre, 20 h y 22 h",
+   "lugar": "Carmen, restaurante y pastificio",
+   "dir": "Gurruchaga 1428, Palermo",
+   "precio": "pago",
+   "pill": "$65.000",
+   "precioTxt": "$65.000 por persona con dos vinos de Achala incluidos. Reservas por Woki.",
+   "res": "Menú de pasos de una sola noche, con fuego, cabrito ahumado y vinos incluidos, en un restaurante chico de Palermo.",
+   "desc": "Nacho Feibelmann y Aquiles González Sviatschi, rivales en MasterChef 2023, cocinan juntos un menú de cuatro pasos: tortilla a las brasas y surubí en escabeche, agnolotti de choclo asado, cabrito ahumado a leña y duraznos con helado de miel de monte. Incluye un sauvignon blanc y un blend de syrah y malbec de Achala Bodega Exótica, pan de masa madre y agua.",
    "prog": [],
-   "nota": "Si llueve, se hace dentro de la iglesia con capacidad reducida.",
+   "nota": "Dos turnos; cupos limitados.",
    "fuentes": [
     [
-     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
-     "Agenda navideña de San Isidro, Norte en Línea"
+     "https://www.iprofesional.com/actualidad/470311-cuanto-costara-la-cena-que-dos-exmasterchef-daran-en-palermo",
+     "iProfesional"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "La agenda de la Ciudad no muestra el año; se infiere 2026. Confirmar antes de ir.",
+   "id": "el-campo-en-mi-ccr-dic17",
+   "t": "El campo en mí y proyección de Extraordinaria",
+   "cat": "Cine",
+   "ini": "2026-12-17",
+   "fin": "2026-12-17",
+   "cuando": "Jueves 17 de diciembre, 18 h",
+   "precio": "confirmar",
+   "precioTxt": "Precio a confirmar en la agenda de la Ciudad.",
+   "res": "Proyección con charla en el Recoleta, al caer la tarde.",
+   "desc": "El Centro Cultural Recoleta programa El campo en mí junto con la proyección del cortometraje Extraordinaria, los jueves 3, 10 y 17 de diciembre a las 18 h.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/el-campo-en-mi-proyeccion-del-cortometraje-extraordinaria",
+     "Buenos Aires Ciudad, agenda"
     ]
    ],
-   "muni": "San Isidro"
+   "barrio": "Recoleta",
+   "lugarCorto": "Centro Cultural Recoleta",
+   "lugar": "Centro Cultural Recoleta",
+   "dir": "Junín 1930, Recoleta"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "",
+   "pill": "$35.000",
+   "id": "octafonic-niceto",
+   "t": "Octafonic en Niceto Club",
+   "cat": "Recital",
+   "ini": "2026-12-17",
+   "fin": "2026-12-17",
+   "cuando": "Jueves 17 de diciembre, 20 h",
+   "precio": "pago",
+   "precioTxt": "Entradas $35.000 en Venti; 20% de descuento con Comunidad Indie Hoy.",
+   "res": "La big band de rock, electrónica y vientos de Nicolás Sorín, en formato club.",
+   "desc": "Octafonic toca en Niceto Club el jueves 17 de diciembre a las 20 h.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/octafonic-en-niceto-club/",
+     "Indie Hoy, agenda"
+    ]
+   ],
+   "barrio": "Palermo",
+   "lugarCorto": "Niceto Club, Palermo",
+   "lugar": "Niceto Club",
+   "dir": "Cnel. Niceto Vega 5510, Palermo"
   },
   {
    "id": "paseo-navidad",
@@ -1162,6 +2673,264 @@
      "https://turismo.buenosaires.gob.ar/es/article/navidad-en-la-ciudad-0",
      "Paseo Navideño 2025, Turismo Buenos Aires"
     ]
+   ],
+   "barrio": "Palermo"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "",
+   "pill": "Desde $45.200",
+   "id": "zoe-gotusso-coliseo",
+   "t": "Zoe Gotusso presenta Un día de verano",
+   "barrio": "Retiro",
+   "lugarCorto": "Teatro Coliseo, Retiro",
+   "cat": "Recital",
+   "ini": "2026-12-17",
+   "fin": "2026-12-18",
+   "cuando": "Jueves 17 y viernes 18 de diciembre, 20:30",
+   "lugar": "Teatro Coliseo",
+   "dir": "Marcelo T. de Alvear 1125, Retiro",
+   "precio": "pago",
+   "precioTxt": "Entradas desde $45.200 en Ticketek.",
+   "res": "Las canciones de Zoe Gotusso en una sala con la acústica justa para escucharlas.",
+   "desc": "Zoe Gotusso hace dos noches en el Teatro Coliseo para presentar Un día de verano, el jueves 17 y el viernes 18 de diciembre a las 20:30.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/zoe-gotusso-en-teatro-coliseo/",
+     "Indie Hoy, agenda"
+    ],
+    [
+     "https://www.ambito.com/espectaculos/zoe-gotusso-presenta-un-dia-verano-el-teatro-coliseo-como-y-donde-comprar-las-entradas-n6283043",
+     "Ámbito"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [
+    [
+     "19 h",
+     "Annemarie (Mariana Sanguinetti)"
+    ],
+    [
+     "20:30",
+     "Machado (Julián Tagle)"
+    ]
+   ],
+   "nota": "",
+   "id": "estrenos-viernes-malba-dic18",
+   "t": "Annemarie y Machado: estrenos argentinos en Malba",
+   "cat": "Cine",
+   "ini": "2026-12-18",
+   "fin": "2026-12-18",
+   "cuando": "Viernes 18 de diciembre, 19 h y 20:30",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en la boletería online de Malba; valor a confirmar.",
+   "res": "Doble programa de cine argentino reciente para arrancar el viernes.",
+   "desc": "Malba Cine proyecta Annemarie, de Mariana Sanguinetti, a las 19 h, y Machado, de Julián Tagle, a las 20:30.",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "id": "candlelight-navidad-asturiano-dic18",
+   "t": "Candlelight: clásicos de Navidad",
+   "zona": "CABA",
+   "barrio": "Monserrat",
+   "lugarCorto": "Centro Asturiano, Montserrat",
+   "cat": "Música",
+   "ini": "2026-12-18",
+   "fin": "2026-12-18",
+   "cuando": "Viernes 18 de diciembre, 19 h y 21:30",
+   "lugar": "Centro Asturiano de Buenos Aires, sede social",
+   "dir": "Solís 475, Montserrat",
+   "precio": "pago",
+   "pill": "$29.000",
+   "precioTxt": "De $29.000 a $67.500 según zona, en Fever.",
+   "res": "Cuarteto de cuerdas a la luz de las velas con villancicos y clásicos navideños, en un salón antiguo.",
+   "desc": "El Cuarteto Ámbar toca un repertorio navideño a la luz de cientos de velas: Carol of the Bells, O Holy Night, la Danza del hada de azúcar, Last Christmas y All I Want for Christmas Is You, entre otros. Dura unos 60 minutos y tiene ubicaciones asignadas. Hay barra con bebidas y algo para picar.",
+   "prog": [],
+   "nota": "Apto desde 8 años. Las puertas abren 45 minutos antes y no se permite entrar empezado el concierto.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/393111/en",
+     "Fever: Candlelight Christmas Classics"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "No se pudo abrir la ficha completa: programa, intérpretes y año (se infiere 2026) a confirmar.",
+   "id": "concierto-navidad-naciones-unidas",
+   "t": "Concierto de Navidad en Plaza de las Naciones Unidas",
+   "barrio": "Recoleta",
+   "lugarCorto": "Plaza Naciones Unidas, Recoleta",
+   "cat": "Navidad",
+   "ini": "2026-12-18",
+   "fin": "2026-12-19",
+   "cuando": "Viernes 18 y sábado 19 de diciembre, 18 h",
+   "lugar": "Plaza de las Naciones Unidas (Floralis Genérica)",
+   "dir": "Av. Figueroa Alcorta y Av. Pueyrredón, Recoleta",
+   "precio": "confirmar",
+   "precioTxt": "La agenda no indica precio; al ser en una plaza pública suele ser libre, pero hay que confirmarlo.",
+   "res": "Música navideña al aire libre al pie de la Floralis, con el atardecer de verano.",
+   "desc": "La Ciudad anuncia un Concierto de Navidad en la Plaza de las Naciones Unidas el 18 y el 19 de diciembre a las 18 h.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/concierto-de-navidad",
+     "Buenos Aires Ciudad, agenda"
+    ]
+   ]
+  },
+  {
+   "id": "leo16-modelo73-york",
+   "t": "Rodrigo Moscoso: Leo 16 y Modelo 73",
+   "zona": "Zona norte",
+   "barrio": "Olivos",
+   "lugarCorto": "Cine York, Olivos",
+   "cat": "Cine",
+   "ini": "2026-12-18",
+   "fin": "2026-12-18",
+   "cuando": "Viernes 18 de diciembre, 20:30",
+   "lugar": "Cine Teatro York",
+   "dir": "Juan Bautista Alberdi 895, Olivos",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta completar la sala.",
+   "res": "Una película de verano, amigos y un Chevy que se rompe la primera noche.",
+   "desc": "Doble programa de Rodrigo Moscoso: el corto Leo 16 (1996) y Modelo 73 (2001), tres amigos que se compran un auto para el verano en Salta. Desde los 16 años.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/leo-16-modelo-73/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "id": "candlelight-navidad-asturiano-dic19",
+   "t": "Candlelight: clásicos de Navidad",
+   "zona": "CABA",
+   "barrio": "Monserrat",
+   "lugarCorto": "Centro Asturiano, Montserrat",
+   "cat": "Música",
+   "ini": "2026-12-19",
+   "fin": "2026-12-19",
+   "cuando": "Sábado 19 de diciembre, 19 h y 21:30",
+   "lugar": "Centro Asturiano de Buenos Aires, sede social",
+   "dir": "Solís 475, Montserrat",
+   "precio": "pago",
+   "pill": "$29.000",
+   "precioTxt": "De $29.000 a $67.500 según zona, en Fever.",
+   "res": "Segunda fecha del concierto navideño a la luz de las velas, ideal antes de una cena del sábado.",
+   "desc": "El Cuarteto Ámbar toca un repertorio navideño a la luz de cientos de velas: Carol of the Bells, O Holy Night, la Danza del hada de azúcar, Last Christmas y All I Want for Christmas Is You, entre otros. Dura unos 60 minutos y tiene ubicaciones asignadas.",
+   "prog": [],
+   "nota": "Apto desde 8 años. Las puertas abren 45 minutos antes.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/393111/en",
+     "Fever: Candlelight Christmas Classics"
+    ]
+   ]
+  },
+  {
+   "id": "tren-fluvial-pin-de-fartie-york",
+   "t": "Cine argentino nuevo: Pin de fartie y El tren fluvial",
+   "zona": "Zona norte",
+   "barrio": "Olivos",
+   "lugarCorto": "Cine York, Olivos",
+   "cat": "Cine",
+   "ini": "2026-12-19",
+   "fin": "2026-12-19",
+   "cuando": "Sábado 19 de diciembre, 18 h y 20:30",
+   "lugar": "Cine Teatro York",
+   "dir": "Juan Bautista Alberdi 895, Olivos",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta completar la sala.",
+   "res": "Lo último de Moguillansky y la ópera prima de Lorenzo Ferro, el actor de El Ángel.",
+   "desc": "A las 18 h, Pin de fartie (Alejo Moguillansky, 2025), inspirada en Beckett, entre cine, teatro y música. A las 20:30, El tren fluvial (Lorenzo Ferro y Lucas A. Vignale, 2026): un chico de 9 años que baila malambo en un pueblo y sueña con llegar en tren a Buenos Aires.",
+   "prog": [
+    [
+     "18 h",
+     "Pin de fartie"
+    ],
+    [
+     "20:30",
+     "El tren fluvial"
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/pin-de-fartie/",
+     "Municipio de Vicente López"
+    ],
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/el-tren-fluvial/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "",
+   "id": "tren-fluvial-malba-dic19",
+   "t": "El tren fluvial, de Lorenzo Ferro y Lucas Vignale",
+   "cat": "Cine",
+   "ini": "2026-12-19",
+   "fin": "2026-12-19",
+   "cuando": "Sábado 19 de diciembre, 20 h",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en la boletería online de Malba; valor a confirmar.",
+   "res": "Cine argentino nuevo los sábados a la noche, con Los vencedores a continuación.",
+   "desc": "Malba Cine proyecta El tren fluvial, de Lorenzo Ferro y Lucas A. Vignale, los sábados 12, 19 y 26 de diciembre a las 20 h. Los sábados también se dan El fantasma (18 h) y Los vencedores, de Pablo Aparo (22:15).",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "id": "esteban-fioroni-tango-torre-ader",
+   "t": "Esteban Fioroni Cuarteto de tango",
+   "zona": "Zona norte",
+   "barrio": "Villa Adelina",
+   "lugarCorto": "Torre Ader, Villa Adelina",
+   "cat": "Música",
+   "ini": "2026-12-19",
+   "fin": "2026-12-19",
+   "cuando": "Sábado 19 de diciembre, 19 h",
+   "lugar": "Torre Ader",
+   "dir": "Triunvirato 3400, Villa Adelina",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, acceso libre.",
+   "res": "Tango contemporáneo con viola, piano, bandoneón y contrabajo al pie de la Torre Ader.",
+   "desc": "El violista y arreglador Esteban Fioroni presenta composiciones propias y nuevas versiones de clásicos con su cuarteto. Invitada: la cantante Chantal Polonuer. Desde los 13 años.",
+   "prog": [],
+   "nota": "La Torre Ader está en el lado de Vicente López de Villa Adelina.",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/esteban-fioroni-cuarteto-de-tango/",
+     "Municipio de Vicente López"
+    ]
    ]
   },
   {
@@ -1186,7 +2955,8 @@
      "https://www.iprofesional.com/actualidad/470398-libros-descuentos-y-una-gran-novedad-asi-sera-la-noche-de-las-librerias-2026",
      "La Noche de las Librerías 2026, iProfesional"
     ]
-   ]
+   ],
+   "barrio": "San Nicolás"
   },
   {
    "id": "misa-criolla-beccar",
@@ -1211,7 +2981,84 @@
      "Agenda navideña de San Isidro, Norte en Línea"
     ]
    ],
-   "muni": "San Isidro"
+   "muni": "San Isidro",
+   "barrio": "Beccar"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "",
+   "pill": "$20.000",
+   "id": "sara-hebe-niceto",
+   "t": "Sara Hebe en Niceto Club",
+   "cat": "Recital",
+   "ini": "2026-12-19",
+   "fin": "2026-12-19",
+   "cuando": "Sábado 19 de diciembre, 20 h",
+   "precio": "pago",
+   "precioTxt": "Entradas $20.000 en Venti; 20% de descuento con Comunidad Indie Hoy.",
+   "res": "Rap, cumbia y electrónica con la energía de una de las artistas más filosas del under.",
+   "desc": "Sara Hebe cierra el año en Niceto Club el sábado 19 de diciembre a las 20 h.",
+   "fuentes": [
+    [
+     "https://indiehoy.com/agenda/sara-hebe-niceto-club/",
+     "Indie Hoy, agenda"
+    ]
+   ],
+   "barrio": "Palermo",
+   "lugarCorto": "Niceto Club, Palermo",
+   "lugar": "Niceto Club",
+   "dir": "Cnel. Niceto Vega 5510, Palermo"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "La agenda de la Ciudad no muestra el año; se infiere 2026. Confirmar antes de ir.",
+   "id": "rutas-salvajes-ccr",
+   "t": "Un camino para dos, ciclo Rutas salvajes",
+   "cat": "Cine",
+   "ini": "2026-12-19",
+   "fin": "2026-12-19",
+   "cuando": "Sábado 19 de diciembre, 18 h",
+   "precio": "confirmar",
+   "precioTxt": "Precio a confirmar en la agenda de la Ciudad.",
+   "res": "Una película de ruta en pantalla grande, dentro del ciclo de películas de ruta del Recoleta.",
+   "desc": "El Centro Cultural Recoleta proyecta Un camino para dos dentro del ciclo Rutas salvajes, el 19 de diciembre a las 18 h.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/un-camino-para-dos-rutas-salvajes",
+     "Buenos Aires Ciudad, agenda"
+    ]
+   ],
+   "barrio": "Recoleta",
+   "lugarCorto": "Centro Cultural Recoleta",
+   "lugar": "Centro Cultural Recoleta",
+   "dir": "Junín 1930, Recoleta"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "La agenda indica domingos de diciembre; confirmar cada fecha en la web.",
+   "id": "borges-llinas-malba-dic20",
+   "t": "Biografía de Jorge Luis Borges, de Mariano Llinás",
+   "cat": "Cine",
+   "ini": "2026-12-20",
+   "fin": "2026-12-20",
+   "cuando": "Domingo 20 de diciembre, 18 h",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en la boletería online de Malba; valor a confirmar.",
+   "res": "El estreno de Llinás sobre Borges, en la sala que mejor cuida el cine argentino.",
+   "desc": "Malba Cine programa los domingos de diciembre a las 18 h el estreno Biografía de Jorge Luis Borges, de Mariano Llinás. Ese mismo día, a las 16 h, se proyecta LS83, de Herman Szwarcbart.",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
   },
   {
    "id": "circuito-estaciones",
@@ -1240,6 +3087,98 @@
      "https://buenosaires.gob.ar/gcaba_historico/noticias/circuito-de-las-estaciones-cortes-de-transito-programados-para-el-domingo",
      "Circuito de las Estaciones 2024, cortes de tránsito"
     ]
+   ],
+   "barrio": "Palermo"
+  },
+  {
+   "id": "lorena-vega-la-sombra-york",
+   "t": "Érase una vez: Lorena Vega presenta La sombra",
+   "zona": "Zona norte",
+   "barrio": "Olivos",
+   "lugarCorto": "Cine York, Olivos",
+   "cat": "Cine",
+   "ini": "2026-12-20",
+   "fin": "2026-12-20",
+   "cuando": "Domingo 20 de diciembre, 20 h",
+   "lugar": "Cine Teatro York",
+   "dir": "Juan Bautista Alberdi 895, Olivos",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta completar la sala.",
+   "res": "Lorena Vega charla antes de un documental sobre la casa que Héctor Olivera construyó en San Isidro.",
+   "desc": "En el ciclo Érase una vez, un artista presenta una película. Lorena Vega eligió La sombra, de Javier Olivera, que parte de la demolición de la casa familiar y mezcla Super 8 casero con archivo para hablar de memoria e infancia. Apto todo público.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/erase-una-vez-conlorena-vega-proyeccion-de-la-sombra/",
+     "Municipio de Vicente López"
+    ]
+   ]
+  },
+  {
+   "id": "jury-experience-asesinato-dic20",
+   "t": "The Jury Experience: el asesinato del millón de dólares",
+   "zona": "CABA",
+   "barrio": "San Telmo",
+   "lugarCorto": "Teatro Margarita Xirgu, San Telmo",
+   "cat": "Alternativo",
+   "ini": "2026-12-20",
+   "fin": "2026-12-20",
+   "cuando": "Domingo 20 de diciembre, 18:30",
+   "lugar": "Teatro Margarita Xirgu (Casal de Catalunya)",
+   "dir": "Chacabuco 875, San Telmo",
+   "precio": "pago",
+   "pill": "$43.000",
+   "precioTxt": "Zona A $43.000 y Premium $51.000 en Fever; las ubicaciones más baratas figuraban agotadas.",
+   "res": "Edición limitada del juicio interactivo, con otro caso para quienes ya fueron al primero.",
+   "desc": "Otro caso del formato de juicio inmersivo en el que el público actúa como jurado: debate, cuestiona motivos y vota durante la función para decidir el veredicto. Dura unos 60 minutos, es en castellano y es apto desde 12 años.",
+   "prog": [],
+   "nota": "La página lista también 16 h, pero la única función confirmada del 20 de diciembre es a las 18:30.",
+   "fuentes": [
+    [
+     "https://feverup.com/m/368674/en",
+     "Fever: The Jury Experience, The Million-Dollar Murder"
+    ]
+   ]
+  },
+  {
+   "id": "toy-story-5-godzilla-munro",
+   "t": "Toy Story 5 y Godzilla Minus Zero en Munro",
+   "zona": "Zona norte",
+   "barrio": "Munro",
+   "lugarCorto": "CC Munro",
+   "cat": "Cine",
+   "ini": "2026-12-20",
+   "fin": "2026-12-20",
+   "cuando": "Domingo 20 de diciembre, 16:30 y 18:30",
+   "lugar": "Centro Cultural Munro",
+   "dir": "Vélez Sarsfield 4650, Munro",
+   "precio": "gratis",
+   "pill": "Gratis",
+   "precioTxt": "Gratis, por orden de llegada.",
+   "res": "Estrenos recientes gratis: una para chicos y otra para fans del monstruo.",
+   "desc": "El Centro Cultural Munro pasa Toy Story 5 a las 16:30 y Godzilla Minus Zero a las 18:30. Ese día en el York también hay Cuando Harry conoció a Sally a las 18 h.",
+   "prog": [
+    [
+     "16:30",
+     "Toy Story 5"
+    ],
+    [
+     "18:30",
+     "Godzilla Minus Zero"
+    ]
+   ],
+   "nota": "Datos de horario y sala tomados del listado de la agenda municipal; las fichas no se leyeron una por una.",
+   "fuentes": [
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/toy-story-5/",
+     "Municipio de Vicente López"
+    ],
+    [
+     "https://www.vicentelopez.gov.ar/cultura/evento/godzilla-minus-zero/",
+     "Municipio de Vicente López"
+    ]
    ]
   },
   {
@@ -1265,7 +3204,110 @@
      "Agenda navideña de San Isidro, Norte en Línea"
     ]
    ],
-   "muni": "San Isidro"
+   "muni": "San Isidro",
+   "barrio": "Martínez"
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "",
+   "id": "tren-fluvial-malba-dic26",
+   "t": "El tren fluvial, de Lorenzo Ferro y Lucas Vignale",
+   "cat": "Cine",
+   "ini": "2026-12-26",
+   "fin": "2026-12-26",
+   "cuando": "Sábado 26 de diciembre, 20 h",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en la boletería online de Malba; valor a confirmar.",
+   "res": "Cine argentino nuevo los sábados a la noche, con Los vencedores a continuación.",
+   "desc": "Malba Cine proyecta El tren fluvial, de Lorenzo Ferro y Lucas A. Vignale, los sábados 12, 19 y 26 de diciembre a las 20 h. Los sábados también se dan El fantasma (18 h) y Los vencedores, de Pablo Aparo (22:15).",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "La agenda indica domingos de diciembre; confirmar cada fecha en la web.",
+   "id": "borges-llinas-malba-dic27",
+   "t": "Biografía de Jorge Luis Borges, de Mariano Llinás",
+   "cat": "Cine",
+   "ini": "2026-12-27",
+   "fin": "2026-12-27",
+   "cuando": "Domingo 27 de diciembre, 18 h",
+   "precio": "confirmar",
+   "precioTxt": "Entradas en la boletería online de Malba; valor a confirmar.",
+   "res": "El estreno de Llinás sobre Borges, en la sala que mejor cuida el cine argentino.",
+   "desc": "Malba Cine programa los domingos de diciembre a las 18 h el estreno Biografía de Jorge Luis Borges, de Mariano Llinás. Ese mismo día, a las 16 h, se proyecta LS83, de Herman Szwarcbart.",
+   "barrio": "Palermo",
+   "lugarCorto": "Malba, Palermo",
+   "lugar": "Malba, Museo de Arte Latinoamericano de Buenos Aires",
+   "dir": "Av. Figueroa Alcorta 3415, Palermo",
+   "fuentes": [
+    [
+     "https://malba.org.ar/en",
+     "Malba, agenda"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "Horario no publicado en la fuente.",
+   "pill": "$350.000",
+   "id": "ano-nuevo-mishiguene",
+   "t": "Año Nuevo en Mishiguene",
+   "barrio": "Palermo",
+   "lugarCorto": "Mishiguene, Palermo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-31",
+   "fin": "2026-12-31",
+   "cuando": "Jueves 31 de diciembre, cena; hora a confirmar",
+   "lugar": "Mishiguene",
+   "dir": "Lafinur 3368, Palermo",
+   "precio": "pago",
+   "precioTxt": "$350.000 por persona, con reserva.",
+   "res": "Cocina judía de autor y fiesta propia después del brindis.",
+   "desc": "Mishiguene arma una cena de Año Nuevo con tragos de bienvenida, platos para compartir, principal festivo, postres, café y mesa dulce. Después sigue la Fiesta Mishiguene.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/planazos-para-recibir-ano-nuevo-en-buenos-aires-sofitel-recoleta-enero-sheraton",
+     "Time Out Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "zona": "CABA",
+   "prog": [],
+   "nota": "Horario no publicado en la fuente.",
+   "pill": "USD 190",
+   "id": "ano-nuevo-enero-costanera",
+   "t": "Año Nuevo frente al río en Enero Costanera",
+   "barrio": "Costanera Norte",
+   "lugarCorto": "Enero, Costanera Norte",
+   "cat": "Gastronomía",
+   "ini": "2026-12-31",
+   "fin": "2026-12-31",
+   "cuando": "Jueves 31 de diciembre, cena; hora a confirmar",
+   "lugar": "Enero Costanera",
+   "dir": "Av. Rafael Obligado 7180, Costanera Norte",
+   "precio": "pago",
+   "precioTxt": "USD 190 por persona; menú infantil (5 a 10 años) USD 95. Se paga el total al reservar.",
+   "res": "Fuegos artificiales sobre el río, open bar y música en vivo hasta el DJ.",
+   "desc": "Enero Costanera propone una cena de cuatro pasos a orillas del río con open bar, brindis, mesa dulce, fuegos artificiales y música en vivo, seguida de DJ.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/planazos-para-recibir-ano-nuevo-en-buenos-aires-sofitel-recoleta-enero-sheraton",
+     "Time Out Buenos Aires"
+    ]
+   ]
   },
   {
    "id": "san-silvestre",
@@ -1294,7 +3336,8 @@
      "https://www.canal26.com/general/2025/12/04/llega-la-san-silvestre-buenos-aires-2025-la-carrera-iconica-para-despedir-el-ano-asi-sera-la-remera-oficial-y-el-recorrido-por-la-ciudad/",
      "San Silvestre 2025, Canal 26"
     ]
-   ]
+   ],
+   "barrio": "Microcentro"
   }
  ]
 }

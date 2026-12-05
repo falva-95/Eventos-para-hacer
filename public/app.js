@@ -113,10 +113,11 @@ function rotuloEspecial(s){ return DIAS_ESPECIALES[s] || FERIADOS[s.slice(5)] ||
 
 /* ---------- categorías ---------- */
 var GRUPOS = [
-  {k:'musica', n:'Música y shows', c:['Música','Recital','Concierto','Espectáculo','Teatro musical','Humor','Danza','Baile']},
+  {k:'musica', n:'Música y shows', c:['Música','Recital','Concierto','Espectáculo','Teatro musical','Teatro','Humor','Danza','Baile']},
+  {k:'salidas', n:'Salidas distintas', c:['Fiesta','Alternativo','Juegos','Cata']},
   {k:'ferias', n:'Ferias y comida', c:['Feria','Gastronomía']},
   {k:'arte', n:'Arte, libros y cine', c:['Arte y libros','Libros','Libros y música','Muestras','Cine','Casa museo','Museo y paseo']},
-  {k:'aire', n:'Aire libre y deporte', c:['Paseo','Ambiente','Running']},
+  {k:'aire', n:'Aire libre y deporte', c:['Paseo','Ambiente','Running','Deporte']},
   {k:'navidad', n:'Navidad y talleres', c:['Navidad','Taller','Festival']},
   {k:'otros', n:'Otros', c:[]}
 ];
@@ -177,7 +178,7 @@ function pasa(e, sinCats, conOcultos){
 }
 function pasaQuery(e){
   if(!query) return true;
-  var hay = norm([e.t, e.res, e.lugarCorto, e.lugar, e.cat, e.zona].join(' '));
+  var hay = norm([e.t, e.res, e.lugarCorto, e.lugar, e.cat, e.zona, e.barrio || ''].join(' '));
   var words = norm(query).split(/\s+/).filter(Boolean);
   for(var i = 0; i < words.length; i++) if(hay.indexOf(words[i]) < 0) return false;
   return true;

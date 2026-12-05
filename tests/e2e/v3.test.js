@@ -117,7 +117,8 @@ async function day(p, d){ await p.click(`.day[data-d="${d}"]`); await wait(p, 45
     await p.click('#hide'); await wait(p, 450);
     ok(await p.isVisible('#lista') && (await p.$$('a.row[href="#evento-muestras-centros"]')).length === 0, 'hidden gone from agenda');
     ok(/^Ocultaste /.test(await p.$eval('#toastMsg', e => e.textContent)) && await p.$eval('#toastAct', e => e.textContent) === 'Deshacer', 'toast Ocultaste + Deshacer');
-    ok(!(await p.$eval('.day[data-d="2026-12-13"]', e => e.classList.contains('has'))), 'hidden removed from dots');
+    const otros13 = EVENTS.eventos.some(e => e.id !== 'muestras-centros' && e.ini <= '2026-12-13' && '2026-12-13' <= e.fin && (Date.parse(e.fin) - Date.parse(e.ini)) / 864e5 + 1 < 7);
+    ok((await p.$eval('.day[data-d="2026-12-13"]', e => e.classList.contains('has'))) === otros13, 'hidden removed from dots');
     await p.click('#toastAct'); await wait(p, 450);
     ok(await p.$eval('.day[data-d="2026-12-13"]', e => e.classList.contains('has')) && (await p.$$('a.row[href="#evento-muestras-centros"]')).length === 1, 'Deshacer unhides');
     await p.click('a.row[href="#evento-muestras-centros"]'); await wait(p, 450);

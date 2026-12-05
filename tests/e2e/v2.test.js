@@ -1,4 +1,10 @@
 const { chromium } = require('playwright');
+const EVENTS = JSON.parse(require('fs').readFileSync(__dirname + '/site/events.json', 'utf8'));
+const largo = e => (new Date(e.fin) - new Date(e.ini)) / 864e5 + 1 >= 7;
+const CATS_FA = ['Feria','Gastronomía','Arte y libros','Libros','Libros y música','Muestras','Cine','Casa museo','Museo y paseo'];
+const catDe = h => (EVENTS.eventos.find(e => '#evento-' + e.id === h) || {}).cat;
+// primer día (después del 5) sin planes cortos gratis en CABA, para probar el estado vacío
+const DIA_VACIO = (() => { for (let t = Date.parse('2026-12-06'); t <= Date.parse('2027-01-04'); t += 864e5) { const d = new Date(t).toISOString().slice(0,10); if (!EVENTS.eventos.some(e => e.ini <= d && d <= e.fin && !largo(e) && e.zona === 'CABA' && e.precio === 'gratis')) return d; } })();
 let fails = 0;
 function ok(c, m){ console.log((c?'PASS ':'FAIL ') + m); if(!c) fails++; }
 (async () => {
@@ -29,7 +35,7 @@ function ok(c, m){ console.log((c?'PASS ':'FAIL ') + m); if(!c) fails++; }
     ok(['villa-ocampo','feria-plaza-mitre','talleres-si'].every(id=>abIds.includes('#evento-'+id)), 'long events in abiertos: '+abIds.length);
     // hours sorted
     const horas = await p.$$eval('.agenda .row .hora', els=>els.map(e=>e.textContent));
-    ok(horas[0]==='10:00' && horas.join(',')===[...horas].sort((a,b)=>(a==='—')-(b==='—')|| (+a.split(':')[0]*60+ +a.split(':')[1])-(+b.split(':')[0]*60+ +b.split(':')[1])).join(','), 'hours sorted '+horas.join(' '));
+    ok(horas.length > 0 && horas.join(',')===[...horas].sort((a,b)=>(a==='—')-(b==='—')|| (+a.split(':')[0]*60+ +a.split(':')[1])-(+b.split(':')[0]*60+ +b.split(':')[1])).join(','), 'hours sorted '+horas.join(' '));
     // details toggle
     await p.click('.abiertos summary'); await p.waitForTimeout(250);
     ok(await p.$eval('.abiertos', e=>e.open), 'abiertos opens');
@@ -81,7 +87,7 @@ function ok(c, m){ console.log((c?'PASS ':'FAIL ') + m); if(!c) fails++; }
     await p.keyboard.press('Escape'); await p.waitForTimeout(400);
     ok(await p.$eval('#sheetWrap', e=>e.hidden), 'sheet closes on Esc');
     const cats6 = await p.$$eval('.agenda .row', els=>els.map(e=>decodeURIComponent(e.getAttribute('href'))));
-    ok(cats6.length>0 && cats6.every(h=>/los-ombues|kiki-munro|cocina-italiana|feria-migra|street-market/.test(h)), 'category groups filter: '+cats6.join(' '));
+    ok(cats6.length>0 && cats6.every(h=>CATS_FA.includes(catDe(h))), 'category groups filter: '+cats6.join(' '));
     // drag to close
     await p.click('#openSheet'); await p.waitForTimeout(450);
     const g = await p.$eval('#grip', e=>{const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2};});
@@ -94,12 +100,12 @@ function ok(c, m){ console.log((c?'PASS ':'FAIL ') + m); if(!c) fails++; }
     await p.click('#clear'); await p.waitForTimeout(200);
     // empty state: Zona norte + gratis on Dec 9?
     await p.click('#seg [data-z="CABA"]'); await p.click('.switch');
-    await p.click('.day[data-d="2026-12-10"]'); await p.waitForTimeout(450);
+    await p.click('.day[data-d="'+DIA_VACIO+'"]'); await p.waitForTimeout(450);
     const emp = await p.$('.empty [data-next]');
-    ok(!!emp, 'empty state shown on Dec 10 CABA+gratis');
+    ok(!!emp, 'empty state shown on '+DIA_VACIO+' CABA+gratis');
     if (emp) { await emp.click(); await p.waitForTimeout(450);
       const d = await p.$eval('.day[aria-selected=true]', e=>e.dataset.d);
-      ok(d > '2026-12-10' && (await p.$$('.agenda .row')).length>0, 'empty button -> next day with plans '+d); }
+      ok(d > DIA_VACIO && (await p.$$('.agenda .row')).length>0, 'empty button -> next day with plans '+d); }
     await p.click('#clear'); await p.waitForTimeout(200);
     // search
     await p.click('.day[data-d="2026-12-05"]'); await p.waitForTimeout(450);

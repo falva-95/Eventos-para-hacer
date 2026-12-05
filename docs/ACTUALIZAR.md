@@ -3,7 +3,7 @@
 Este procedimiento lo sigue la tarea programada los días 1 y 16 de cada mes. También sirve para hacerlo a mano.
 
 ## Objetivo
-Reescribir `public/events.json` con los eventos de **hoy a hoy + 30 días** en **CABA y zona norte** (San Isidro, Vicente López, Tigre/Nordelta y alrededores), validarlo y hacer push a `main`. Vercel publica solo.
+Reescribir `public/events.json` con los eventos de **hoy a hoy + 30 días** en **CABA y zona norte**, con foco en Saavedra, Núñez, Belgrano, Villa Urquiza, Palermo, Recoleta, Retiro, Olivos, Vicente López, San Isidro, Tigre/Nordelta, Pilar y Escobar, más salidas alternativas (fiestas, shows chicos, cenas a puertas cerradas, catas, juegos), validarlo y hacer push a `main`. Vercel publica solo.
 
 ## Pasos
 1. Calculá `HOY` (fecha de Buenos Aires, AAAA-MM-DD) y `HASTA` = HOY + 30 días.
@@ -13,7 +13,7 @@ Reescribir `public/events.json` con los eventos de **hoy a hoy + 30 días** en *
    - Municipios: San Isidro, Vicente López, Tigre (y notas de Norte en Línea, Norte Informa, sprensalibre, Locally, Qué Pasa Web)
    - Medios y agendas: Time Out Buenos Aires, Ciudad Capital, El Economista, Baires Secreta, iProfesional, Oazis, Eventbrite
    - Buscá también fechas especiales del período (feriados, fiestas, festivales de verano, ferias, recitales grandes, carreras).
-   Apuntá a 30 a 60 eventos, mezclando gratis y pagos, CABA y zona norte, y distintas categorías.
+   Apuntá a 80 a 120 eventos, mezclando gratis y pagos y distintas categorías, cubriendo cada barrio de la lista y sumando planes alternativos según los gustos guardados en `docs/GUSTOS.md` (si existe).
 4. Armá cada evento con el formato exacto de abajo. Reglas:
    - Español rioplatense (vos), sin emojis, frases cortas y concretas.
    - `precio`: `gratis` solo si la fuente lo confirma; `pago` si tiene costo; `confirmar` si no figura.
@@ -21,6 +21,8 @@ Reescribir `public/events.json` con los eventos de **hoy a hoy + 30 días** en *
    - `muni: "San Isidro"` en los eventos del partido de San Isidro (Martínez, Beccar, Boulogne, Villa Adelina, Acassuso).
    - `fuentes`: al menos un link real (http/https) que hayas leído.
    - `id`: minúsculas y guiones, único.
+   - `barrio`: barrio de CABA o localidad de zona norte (ej. "Núñez", "Olivos", "Pilar").
+   - `cat` de esta lista: Música, Recital, Concierto, Fiesta, Humor, Teatro, Danza, Baile, Feria, Gastronomía, Cata, Arte y libros, Muestras, Cine, Museo y paseo, Paseo, Ambiente, Running, Deporte, Navidad, Taller, Festival, Juegos, Alternativo.
 5. Encabezado: `actualizado` = HOY, `desde` = HOY, `hasta` = HASTA, `zonas` = "CABA y zona norte", `nota` = "Datos de la agenda oficial de la Ciudad, notas municipales y medios. Lo marcado como sin confirmar no figura en la fuente: verificalo antes de ir."
 6. Validá y podá: `node scripts/validate-events.mjs public/events.json --prune HOY`. Si hay errores, corregilos y repetí hasta `OK`.
 7. Corré los tests: `node --test 'scripts/*.test.mjs'`.
