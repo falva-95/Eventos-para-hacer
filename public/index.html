@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eventos</title>
 <meta name="description" content="Eventos de los próximos 30 días en CABA y zona norte.">
-<meta name="theme-color" content="#0d6b6b">
+<meta name="theme-color" content="#f4f1ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12191d" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -14,40 +15,80 @@
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
 <main class="wrap" id="app">
   <div id="banners" aria-live="polite"></div>
 
-  <section id="lista">
-    <header class="head">
-      <h1>Próximos 30 días</h1>
-      <p id="sub">Cargando eventos…</p>
+  <section id="lista" class="view">
+    <header class="head" id="head">
+      <div class="head-row" id="headTitle">
+        <h1>Eventos para hacer</h1>
+        <button type="button" class="icon-btn" id="openSearch" aria-label="Buscar">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+        </button>
+      </div>
+      <form class="head-row searchbar" id="searchBar" role="search" hidden>
+        <label for="q" class="sr-only">Buscar eventos</label>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+        <input id="q" type="search" placeholder="Buscar por nombre, lugar o tipo" autocomplete="off" enterkeyhint="search">
+        <button type="button" class="text-btn" id="closeSearch">Cancelar</button>
+      </form>
+      <p class="sub" id="sub">Cargando eventos…</p>
     </header>
 
-    <div class="filters" role="group" aria-label="Filtros">
-      <button type="button" class="chip" data-f="todos" aria-pressed="true">Todos</button>
-      <button type="button" class="chip" data-f="finde" aria-pressed="false">Este finde</button>
-      <button type="button" class="chip" data-f="CABA" aria-pressed="false">CABA</button>
-      <button type="button" class="chip" data-f="Zona norte" aria-pressed="false">Zona norte</button>
-      <button type="button" class="chip" data-f="sanisidro" aria-pressed="false">San Isidro</button>
-      <button type="button" class="chip" data-f="gratis" aria-pressed="false">Gratis confirmado</button>
+    <div class="strip" id="strip">
+      <button type="button" class="finde" id="finde">Finde</button>
+      <div class="days" id="days" role="listbox" aria-label="Elegí un día">
+        <div class="days-track" id="daysTrack"><span class="sel" id="sel" aria-hidden="true"></span></div>
+      </div>
     </div>
 
-    <div class="search">
-      <label for="q" class="sr-only">Buscar eventos</label>
-      <input id="q" type="search" placeholder="Buscar por nombre, lugar o tipo" autocomplete="off" enterkeyhint="search">
+    <div class="filters" id="filters">
+      <div class="seg" role="radiogroup" aria-label="Dónde" id="seg">
+        <button type="button" role="radio" data-z="todo" aria-checked="true">Todo</button>
+        <button type="button" role="radio" data-z="CABA" aria-checked="false">CABA</button>
+        <button type="button" role="radio" data-z="Zona norte" aria-checked="false">Zona norte</button>
+      </div>
+      <div class="filters-row">
+        <button type="button" class="que" id="openSheet" aria-haspopup="dialog" aria-controls="sheet">
+          <span id="queTxt">Qué hacer</span>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <button type="button" class="text-btn" id="clear" hidden>Limpiar</button>
+        <label class="switch">
+          <input type="checkbox" id="gratis">
+          <span class="track" aria-hidden="true"></span>
+          <span>Solo gratis</span>
+        </label>
+      </div>
+      <label class="si" id="siRow" hidden>
+        <input type="checkbox" id="si">
+        <span>Solo San Isidro</span>
+      </label>
     </div>
 
-    <p class="count" id="count" aria-live="polite"></p>
-    <div id="results"></div>
+    <div id="results" aria-live="polite"></div>
     <footer class="foot" id="foot"></footer>
   </section>
 
-  <section id="detalle" class="det" hidden></section>
+  <section id="detalle" class="det view" hidden></section>
 </main>
+
+<div class="sheet-wrap" id="sheetWrap" hidden>
+  <div class="backdrop" id="backdrop"></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="grip" id="grip" aria-hidden="true"><span></span></div>
+    <div class="sheet-head">
+      <h2 id="sheetTitle">Qué hacer</h2>
+      <button type="button" class="text-btn" id="sheetClear">Limpiar</button>
+    </div>
+    <div class="groups" id="groups"></div>
+    <button type="button" class="sheet-go" id="sheetGo">Ver planes</button>
+  </div>
+</div>
 <script src="./app.js"></script>
 </body>
 </html>

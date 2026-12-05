@@ -2,7 +2,7 @@
  * Subir VERSION cada vez que cambie el shell (HTML/CSS/JS/iconos) para forzar la actualizacion.
  * events.json no necesita cambio de version: va network-first.
  */
-const VERSION = 'eventos-v2';
+const VERSION = 'eventos-v3';
 const SHELL_CACHE = `shell-${VERSION}`;
 const DATA_CACHE = 'data-v1';
 const FONT_CACHE = 'fonts-v1';
