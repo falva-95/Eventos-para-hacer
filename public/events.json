@@ -1,0 +1,1300 @@
+{
+ "actualizado": "2026-12-05",
+ "desde": "2026-12-05",
+ "hasta": "2027-01-04",
+ "zonas": "CABA y zona norte",
+ "nota": "Datos de la agenda oficial de la Ciudad, notas municipales y medios. Lo marcado como sin confirmar no figura en la fuente: verificalo antes de ir.",
+ "eventos": [
+  {
+   "id": "ciudad-joven",
+   "t": "Festival Ciudad Joven BA",
+   "zona": "CABA",
+   "lugarCorto": "Floralis Genérica, Recoleta",
+   "cat": "Festival",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, de 16:30 o 17 a 24 h (las fuentes difieren)",
+   "lugar": "Plaza de las Naciones Unidas, junto a la Floralis Genérica",
+   "dir": "Av. Pres. Figueroa Alcorta 2301, Recoleta",
+   "precio": "gratis",
+   "precioTxt": "Gratis, entrada libre.",
+   "res": "Los Totora festejan 25 años, con DJ, juegos y comida al aire libre.",
+   "desc": "Nueva edición del festival de la Ciudad pensado para adolescentes y jóvenes. El show central es Los Totora, que celebran sus 25 años con invitados sorpresa, y hay un set del DJ Kirāmomo. Además hay karaoke con premios, juegos de kermés, máquina de baile, cabina de fotos, puestos de comida y más de 15 espacios con actividades.",
+   "prog": [],
+   "nota": "Si llueve, pasa al domingo 6, según una de las notas.",
+   "fuentes": [
+    [
+     "https://linda.buenosaires.gob.ar/eventos/festival-ciudad-joven-ba",
+     "Festival Ciudad Joven BA, Linda"
+    ],
+    [
+     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
+     "Fin de semana largo en Buenos Aires, Ciudad Capital"
+    ]
+   ]
+  },
+  {
+   "id": "cocina-italiana",
+   "t": "Festival de Cocina Italiana",
+   "zona": "CABA",
+   "lugarCorto": "Hipódromo de Palermo",
+   "cat": "Gastronomía",
+   "ini": "2026-12-05",
+   "fin": "2026-12-06",
+   "cuando": "Sábado 5 y domingo 6 de diciembre, 12 a 23 h",
+   "lugar": "Hipódromo de Palermo, acceso por Av. del Libertador y Dorrego",
+   "dir": "Av. del Libertador 4101, Palermo",
+   "precio": "gratis",
+   "precioTxt": "Entrada gratuita. La comida y la bebida se pagan aparte.",
+   "res": "Pizzas, pastas, gelato, mercado italiano y exhibición de Vespas y Fiat 600.",
+   "desc": "Puestos con pizzas, pastas, risottos, gelato y tiramisú, además de aperitivos. Hay un mercado de productos italianos, sets de DJ y una exhibición de Vespas y Fiat 600 clásicos.",
+   "prog": [],
+   "nota": "Una de las notas dice que la ficha oficial no informa el precio de la entrada. Otras dos lo describen como entrada gratuita.",
+   "fuentes": [
+    [
+     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
+     "Fin de semana largo en Buenos Aires, Ciudad Capital"
+    ],
+    [
+     "https://eleconomista.com.ar/actualidad/que-hacer-fin-semana-buenos-aires-planes-gratis-don-osvaldo-huracan-n100167",
+     "Qué hacer el fin de semana, El Economista"
+    ]
+   ]
+  },
+  {
+   "id": "luteria",
+   "t": "Luthería en Buenos Aires",
+   "zona": "CABA",
+   "lugarCorto": "Usina del Arte, La Boca",
+   "cat": "Música",
+   "ini": "2026-12-05",
+   "fin": "2026-12-07",
+   "cuando": "Sábado 5 al lunes 7 de diciembre, 14 a 20 h",
+   "lugar": "Usina del Arte, La Boca",
+   "dir": "Agustín R. Caffarena 1, La Boca",
+   "precio": "gratis",
+   "precioTxt": "Gratis.",
+   "res": "Constructores de instrumentos de todo el país, charlas y microconciertos.",
+   "desc": "Muestra de luthiers de distintas regiones del país, que exhiben instrumentos construidos a mano. Incluye charlas y microconciertos para escuchar cómo suenan.",
+   "prog": [],
+   "nota": "El lunes 7 es la última jornada. El martes 8 la Usina del Arte cierra por el feriado.",
+   "fuentes": [
+    [
+     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
+     "Fin de semana largo en Buenos Aires, Ciudad Capital"
+    ]
+   ]
+  },
+  {
+   "id": "feria-migra",
+   "t": "Feria Migra",
+   "zona": "CABA",
+   "lugarCorto": "Museo Moderno, San Telmo",
+   "cat": "Arte y libros",
+   "ini": "2026-12-05",
+   "fin": "2026-12-06",
+   "cuando": "Sábado 5 y domingo 6 de diciembre, 14 a 21 h",
+   "lugar": "Museo de Arte Moderno de Buenos Aires",
+   "dir": "Av. San Juan 350, San Telmo",
+   "precio": "gratis",
+   "pill": "Gratis con alimento",
+   "precioTxt": "La entrada es un alimento no perecedero, según la nota.",
+   "res": "103 proyectos de edición independiente, arte impreso y serigrafía.",
+   "desc": "Feria de publicaciones, arte impreso, editoriales independientes y serigrafía, en su primera edición en el Museo Moderno. Reúne 103 proyectos, con presentaciones y conversatorios sobre el trabajo editorial.",
+   "prog": [
+    [
+     "Sábado 5 · después de la feria",
+     "Fiesta AFTERMIGRA en Casa Lotus, Defensa 1213, San Telmo. Su precio no figura."
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/agenda-semana",
+     "Agenda de la semana, Time Out"
+    ]
+   ]
+  },
+  {
+   "id": "naesqui",
+   "t": "Naesqui Fest",
+   "zona": "CABA",
+   "lugarCorto": "Villa Ortúzar",
+   "cat": "Libros y música",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, desde las 16 h",
+   "lugar": "Esquina de Charlone y 14 de Julio, Villa Ortúzar",
+   "dir": "Charlone y 14 de Julio, Villa Ortúzar",
+   "precio": "gratis",
+   "precioTxt": "Gratis.",
+   "res": "Fiesta al aire libre de una librería, con escritores, músicos y libros.",
+   "desc": "Segunda edición del festival que organiza la librería Naesqui en una esquina del barrio. Hay escritores, artistas y músicos, actividades para todas las edades y venta de libros.",
+   "prog": [],
+   "nota": "La nota no detalla la grilla de artistas ni los horarios.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/agenda-semana",
+     "Agenda de la semana, Time Out"
+    ]
+   ]
+  },
+  {
+   "id": "nelken-line",
+   "t": "Nelken Line, Festival No Convencional",
+   "zona": "CABA",
+   "lugarCorto": "Riachuelo, La Boca",
+   "cat": "Danza",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, 19 h",
+   "lugar": "Sale frente a Fundación Proa y sigue por los márgenes del Riachuelo",
+   "dir": "Av. Pedro de Mendoza 1929, La Boca",
+   "precio": "gratis",
+   "precioTxt": "Gratis. Para sumarte a bailar hay que completar un formulario.",
+   "res": "Una procesión de gente bailando en línea la coreografía de Pina Bausch.",
+   "desc": "Versión participativa de Nelken Line, la coreografía de Pina Bausch, en la sexta edición del Festival No Convencional. Las personas se mueven en una línea que recorre la ribera del Riachuelo. Podés mirar o participar.",
+   "prog": [],
+   "nota": "El formulario para participar está en el Instagram @festivalnoconvencional.",
+   "fuentes": [
+    [
+     "https://www.timeout.com/es/buenos-aires/agenda-semana",
+     "Agenda de la semana, Time Out"
+    ]
+   ]
+  },
+  {
+   "id": "trucha-recoleta",
+   "t": "Trucha en el Centro Cultural Recoleta",
+   "zona": "CABA",
+   "lugarCorto": "Capilla del Recoleta",
+   "cat": "Música",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, 19:30",
+   "lugar": "Capilla del Centro Cultural Recoleta",
+   "dir": "Junín 1930, Recoleta",
+   "precio": "gratis",
+   "precioTxt": "Gratis para argentinos y residentes. Ingreso por orden de llegada hasta agotar la capacidad.",
+   "res": "La banda presenta su último disco, \"A Ramiro\", con más de ocho músicos.",
+   "desc": "Recital de Trucha dentro del ciclo \"Canciones al atardecer\". Presenta su último disco, \"A Ramiro\", con más de ocho músicos en escena.",
+   "prog": [],
+   "nota": "Se hace aunque llueva.",
+   "fuentes": [
+    [
+     "https://eleconomista.com.ar/actualidad/que-hacer-fin-semana-buenos-aires-planes-gratis-don-osvaldo-huracan-n100167",
+     "Qué hacer el fin de semana, El Economista"
+    ]
+   ]
+  },
+  {
+   "id": "vivi-circular",
+   "t": "Viví Circular",
+   "zona": "Zona norte",
+   "lugarCorto": "Costa de Vicente López",
+   "cat": "Ambiente",
+   "ini": "2026-12-05",
+   "fin": "2026-12-07",
+   "cuando": "Sábado 5 al lunes 7 de diciembre, 10 a 19 h",
+   "lugar": "Urquiza y el río, Vicente López",
+   "dir": "Urquiza y el río",
+   "precio": "gratis",
+   "precioTxt": "Gratis, acceso libre para todo público.",
+   "res": "Talleres, yoga, bicicleteada y emprendimientos sustentables frente al río.",
+   "desc": "Sexta edición del festival de cuidado del ambiente. Combina talleres, clases al aire libre y emprendimientos sustentables en la costa de Vicente López.",
+   "prog": [
+    [
+     "Sábado 5",
+     "10 h limpieza de la costa · 11:30 y 16:30 h yoga · 13 a 17 h taller de huerta y biodiversidad, cada hora"
+    ],
+    [
+     "Domingo 6",
+     "11 h bicicleteada por la costa · 11:30 y 16:30 h yoga · 13 a 17 h taller de movilidad, cada hora"
+    ],
+    [
+     "Lunes 7",
+     "11:30 y 16:30 h yoga · 13 a 17 h taller de compost, cada hora"
+    ]
+   ],
+   "nota": "Si llueve, se suspende. No figura qué emprendimientos participan.",
+   "fuentes": [
+    [
+     "https://www.sprensalibre.com/2026/12/festival-vivi-circular.html",
+     "Festival Viví Circular"
+    ]
+   ]
+  },
+  {
+   "id": "street-market",
+   "t": "Street Market en Bahía Grande",
+   "zona": "Zona norte",
+   "lugarCorto": "Nordelta, Tigre",
+   "cat": "Feria",
+   "ini": "2026-12-05",
+   "fin": "2026-12-08",
+   "cuando": "Sábado 5 al martes 8 de diciembre, 17 a 23 h",
+   "lugar": "Bahía Grande, Nordelta",
+   "dir": "Av. del Mirador 350, Bahía Grande, Nordelta",
+   "precio": "gratis",
+   "precioTxt": "Libre y gratuita.",
+   "res": "Feria de marcas independientes de moda, arte y diseño junto a la bahía.",
+   "desc": "Feria de emprendedores y marcas independientes de moda, arte, accesorios, decoración y diseño. Funciona los cuatro días del fin de semana largo.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.locally.com.ar/2026/12/04/fin-de-semana-largo-7-propuestas-para-disfrutar-de-tigre-nordelta-y-villa-nueva",
+     "Fin de semana largo en Tigre y Nordelta, Locally"
+    ]
+   ]
+  },
+  {
+   "id": "pink-floyd-bahia",
+   "t": "Tributo a Pink Floyd, THE END",
+   "zona": "Zona norte",
+   "lugarCorto": "Bahía Grande, Nordelta",
+   "cat": "Recital",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, desde las 20:30",
+   "lugar": "Anfiteatro del Faro, Bahía Grande, Nordelta",
+   "dir": "Bahía Grande, Nordelta (la nota no da calle)",
+   "precio": "gratis",
+   "precioTxt": "Libre y gratuita.",
+   "res": "Una banda tributo toca los clásicos de Pink Floyd al aire libre.",
+   "desc": "Espectáculo de la banda THE END, dedicada a la música de Pink Floyd, en el anfiteatro de la bahía.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.locally.com.ar/2026/12/04/fin-de-semana-largo-7-propuestas-para-disfrutar-de-tigre-nordelta-y-villa-nueva",
+     "Fin de semana largo en Tigre y Nordelta, Locally"
+    ]
+   ]
+  },
+  {
+   "id": "tango-para-tres",
+   "t": "Tango para tres",
+   "zona": "Zona norte",
+   "lugarCorto": "Auditorio municipal, Tigre",
+   "cat": "Espectáculo",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, 20 h",
+   "lugar": "Auditorio Municipal Raúl \"Ruso\" Wildemer, Tigre",
+   "dir": "Blandengues 2525, esquina Avellaneda, Tigre",
+   "precio": "gratis",
+   "precioTxt": "Gratis, según Norte Informa.",
+   "res": "Espectáculo de tango en el auditorio municipal de Tigre.",
+   "desc": "Función incluida en la agenda del Municipio de Tigre. Las fuentes lo describen como un espectáculo de tango y teatro.",
+   "prog": [],
+   "nota": "No encontré sinopsis ni elenco.",
+   "fuentes": [
+    [
+     "https://norteinforma.com.ar/que-hacer-zona-norte-5-6-diciembre-2026/",
+     "Qué hacer en Zona Norte, Norte Informa"
+    ]
+   ]
+  },
+  {
+   "id": "lumiton",
+   "t": "Visita al Museo Lumiton y cine",
+   "zona": "Zona norte",
+   "lugarCorto": "Munro, Vicente López",
+   "cat": "Cine",
+   "ini": "2026-12-05",
+   "fin": "2026-12-05",
+   "cuando": "Sábado 5 de diciembre, 17 y 18 h",
+   "lugar": "Museo Lumiton, Munro",
+   "dir": "Sargento Cabral 2354, Munro",
+   "precio": "gratis",
+   "precioTxt": "Actividad no arancelada. Hay que inscribirse online antes.",
+   "res": "Visita guiada al estudio de cine histórico y proyección con Tita Merello.",
+   "desc": "Recorrido guiado por el museo, que funciona en la casona de los antiguos estudios Lumiton, seguido por la proyección de \"Noches de Buenos Aires\" (75 minutos), con Tita Merello.",
+   "prog": [],
+   "nota": "Con inscripción previa en el formulario de Lumiton.",
+   "fuentes": [
+    [
+     "https://www.sprensalibre.com/2026/12/verano-activo.html",
+     "Agenda cultural de Vicente López"
+    ],
+    [
+     "https://norteinforma.com.ar/que-hacer-zona-norte-5-6-diciembre-2026/",
+     "Qué hacer en Zona Norte, Norte Informa"
+    ]
+   ]
+  },
+  {
+   "id": "talleres-si",
+   "t": "Talleres de adornos navideños",
+   "zona": "Zona norte",
+   "lugarCorto": "Plazas de San Isidro",
+   "cat": "Taller",
+   "ini": "2026-12-05",
+   "fin": "2026-12-20",
+   "cuando": "Fines de semana del 5 al 20 de diciembre, 17 a 19 h",
+   "lugar": "Plazas y parques de San Isidro, Boulogne, Martínez, Beccar y Villa Adelina",
+   "dir": "Ver cada fecha",
+   "precio": "confirmar",
+   "precioTxt": "Abiertos a la comunidad. No aclaran precio y se suspenden por lluvia.",
+   "res": "Cada fin de semana armás un adorno distinto en una plaza distinta.",
+   "desc": "Serie de talleres para que chicos y grandes hagan sus propios adornos navideños con distintos materiales, en plazas de todo el distrito.",
+   "prog": [
+    [
+     "Sáb 5",
+     "Adornos en bambú · Plaza Alsina (Alsina y Misiones) · 17 a 19 h"
+    ],
+    [
+     "Sáb 5",
+     "Adornos en porcelana fría · Parque Teniente Estévez, Boulogne (Ipiranga y Malabia) · 17:30 a 19:30 h"
+    ],
+    [
+     "Dom 6",
+     "Adornos bordados · Plaza Almirante Brown, Villa Adelina · 17 a 19 h"
+    ],
+    [
+     "Dom 6",
+     "Tarjetas navideñas · Plaza 9 de Julio, Martínez · 17:30 a 19:30 h"
+    ],
+    [
+     "Sáb 12",
+     "Coronas navideñas · Parque Teniente Estévez, Boulogne · 17 a 19 h"
+    ],
+    [
+     "Dom 13",
+     "Angelitos de Navidad · Plaza Lourdes, Beccar (Posadas y Haedo) · 17 a 19 h"
+    ],
+    [
+     "Sáb 19",
+     "Adornos en bambú · Plaza Olazábal, Boulogne (Olazábal y Uriarte) · 17 a 19 h"
+    ],
+    [
+     "Dom 20",
+     "Servilleteros navideños · Plaza Castiglia, San Isidro (Jacinto Díaz y Garibaldi) · 17 a 19 h"
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
+     "Agenda navideña de San Isidro, Norte en Línea"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "villa-ocampo",
+   "t": "Villa Ocampo",
+   "zona": "Zona norte",
+   "lugarCorto": "Beccar",
+   "cat": "Casa museo",
+   "ini": "2026-12-05",
+   "fin": "2026-12-31",
+   "cuando": "Viernes 12:30 a 18 h. Sábados, domingos y feriados 10 a 19 h",
+   "lugar": "Villa Ocampo, Beccar",
+   "dir": "Beccar (la fuente no da la calle)",
+   "precio": "confirmar",
+   "precioTxt": "La fuente no informa el precio.",
+   "res": "La casa donde vivió Victoria Ocampo, hoy de la UNESCO, para recorrer.",
+   "desc": "Residencia de la escritora Victoria Ocampo, construida en 1891 y declarada Monumento Histórico Nacional. La donó a la UNESCO en 1973. Desde el acuerdo con el Municipio de San Isidro se amplió el acceso: hay varias modalidades de visita, entre ellas el té que menciona el título de la nota.",
+   "prog": [],
+   "nota": "El martes 8 es feriado, así que abre de 10 a 19 h.",
+   "fuentes": [
+    [
+     "https://www.cronista.com/clase/trendy/la-joya-oculta-de-san-isidro-donde-podes-disfrutar-el-te-que-elige-la-realeza-europea-como-visitarla",
+     "Villa Ocampo, El Cronista"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "feria-plaza-mitre",
+   "t": "Feria de artesanos de Plaza Mitre",
+   "zona": "Zona norte",
+   "lugarCorto": "Plaza Mitre, San Isidro",
+   "cat": "Feria",
+   "ini": "2026-12-05",
+   "fin": "2026-12-31",
+   "cuando": "Todos los sábados, domingos y feriados",
+   "lugar": "Plaza Mitre, frente a la Catedral",
+   "dir": "Av. del Libertador 16301, San Isidro",
+   "precio": "confirmar",
+   "precioTxt": "La fuente no aclara el precio de entrada, que suele ser libre en una feria de plaza.",
+   "res": "Feria artesanal fija de fin de semana, frente a la Catedral.",
+   "desc": "Feria de artesanos frente a la Catedral, en la plaza principal del partido. Es un buen cierre después de caminar por el casco histórico y las barrancas.",
+   "prog": [],
+   "nota": "La fuente no da el horario.",
+   "fuentes": [
+    [
+     "https://economiasustentable.com/noticias/san-isidro-que-ver-y-hacer-en-una-excursion-desde-la-ciudad-de-buenos-aires/amp/",
+     "Qué ver y hacer en San Isidro, Economía Sustentable"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "noche-puerto",
+   "t": "Noche del Puerto navideña",
+   "zona": "Zona norte",
+   "lugarCorto": "Puerto de Frutos, Tigre",
+   "cat": "Navidad",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre, desde las 18 h",
+   "lugar": "Puerto de Frutos, Tigre",
+   "dir": "Puerto de Frutos (A Viva Voce toca en la calle Los Eucaliptus)",
+   "precio": "gratis",
+   "precioTxt": "El show de A Viva Voce es gratuito. El resto es consumo en los locales.",
+   "res": "Trío de tenores, Papá Noel con cartas y comercios abiertos hasta la noche.",
+   "desc": "Edición navideña de la Noche del Puerto, con el trío de tenores A Viva Voce y un espacio para dejar cartas a Papá Noel. El Puerto de Frutos tiene entrada libre y abre todos los días.",
+   "prog": [
+    [
+     "18 h",
+     "A Viva Voce"
+    ],
+    [
+     "19 h",
+     "Llega Papá Noel"
+    ],
+    [
+     "Hasta las 21 h",
+     "Comercios abiertos"
+    ],
+    [
+     "Hasta las 22 h",
+     "Gastronomía"
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.locally.com.ar/2026/12/04/fin-de-semana-largo-7-propuestas-para-disfrutar-de-tigre-nordelta-y-villa-nueva",
+     "Fin de semana largo en Tigre y Nordelta, Locally"
+    ]
+   ]
+  },
+  {
+   "id": "los-ombues",
+   "t": "Quinta Los Ombúes",
+   "zona": "Zona norte",
+   "lugarCorto": "San Isidro",
+   "cat": "Museo y paseo",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Sábado 5 y domingo 6 de diciembre, 14 a 17:45",
+   "lugar": "Quinta Los Ombúes, San Isidro",
+   "dir": "Adrián Beccar Varela 774, San Isidro",
+   "precio": "gratis",
+   "precioTxt": "Entrada libre y gratuita.",
+   "res": "Museo y parque sobre la barranca de San Isidro.",
+   "desc": "Visita al museo y paseo por el parque que baja por la barranca. Abre sábado y domingo en el mismo horario.",
+   "prog": [],
+   "nota": "Los horarios cambian según la fuente: otra publicación pone sábados y domingos de 15 a 19 h para noviembre a marzo.",
+   "fuentes": [
+    [
+     "https://norteinforma.com.ar/que-hacer-zona-norte-5-6-diciembre-2026/",
+     "Qué hacer en Zona Norte, Norte Informa"
+    ],
+    [
+     "https://economiasustentable.com/noticias/san-isidro-que-ver-y-hacer-en-una-excursion-desde-la-ciudad-de-buenos-aires/amp/",
+     "Qué ver y hacer en San Isidro, Economía Sustentable"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "kiki-munro",
+   "t": "Cine: Kiki, entregas a domicilio",
+   "zona": "Zona norte",
+   "lugarCorto": "Centro Cultural Munro",
+   "cat": "Cine",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre, 16:30",
+   "lugar": "Centro Cultural Munro",
+   "dir": "Vélez Sársfield 4650, Munro",
+   "precio": "gratis",
+   "precioTxt": "Entrada no arancelada, por orden de llegada.",
+   "res": "La película de Miyazaki, doblada al español, para ir en familia.",
+   "desc": "Proyección de la película animada de Hayao Miyazaki, doblada al español, en el ciclo cultural del Municipio de Vicente López.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://www.sprensalibre.com/2026/12/verano-activo.html",
+     "Agenda cultural de Vicente López"
+    ]
+   ]
+  },
+  {
+   "id": "belgrano-casa-rosada",
+   "t": "Belgrano cobra vida en el Museo",
+   "zona": "CABA",
+   "lugarCorto": "Museo Casa Rosada",
+   "cat": "Teatro musical",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre, 17 h",
+   "lugar": "Museo Casa Rosada",
+   "dir": "Av. Paseo Colón 100, Monserrat",
+   "precio": "gratis",
+   "precioTxt": "Gratis, por orden de llegada hasta agotar la capacidad.",
+   "res": "Adelanto de un musical sobre Manuel Belgrano dentro del museo.",
+   "desc": "Adelanto de \"Belgrano, el musical\", la obra que impulsa Pablo Flores Torres. El museo también tiene abierta la muestra \"Belgrano, la revolución de las ideas\".",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://eleconomista.com.ar/actualidad/que-hacer-fin-semana-buenos-aires-planes-gratis-don-osvaldo-huracan-n100167",
+     "Qué hacer el fin de semana, El Economista"
+    ]
+   ]
+  },
+  {
+   "id": "rockeando",
+   "t": "Rockeando al aire libre",
+   "zona": "Zona norte",
+   "lugarCorto": "Parque del Golf, Villa Adelina",
+   "cat": "Baile",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre, desde las 14:30",
+   "lugar": "Parque Público del Golf, Villa Adelina",
+   "dir": "Luis María Drago 299, Villa Adelina",
+   "precio": "gratis",
+   "precioTxt": "Gratis.",
+   "res": "Clase de baile gratis y después baile al aire libre en el parque.",
+   "desc": "Encuentro de baile al aire libre. Primero hay una clase gratuita para entrar en calor y después arranca el baile con todos.",
+   "prog": [
+    [
+     "14:30 a 15 h",
+     "Clases gratuitas"
+    ],
+    [
+     "Desde las 15 h",
+     "Baile"
+    ]
+   ],
+   "nota": "Se suspende si llueve. No encontré qué ritmos se bailan.",
+   "fuentes": [
+    [
+     "https://www.quepasaweb.com.ar/agenda-cultural-de-zona-norte-domingo-6-de-diciembre-agzn/",
+     "Agenda Cultural de Zona Norte, domingo 6, Qué Pasa Web"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "lerner-si",
+   "t": "Alejandro Lerner en San Isidro",
+   "zona": "Zona norte",
+   "lugarCorto": "San Isidro",
+   "cat": "Recital",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre (hora sin confirmar)",
+   "lugar": "San Isidro (la nota no da el lugar)",
+   "dir": "No figura",
+   "precio": "confirmar",
+   "precioTxt": "No figura.",
+   "res": "Figura en la agenda de zona norte: repaso de sus clásicos.",
+   "desc": "La agenda cultural de zona norte del domingo 6 lo anuncia como un desfile de sus clásicos en San Isidro. Lerner es el autor de temas como \"Todo a pulmón\".",
+   "prog": [],
+   "nota": "No pude abrir la nota completa: faltan lugar, hora y precio. Hay que verificarlo antes de ir.",
+   "fuentes": [
+    [
+     "https://www.quepasaweb.com.ar/agenda-cultural-de-zona-norte-domingo-6-de-diciembre-agzn/",
+     "Agenda Cultural de Zona Norte, domingo 6, Qué Pasa Web"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "rancheros",
+   "t": "Los Rancheros",
+   "zona": "Zona norte",
+   "lugarCorto": "Centro Cultural San Isidro",
+   "cat": "Música",
+   "ini": "2026-12-06",
+   "fin": "2026-12-06",
+   "cuando": "Domingo 6 de diciembre (hora sin confirmar)",
+   "lugar": "Centro Cultural San Isidro",
+   "dir": "No figura",
+   "precio": "confirmar",
+   "precioTxt": "No figura.",
+   "res": "Show en el centro cultural del distrito.",
+   "desc": "Aparece en un agregador de planes de San Isidro, sin descripción.",
+   "prog": [],
+   "nota": "Es lo único que pude verificar: ni hora, ni dirección, ni precio. Mirá la cartelera del centro cultural.",
+   "fuentes": [
+    [
+     "https://oazis.app/es/planes/san-isidro",
+     "Qué hacer en San Isidro, Oazis"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "tigre-folk-fest",
+   "t": "Tigre Folk Fest",
+   "zona": "Zona norte",
+   "lugarCorto": "Tigre",
+   "cat": "Música",
+   "ini": "2026-12-07",
+   "fin": "2026-12-07",
+   "cuando": "Lunes 7 de diciembre, 16 a 00:30",
+   "lugar": "Playón de estacionamiento, Tigre",
+   "dir": "Av. Cazón y Enciso, Tigre",
+   "precio": "gratis",
+   "precioTxt": "Entrada gratuita.",
+   "res": "Una tarde y noche de folklore, danzas y ballets con artistas locales.",
+   "desc": "Festival de música popular argentina con ballets folclóricos y artistas del distrito. Dura casi nueve horas, así que podés ir un rato.",
+   "prog": [],
+   "nota": "No encontré la grilla de artistas.",
+   "fuentes": [
+    [
+     "https://www.locally.com.ar/2026/12/04/fin-de-semana-largo-7-propuestas-para-disfrutar-de-tigre-nordelta-y-villa-nueva",
+     "Fin de semana largo en Tigre y Nordelta, Locally"
+    ]
+   ]
+  },
+  {
+   "id": "avenida-de-mayo",
+   "t": "Viva Avenida de Mayo, especial Navidad",
+   "zona": "CABA",
+   "lugarCorto": "Av. de Mayo, Monserrat",
+   "cat": "Música",
+   "ini": "2026-12-07",
+   "fin": "2026-12-07",
+   "cuando": "Lunes 7 de diciembre, 17 a 23 h",
+   "lugar": "Avenida de Mayo, Monserrat",
+   "dir": "Av. de Mayo, Monserrat (la nota no dice entre qué calles está el escenario)",
+   "precio": "gratis",
+   "precioTxt": "Gratis.",
+   "res": "Cinco conciertos de orquestas sinfónicas, villancicos y Misa Criolla.",
+   "desc": "Un día entero de actividades gratuitas sobre la avenida, con un escenario principal de orquestas sinfónicas. También hay una kermés ecológica con juegos hechos con materiales reutilizados y talleres creativos navideños para chicos.",
+   "prog": [
+    [
+     "18 h",
+     "Concierto Navideño · Orquesta Sinfónica de la Fuerza Aérea"
+    ],
+    [
+     "19 h",
+     "Concierto sinfónico con villancicos · Orquesta Sinfónica del Estado Mayor General de la Armada"
+    ],
+    [
+     "20 h",
+     "Papá Noel y su Sinfónica · Banda de Música de la Policía Federal"
+    ],
+    [
+     "21 h",
+     "Música de Películas · Orquesta Sinfónica de la Policía Federal"
+    ],
+    [
+     "22 h",
+     "Misa Criolla · Orquesta Sinfónica de Gendarmería Nacional"
+    ]
+   ],
+   "nota": "No figuran los horarios de la kermés ni de los talleres.",
+   "fuentes": [
+    [
+     "https://bairessecreta.com/festival-feriado-avenida-mayo/",
+     "Viva Avenida de Mayo, Baires Secreta"
+    ]
+   ]
+  },
+  {
+   "id": "consejo-en-vivo",
+   "t": "Consejo en vivo",
+   "zona": "CABA",
+   "lugarCorto": "Costanera Sur",
+   "cat": "Sin confirmar",
+   "ini": "2026-12-07",
+   "fin": "2026-12-07",
+   "cuando": "Lunes 7 de diciembre, según la agenda oficial",
+   "lugar": "Costanera Sur",
+   "dir": "Costanera Sur, CABA",
+   "precio": "confirmar",
+   "precioTxt": "No figura.",
+   "res": "Figura en la agenda oficial sin descripción. Podría ser la Carrera Consejo.",
+   "desc": "La agenda de diciembre de la Ciudad lo lista así, sin texto. Lo único con ese nombre que encontré es la Carrera Consejo, organizada por el Consejo Profesional de Ciencias Económicas porteño. Es una carrera de running (10K, 5K y 3K participativos) con largada en Puerto Madero, cerca de la Costanera Sur.",
+   "prog": [],
+   "nota": "La carrera figura el domingo 6 de diciembre a las 8 h, no el 7, y su página muestra los cupos agotados. No lo pude confirmar. Como evento para mirar o para correr, no lo recomendaría sin verificar.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/diciembre",
+     "Agenda de diciembre, Ciudad de Buenos Aires"
+    ],
+    [
+     "https://consejo.org.ar/carrera-consejo",
+     "Carrera Consejo, Consejo Profesional de Ciencias Económicas"
+    ]
+   ]
+  },
+  {
+   "id": "arbol-si",
+   "t": "Encendido del árbol, San Isidro",
+   "zona": "Zona norte",
+   "lugarCorto": "Plaza Mitre y Parque del Golf",
+   "cat": "Navidad",
+   "ini": "2026-12-08",
+   "fin": "2026-12-08",
+   "cuando": "Martes 8 de diciembre, desde las 19 h",
+   "lugar": "Plaza Mitre, San Isidro, y Parque Público del Golf, Villa Adelina",
+   "dir": "Plaza Mitre: Av. del Libertador 16301. Parque del Golf: Luis María Drago 299",
+   "precio": "confirmar",
+   "precioTxt": "Actividad municipal. La fuente no aclara si es gratis.",
+   "res": "Arranca la Navidad en San Isidro con concierto y encendido del árbol.",
+   "desc": "Dos encendidos el día de la Inmaculada Concepción. En el centro, después de la misa de las 19 h en la Catedral, canta Nayla Nicole y se enciende el árbol. En Villa Adelina, el árbol del Parque del Golf se enciende con un concierto del Trío Vocat.",
+   "prog": [
+    [
+     "19 h",
+     "Concierto de Nayla Nicole y encendido del árbol · Plaza Mitre"
+    ],
+    [
+     "20 a 22 h",
+     "Trío Vocat y encendido del árbol · Parque Público del Golf"
+    ]
+   ],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
+     "Agenda navideña de San Isidro, Norte en Línea"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "mercado-navidad-si",
+   "t": "Mercado de Navidad, San Isidro",
+   "zona": "Zona norte",
+   "lugarCorto": "Parque Público del Golf",
+   "cat": "Feria",
+   "ini": "2026-12-08",
+   "fin": "2026-12-11",
+   "cuando": "Martes 8 al viernes 11 de diciembre, 17 a 22 h",
+   "lugar": "Parque Público del Golf, Villa Adelina",
+   "dir": "Luis María Drago 299, Villa Adelina",
+   "precio": "confirmar",
+   "precioTxt": "No figura.",
+   "res": "Mercado navideño en el parque, con concierto de cuerdas el viernes.",
+   "desc": "Puestos de Navidad durante cuatro tardes en el Parque Público del Golf. El viernes hay un concierto de cuarteto de cuerdas con villancicos y música navideña.",
+   "prog": [
+    [
+     "Viernes 11 · 19 h",
+     "Cuarteto de cuerdas Khorde, villancicos y música navideña"
+    ]
+   ],
+   "nota": "No hay detalle de qué puestos participan.",
+   "fuentes": [
+    [
+     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
+     "Agenda navideña de San Isidro, Norte en Línea"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "jardin-botanico",
+   "t": "Jardín Botánico Carlos Thays",
+   "zona": "CABA",
+   "lugarCorto": "Palermo",
+   "cat": "Paseo",
+   "ini": "2026-12-08",
+   "fin": "2026-12-08",
+   "cuando": "Martes 8 de diciembre, 9:30 a 19 h (ingreso hasta las 18:30)",
+   "lugar": "Jardín Botánico Carlos Thays",
+   "dir": "Av. Santa Fe 3951, Palermo",
+   "precio": "gratis",
+   "precioTxt": "Gratis.",
+   "res": "Paseo de feriado entre plantas, con horario de domingo.",
+   "desc": "El jardín abre con horario de feriado. Es un plan simple para un día de calor: sombra, plantas de todo el mundo y gatos.",
+   "prog": [],
+   "nota": "Puede cerrar por mal clima.",
+   "fuentes": [
+    [
+     "https://ciudadcapital.com.ar/2026/12/04/fin-de-semana-largo-buenos-aires/",
+     "Fin de semana largo en Buenos Aires, Ciudad Capital"
+    ]
+   ]
+  },
+  {
+   "id": "stand-up-vl",
+   "t": "Fer Sanjiao, stand up",
+   "zona": "Zona norte",
+   "lugarCorto": "Vicente López",
+   "cat": "Humor",
+   "ini": "2026-12-08",
+   "fin": "2026-12-08",
+   "cuando": "Martes 8 de diciembre, 21 h",
+   "lugar": "Emily Daniels, Vicente López",
+   "dir": "Av. Maipú 1701, Vicente López",
+   "precio": "pago",
+   "pill": "$15.000",
+   "precioTxt": "$15.000 con ubicación preferencial y consumición. Cupos limitados.",
+   "res": "Show de stand up con consumición incluida.",
+   "desc": "Espectáculo de stand up de Fer Sanjiao. El precio de $15.000 incluye ubicación preferencial y consumición.",
+   "prog": [],
+   "nota": "",
+   "fuentes": [
+    [
+     "https://norteinforma.com.ar/que-hacer-zona-norte-5-6-diciembre-2026/",
+     "Qué hacer en Zona Norte, Norte Informa"
+    ]
+   ]
+  },
+  {
+   "id": "muestras-centros",
+   "t": "Muestras de fin de año en centros culturales",
+   "zona": "CABA",
+   "lugarCorto": "Centros culturales porteños",
+   "cat": "Muestras",
+   "ini": "2026-12-09",
+   "fin": "2026-12-14",
+   "cuando": "Del miércoles 9 al lunes 14 de diciembre",
+   "lugar": "Centros culturales de la Ciudad",
+   "dir": "Ver cada actividad",
+   "precio": "confirmar",
+   "precioTxt": "La fuente no indica si son gratis. Suelen ser abiertas al público.",
+   "res": "Los talleres de cada barrio muestran lo que hicieron en el año.",
+   "desc": "Cierre de los talleres 2026 de los centros culturales de la Ciudad: obras de teatro, danza, música, circo y exposiciones. Hay dos centros en Saavedra y otros repartidos por todos los barrios.",
+   "prog": [
+    [
+     "Mié 9 · 18 a 22 h · La Usina (Santo Domingo 2752, Barracas)",
+     "Guitarra, ensamble folclórico, grabado, fanzine y clase abierta de telar, fotografía y teatro"
+    ],
+    [
+     "Mié 9 · 19 a 21 h · Alfonsina Storni (Tucumán 3233, Balvanera)",
+     "Voces de la dramaturgia argentina: monólogos de autores argentinos"
+    ],
+    [
+     "Mié 9 · 18:30 a 21:30 h · Discepolín (Tronador 4134, Saavedra)",
+     "Ritmos y palabras: flamenco, ritmos caribeños y escritura creativa"
+    ],
+    [
+     "Mié 9 · 18:30 a 20 h · Lino Spilimbergo (Roque Pérez 3545, Saavedra)",
+     "Un mundo para crear y compartir: producciones infantiles y adolescentes"
+    ],
+    [
+     "Mié 9 · 18:30 a 20:45 h · El Eternauta (Eleodoro Lobos 437, Caballito)",
+     "Clown y mimo"
+    ],
+    [
+     "Mié 9 · 18 a 20:45 h · Macedonio Fernández (Leguizamón 1470, Mataderos)",
+     "Juegos para niños y familias, con maquillaje artístico"
+    ],
+    [
+     "Mié 9 · 19 a 21 h · Nicolás Olivari (Castro 954, Boedo)",
+     "El arte de hacer teatro"
+    ],
+    [
+     "Mié 9 · 19 a 20 h · Tato Bores (Soler 3929, Palermo)",
+     "Teatro danza: clase abierta"
+    ],
+    [
+     "Mié 9 · 18 a 21 h · Versalles (Bruselas 785)",
+     "Nuestra voz en escena: taller de técnica vocal"
+    ],
+    [
+     "Mié 9 · 18:30 a 21 h · Elías Castelnuovo (Montiel 1041, Liniers)",
+     "Muestra de talleres de arte, danza, música y escritura"
+    ],
+    [
+     "Jue 10 · 18 a 21 h · Aníbal Troilo (Gorriti 5740, Palermo)",
+     "Cierre de los seminarios de lectura y escritura, con relatos de Clarice Lispector"
+    ],
+    [
+     "Jue 10 · 19 a 21 h · Alfonsina Storni (Tucumán 3233, Balvanera)",
+     "Shakespeare en escena: escenas y personajes"
+    ],
+    [
+     "Jue 10 · 18 a 23 h · La Usina (Santo Domingo 2752, Barracas)",
+     "Juego, circo y creatividad: circo, juegos teatrales, clown y joyería"
+    ],
+    [
+     "Jue 10 · 18 a 20:45 h · Macedonio Fernández (Leguizamón 1470, Mataderos)",
+     "Música, canto y muestra de trabajos"
+    ],
+    [
+     "Jue 10 · 18:30 a 20:30 h · Elías Castelnuovo (Montiel 1041, Liniers)",
+     "Entre voces y miradas: música y exposición de fotos"
+    ],
+    [
+     "Jue 10 · 18 a 19:30 h · Centro Cultural de la Inclusión",
+     "El viaje de María: teatro inmersivo con participantes con pluridiscapacidad"
+    ],
+    [
+     "Vie 11 · 20 a 23:50 h · El Eternauta (Eleodoro Lobos 437, Caballito)",
+     "Circo y máscaras: varieté y exposición de máscaras"
+    ],
+    [
+     "Vie 11 · 18 a 0 h · La Usina (Santo Domingo 2752, Barracas)",
+     "Un cierre para compartir: danzas árabes, huerta, fotografía y música"
+    ],
+    [
+     "Vie 11 · 18 a 20:45 h · Macedonio Fernández (Leguizamón 1470, Mataderos)",
+     "El teatro toma la escena: obras e improvisaciones"
+    ],
+    [
+     "Vie 11 · 19 a 21 h · Nicolás Olivari (Castro 954, Boedo)",
+     "Encuentro de danzas"
+    ],
+    [
+     "Vie 11 · 18:30 a 21:30 h · Tato Bores (Soler 3929, Palermo)",
+     "Teatro, común teatro: popurrí de escenas"
+    ],
+    [
+     "Sáb 12 · 19:30 a 23:50 h · El Eternauta (Eleodoro Lobos 437, Caballito)",
+     "Danza, fotografía y serigrafía: varieté y exposiciones"
+    ],
+    [
+     "Lun 14 · 18:30 a 20:30 h · Osvaldo Pugliese (Aráoz 234, Villa Crespo)",
+     "Teatro en creación: producciones del taller de adultos"
+    ]
+   ],
+   "nota": "El Centro Cultural Homero Manzi tiene una muestra con fecha a confirmar.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/sites/default/files/2026-11/Muestras%20PCB.pdf",
+     "Muestras de centros culturales (PDF oficial)"
+    ]
+   ]
+  },
+  {
+   "id": "standup-martinez",
+   "t": "Stand up gratis, Zona Martínez",
+   "zona": "Zona norte",
+   "lugarCorto": "THE ONE, Martínez",
+   "cat": "Humor",
+   "ini": "2026-12-11",
+   "fin": "2026-12-11",
+   "cuando": "Viernes, 21 h (fecha de diciembre sin confirmar)",
+   "lugar": "THE ONE, Martínez",
+   "dir": "No figura",
+   "precio": "confirmar",
+   "pill": "Gratis, a verificar",
+   "precioTxt": "La ficha de Eventbrite dice GRATIS.",
+   "res": "Noche de stand up con entrada gratuita, organizada por Cotidiano Club de Comedia.",
+   "desc": "Ciclo de stand up de Cotidiano Club de Comedia en Martínez, con los viernes a las 21 h.",
+   "prog": [],
+   "nota": "La ficha que vi no deja claro qué viernes de diciembre hay función. Verificá en Eventbrite antes de ir.",
+   "fuentes": [
+    [
+     "https://www.eventbrite.com.au/d/argentina/san-isidro",
+     "Eventos en San Isidro, Eventbrite"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "plan-mariposa",
+   "t": "El Plan de la Mariposa",
+   "zona": "CABA",
+   "lugarCorto": "Estadio Ferro u Obras",
+   "cat": "Recital",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, según la agenda oficial",
+   "lugar": "Estadio Ferrocarril Oeste, Caballito (según la agenda oficial)",
+   "dir": "Avellaneda 1220, Caballito",
+   "precio": "pago",
+   "pill": "Paga",
+   "precioTxt": "Paga. Para el Obras figura campo a $80.000 más $12.000 de cargo por servicio.",
+   "res": "Rock alternativo de Necochea, con violín y acordeón. Las fechas no coinciden entre fuentes.",
+   "desc": "Banda de Necochea con más de diez años de trayectoria. Mezcla rock con funk, psicodelia, música celta y ritmos latinos, sobre guitarra, bajo y batería, con arreglos de violín, acordeón y sintetizadores. Tiene seis discos de estudio y cuatro en vivo, y cierra un 2026 con giras por Europa y Latinoamérica y shows agotados.",
+   "prog": [],
+   "nota": "Para confirmar antes de ir: la agenda oficial pone el 12/12 en Estadio Ferro, pero las notas de la banda hablan de dos shows en Estadio Obras (10 y 11 de diciembre) y una ticketera de Obras menciona el 13. No pude verificar un show en Ferro.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/diciembre",
+     "Agenda de diciembre, Ciudad de Buenos Aires"
+    ],
+    [
+     "https://nosonhoras.com.ar/el-plan-de-la-mariposa-dos-shows-obras-2026/",
+     "El Plan de la Mariposa en Obras, No son horas"
+    ],
+    [
+     "https://ticketing.coolco.io/tickets-ar/es/el-plan-obr-2026",
+     "Entradas de Obras, CoolCo"
+    ]
+   ]
+  },
+  {
+   "id": "camerata-tempo-primo",
+   "t": "Camerata Tempo Primo",
+   "zona": "Zona norte",
+   "lugarCorto": "Plaza 9 de Julio, Martínez",
+   "cat": "Concierto",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, 19 h",
+   "lugar": "Plaza 9 de Julio, Martínez",
+   "dir": "Monseñor Larumbe y Necochea, Martínez",
+   "precio": "confirmar",
+   "precioTxt": "Actividad municipal. La fuente no aclara el precio.",
+   "res": "Concierto de cámara al aire libre dentro de la agenda navideña.",
+   "desc": "Presentación de la Camerata Tempo Primo en la plaza de Martínez, parte de la agenda navideña de San Isidro.",
+   "prog": [],
+   "nota": "Si llueve, pasa al domingo 13.",
+   "fuentes": [
+    [
+     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
+     "Agenda navideña de San Isidro, Norte en Línea"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "hipodromo-gastronomia",
+   "t": "Fiesta de la Gastronomía Internacional",
+   "zona": "Zona norte",
+   "lugarCorto": "Hipódromo de San Isidro",
+   "cat": "Gastronomía",
+   "ini": "2026-12-12",
+   "fin": "2026-12-12",
+   "cuando": "Sábado 12 de diciembre, desde las 11 h",
+   "lugar": "Hipódromo de San Isidro, junto al Gran Premio Carlos Pellegrini",
+   "dir": "Av. Márquez al 800, Martínez",
+   "precio": "gratis",
+   "precioTxt": "Figura como gratis. La comida y las bebidas se pagan.",
+   "res": "Feria de comidas del mundo en el hipódromo, el día del Gran Premio.",
+   "desc": "Feria gastronómica en el predio, el mismo día del Gran Premio Internacional Carlos Pellegrini. La edición 2025, que sirve de referencia, sumó platos argentinos e internacionales, artesanías y espectáculos en vivo, con estacionamiento gratuito dentro del predio.",
+   "prog": [],
+   "nota": "La edición 2025 duró sábado y domingo. Para 2026 solo encontré el sábado 12. Comprá entrada aparte solo si querés ver las carreras.",
+   "fuentes": [
+    [
+     "https://oazis.app/es/planes/san-isidro",
+     "Qué hacer en San Isidro, Oazis"
+    ],
+    [
+     "https://www.canal26.com/turismo/2025/12/12/sabores-y-tradicion-en-san-isidro-la-feria-gastronomica-gratuita-ideal-para-disfrutar-este-fin-de-semana-en-familia/",
+     "Feria del Hipódromo 2025, Canal 26 (edición anterior)"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "villancicos",
+   "t": "Villancicos en la Ciudad",
+   "zona": "CABA",
+   "lugarCorto": "Iglesias porteñas",
+   "cat": "Concierto",
+   "ini": "2026-12-16",
+   "fin": "2026-12-19",
+   "cuando": "Miércoles 16, jueves 17 y sábado 19 de diciembre, 20 y 20:30 h",
+   "lugar": "Distintas iglesias de la Ciudad",
+   "dir": "El listado no indica cuáles",
+   "precio": "confirmar",
+   "precioTxt": "No figura.",
+   "res": "Conciertos de villancicos en iglesias. Faltan sedes y coros.",
+   "desc": "Ciclo de conciertos de villancicos en templos porteños, a las 20 y 20:30 h.",
+   "prog": [],
+   "nota": "Es el que menos información tiene: el listado oficial no dice qué iglesias, qué coros ni si es gratis. Conviene buscar la ficha en buenosaires.gob.ar antes de ir.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/eventos-etiquetas/10",
+     "Eventos de la Ciudad, buenosaires.gob.ar"
+    ]
+   ]
+  },
+  {
+   "id": "concierto-catedral",
+   "t": "Gran Concierto de Navidad",
+   "zona": "Zona norte",
+   "lugarCorto": "Catedral de San Isidro",
+   "cat": "Concierto",
+   "ini": "2026-12-16",
+   "fin": "2026-12-16",
+   "cuando": "Miércoles 16 de diciembre, 20 h",
+   "lugar": "Atrio de la Catedral de San Isidro",
+   "dir": "Av. del Libertador 16200, San Isidro",
+   "precio": "confirmar",
+   "precioTxt": "Actividad municipal. En años anteriores fue de entrada libre.",
+   "res": "Orquesta nacional y coro de jóvenes interpretan Navidad Nuestra y Misa Criolla.",
+   "desc": "El concierto central de la Navidad en San Isidro. Tocan la Orquesta Nacional de Música Argentina Juan de Dios Filiberto, dirigida por Ezequiel Silberstein, y el Coro de Jóvenes Lagun Onak, dirigido por Mariano Manzanelli, con los solistas Luz Matas y Gonzalo Llanes Mena. El programa es \"Navidad Nuestra\" y \"Misa Criolla\".",
+   "prog": [],
+   "nota": "Si llueve, se hace dentro de la iglesia con capacidad reducida.",
+   "fuentes": [
+    [
+     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
+     "Agenda navideña de San Isidro, Norte en Línea"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "paseo-navidad",
+   "t": "Paseo de Navidad",
+   "zona": "CABA",
+   "lugarCorto": "Plaza Sicilia, Palermo",
+   "cat": "Navidad",
+   "ini": "2026-12-17",
+   "fin": "2026-12-20",
+   "cuando": "Jueves 17 al domingo 20 de diciembre",
+   "lugar": "Plaza Sicilia, Palermo",
+   "dir": "Av. del Libertador y Av. Sarmiento",
+   "precio": "confirmar",
+   "precioTxt": "La edición 2025 fue libre y gratuita. La agenda 2026 no lo aclara.",
+   "res": "Jardín de luces, mercado navideño y conciertos. El programa 2026 no salió.",
+   "desc": "Paseo temático navideño en los bosques de Palermo. La agenda 2026 todavía no publicó la programación. Como referencia, el año pasado tuvo un jardín lumínico, un mercado navideño, un escenario con orquestas y coros, y un desfile de carrozas.",
+   "prog": [
+    [
+     "Referencia 2025 · horario",
+     "De 18 a 23 h, con entrada libre sujeta a la capacidad del predio"
+    ],
+    [
+     "Referencia 2025 · escenario",
+     "Camerata Bariloche, Orquesta Académica del Teatro Colón, Misa Criolla con Facundo Ramírez, coro gospel y coros locales"
+    ],
+    [
+     "Referencia 2025 · sábado",
+     "Mercado navideño a las 18 h y Desfile Mágico Alparamis a las 19 h, con carrozas y más de 120 artistas"
+    ]
+   ],
+   "nota": "Los datos marcados como referencia 2025 son del año pasado. Chequeá la programación nueva cuando se publique.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/diciembre",
+     "Agenda de diciembre, Ciudad de Buenos Aires"
+    ],
+    [
+     "https://turismo.buenosaires.gob.ar/es/article/navidad-en-la-ciudad-0",
+     "Paseo Navideño 2025, Turismo Buenos Aires"
+    ]
+   ]
+  },
+  {
+   "id": "noche-librerias",
+   "t": "La Noche de las Librerías",
+   "zona": "CABA",
+   "lugarCorto": "Av. Corrientes",
+   "cat": "Libros",
+   "ini": "2026-12-19",
+   "fin": "2026-12-19",
+   "cuando": "Sábado 19 de diciembre, desde las 18 h",
+   "lugar": "Av. Corrientes peatonal, entre Callao y Cerrito, y circuitos en barrios",
+   "dir": "Av. Corrientes, entre Callao y Cerrito",
+   "precio": "gratis",
+   "precioTxt": "Entrada libre y gratuita. Los libros y la comida se pagan, con descuentos.",
+   "res": "Corrientes se cierra para lecturas, música y libros con descuento.",
+   "desc": "Más de 45 librerías participan con lecturas y encuentros literarios, ilustración en vivo, talleres para chicos y familias, poesía y escritura, y música. Hay promociones en libros y beneficios en restaurantes, y se suman circuitos nuevos en distintos barrios.",
+   "prog": [],
+   "nota": "La programación completa todavía no se publicó. No figura el horario de cierre.",
+   "fuentes": [
+    [
+     "https://www.iprofesional.com/actualidad/470398-libros-descuentos-y-una-gran-novedad-asi-sera-la-noche-de-las-librerias-2026",
+     "La Noche de las Librerías 2026, iProfesional"
+    ]
+   ]
+  },
+  {
+   "id": "misa-criolla-beccar",
+   "t": "Misa Criolla y Navidad Nuestra",
+   "zona": "Zona norte",
+   "lugarCorto": "Plaza El Campito, Beccar",
+   "cat": "Concierto",
+   "ini": "2026-12-19",
+   "fin": "2026-12-19",
+   "cuando": "Sábado 19 de diciembre, 19 h",
+   "lugar": "Plaza El Campito, Beccar",
+   "dir": "Ernesto de las Carreras 2150, Beccar",
+   "precio": "confirmar",
+   "precioTxt": "Actividad municipal. La fuente no aclara el precio.",
+   "res": "El Ensamble Diagonal toca las dos obras navideñas más queridas.",
+   "desc": "Concierto del Ensamble Diagonal con la \"Misa Criolla\" de Ariel Ramírez y \"Navidad Nuestra\", con letra de Félix Luna.",
+   "prog": [],
+   "nota": "Si llueve, pasa al domingo 20.",
+   "fuentes": [
+    [
+     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
+     "Agenda navideña de San Isidro, Norte en Línea"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "circuito-estaciones",
+   "t": "Circuito de las Estaciones, Verano",
+   "zona": "CABA",
+   "lugarCorto": "Palermo",
+   "cat": "Running",
+   "ini": "2026-12-20",
+   "fin": "2026-12-20",
+   "cuando": "Domingo 20 de diciembre, de madrugada",
+   "lugar": "Palermo (los bosques)",
+   "dir": "Palermo, CABA",
+   "precio": "pago",
+   "pill": "Inscripción paga",
+   "precioTxt": "Carrera con inscripción paga. No encontré el valor.",
+   "res": "Última carrera del año del circuito de running, con cortes de tránsito.",
+   "desc": "Etapa de verano del Circuito de las Estaciones, una serie de carreras de calle que nació en Brasil y se corre en varias ciudades. En Buenos Aires, la edición 2024 se corrió en Palermo, con cortes de tránsito de 3 a 11:30 h.",
+   "prog": [],
+   "nota": "No encontré distancias ni horario de largada de 2026. Si no corrés, tené en cuenta los cortes de Palermo esa mañana.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/diciembre",
+     "Agenda de diciembre, Ciudad de Buenos Aires"
+    ],
+    [
+     "https://buenosaires.gob.ar/gcaba_historico/noticias/circuito-de-las-estaciones-cortes-de-transito-programados-para-el-domingo",
+     "Circuito de las Estaciones 2024, cortes de tránsito"
+    ]
+   ]
+  },
+  {
+   "id": "luna-en-el-rio",
+   "t": "Luna en el Río",
+   "zona": "Zona norte",
+   "lugarCorto": "Martínez, San Isidro",
+   "cat": "Concierto",
+   "ini": "2026-12-23",
+   "fin": "2026-12-23",
+   "cuando": "Miércoles 23 de diciembre, 20 h",
+   "lugar": "Alvear y el río, Martínez",
+   "dir": "Alvear y el río, Martínez",
+   "precio": "confirmar",
+   "precioTxt": "Actividad municipal. La fuente no aclara el precio.",
+   "res": "Dúo de violines junto al río para cerrar la agenda navideña.",
+   "desc": "Cierre de la agenda navideña de San Isidro, con el dúo de violines Martínez–Olivera frente al río.",
+   "prog": [],
+   "nota": "Se suspende por lluvia o mal tiempo.",
+   "fuentes": [
+    [
+     "https://norteenlinea.com/san-isidro-se-prepara-para-celebrar-la-navidad-con-conciertos-villancicos-un-mercado-navideno-y-talleres-para-la-familia/",
+     "Agenda navideña de San Isidro, Norte en Línea"
+    ]
+   ],
+   "muni": "San Isidro"
+  },
+  {
+   "id": "san-silvestre",
+   "t": "San Silvestre",
+   "zona": "CABA",
+   "lugarCorto": "Obelisco",
+   "cat": "Running",
+   "ini": "2026-12-31",
+   "fin": "2026-12-31",
+   "cuando": "Jueves 31 de diciembre",
+   "lugar": "Obelisco y microcentro",
+   "dir": "Obelisco, CABA",
+   "precio": "pago",
+   "pill": "Inscripción paga",
+   "precioTxt": "Carrera con inscripción. Mirarla desde la calle es libre.",
+   "res": "La carrera de fin de año, con música y disfraces. Edición 16.",
+   "desc": "La clásica carrera que despide el año en el centro porteño. La edición 2025 fue la número 15, con más de 9.000 corredores, temática \"paranoica\" y Juanse como invitado. Históricamente son unos 8 km.",
+   "prog": [],
+   "nota": "No encontré el programa, la distancia ni el horario de 2026.",
+   "fuentes": [
+    [
+     "https://buenosaires.gob.ar/descubrir/diciembre",
+     "Agenda de diciembre, Ciudad de Buenos Aires"
+    ],
+    [
+     "https://www.canal26.com/general/2025/12/04/llega-la-san-silvestre-buenos-aires-2025-la-carrera-iconica-para-despedir-el-ano-asi-sera-la-remera-oficial-y-el-recorrido-por-la-ciudad/",
+     "San Silvestre 2025, Canal 26"
+    ]
+   ]
+  }
+ ]
+}

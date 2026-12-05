@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eventos</title>
+<meta name="description" content="Eventos de los próximos 30 días en CABA y zona norte.">
+<meta name="theme-color" content="#0d6b6b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Eventos">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main class="wrap" id="app">
+  <div id="banners" aria-live="polite"></div>
+
+  <section id="lista">
+    <header class="head">
+      <h1>Próximos 30 días</h1>
+      <p id="sub">Cargando eventos…</p>
+    </header>
+
+    <div class="filters" role="group" aria-label="Filtros">
+      <button type="button" class="chip" data-f="todos" aria-pressed="true">Todos</button>
+      <button type="button" class="chip" data-f="finde" aria-pressed="false">Este finde</button>
+      <button type="button" class="chip" data-f="CABA" aria-pressed="false">CABA</button>
+      <button type="button" class="chip" data-f="Zona norte" aria-pressed="false">Zona norte</button>
+      <button type="button" class="chip" data-f="sanisidro" aria-pressed="false">San Isidro</button>
+      <button type="button" class="chip" data-f="gratis" aria-pressed="false">Gratis confirmado</button>
+    </div>
+
+    <div class="search">
+      <label for="q" class="sr-only">Buscar eventos</label>
+      <input id="q" type="search" placeholder="Buscar por nombre, lugar o tipo" autocomplete="off" enterkeyhint="search">
+    </div>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <div id="results"></div>
+    <footer class="foot" id="foot"></footer>
+  </section>
+
+  <section id="detalle" class="det" hidden></section>
+</main>
+<script src="./app.js"></script>
+</body>
+</html>
