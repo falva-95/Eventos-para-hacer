@@ -26,6 +26,10 @@
     <header class="head" id="head">
       <div class="head-row" id="headTitle">
         <h1>Eventos para hacer</h1>
+        <button type="button" class="icon-btn" id="openPlanes" aria-label="Mis planes">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.75h10a1 1 0 011 1V20.5l-6-4.25-6 4.25V4.75a1 1 0 011-1z"/></svg>
+          <span class="badge" id="planesN" hidden></span>
+        </button>
         <button type="button" class="icon-btn" id="openSearch" aria-label="Buscar">
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
         </button>
@@ -74,8 +78,24 @@
     <footer class="foot" id="foot"></footer>
   </section>
 
+  <section id="planes" class="view" hidden>
+    <header class="head">
+      <div class="head-row">
+        <h1>Mis planes</h1>
+        <button type="button" class="text-btn" id="closePlanes">Cerrar</button>
+      </div>
+      <p class="sub">Guardados en este dispositivo</p>
+    </header>
+    <div id="planesList" aria-live="polite"></div>
+  </section>
+
   <section id="detalle" class="det view" hidden></section>
 </main>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden>
+  <span class="toast-msg" id="toastMsg"></span>
+  <button type="button" class="toast-act" id="toastAct" hidden></button>
+</div>
 
 <div class="sheet-wrap" id="sheetWrap" hidden>
   <div class="backdrop" id="backdrop"></div>

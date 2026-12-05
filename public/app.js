@@ -18,8 +18,12 @@ var listScroll = 0;
 var desdeLista = false; // si llegamos al detalle tocando una fila, "volver" usa history.back()
 var primeraVez = true;  // la entrada escalonada de filas solo corre una vez
 var swapToken = 0;
+var vista = 'lista';    // 'lista' | 'planes': qué se muestra cuando no hay detalle abierto
+var planesScroll = 0;
+var EN_DATOS = {};      // ids presentes en events.json (vigentes o no)
 
 var $ = function(id){ return document.getElementById(id); };
+var elPlanes = $('planes'), elPlanesList = $('planesList');
 var elLista = $('lista'), elDet = $('detalle'), elResults = $('results'), elSub = $('sub'),
     elFoot = $('foot'), elBanners = $('banners'), elQ = $('q'), elDays = $('days'),
     elTrack = $('daysTrack'), elSel = $('sel'), elStrip = $('strip'), elFilters = $('filters'),
@@ -57,6 +61,50 @@ var MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','di
 function diaLargo(s){ return cap(fmt(s, {weekday:'long', day:'numeric', month:'long'})).replace(',', ''); }
 function diaCorto(s){ var d = D(s); return DOW[d.getDay()] + ' ' + d.getDate(); }
 function diaMes(s){ var d = D(s); return d.getDate() + ' ' + MES[d.getMonth()]; }
+
+/* ---------- almacenamiento local ----------
+   Una sola clave. Si localStorage no está (modo privado, cuota, bloqueado), la app sigue sin persistir. */
+var KEY = 'eventos:v1';
+var ST = {guardados:{}, ocultos:{}, filtros:null};
+function esObj(o){ return !!o && typeof o === 'object' && !Array.isArray(o); }
+function leer(){
+  try{
+    var o = JSON.parse(window.localStorage.getItem(KEY) || 'null');
+    if(!esObj(o)) return;
+    if(esObj(o.guardados)) Object.keys(o.guardados).forEach(function(id){
+      var g = o.guardados[id];
+      if(esObj(g) && esObj(g.ev) && g.ev.id === id && g.ev.ini && g.ev.fin) ST.guardados[id] = g;
+    });
+    if(esObj(o.ocultos)) Object.keys(o.ocultos).forEach(function(id){
+      if(typeof o.ocultos[id] === 'string') ST.ocultos[id] = o.ocultos[id];
+    });
+    if(esObj(o.filtros)) ST.filtros = o.filtros;
+    if(o.pidioPersist) ST.pidioPersist = true;
+  }catch(_){}
+}
+function escribir(){
+  // Las claves internas de los eventos (_hora) no se guardan.
+  try{ window.localStorage.setItem(KEY, JSON.stringify(ST, function(k, v){ return k.charAt(0) === '_' ? undefined : v; })); }catch(_){}
+}
+/* Al iniciar: se borra lo que terminó hace más de 7 días. */
+function limpiarVencidos(){
+  var corte = iso(addDays(hoy(), -7));
+  Object.keys(ST.ocultos).forEach(function(id){ if(ST.ocultos[id] < corte) delete ST.ocultos[id]; });
+  Object.keys(ST.guardados).forEach(function(id){ if(ST.guardados[id].ev.fin < corte) delete ST.guardados[id]; });
+}
+/* Copia limpia del evento: sin las claves internas (_hora). */
+function copia(e){
+  var o = {};
+  Object.keys(e).forEach(function(k){ if(k.charAt(0) !== '_') o[k] = e[k]; });
+  return o;
+}
+function guardado(id){ return !!ST.guardados[id]; }
+function oculto(e){ return !!ST.ocultos[e.id]; }
+function pedirPersistencia(){
+  if(ST.pidioPersist) return;
+  ST.pidioPersist = true;
+  try{ var s = navigator.storage; if(s && s.persist) s.persist().catch(function(){}); }catch(_){}
+}
 
 /* Feriados fijos de diciembre y enero (mes-día) y días puntuales por fecha completa. */
 var FERIADOS = {'12-08':'Feriado', '12-25':'Feriado', '01-01':'Feriado'};
@@ -120,7 +168,8 @@ function pasaDonde(e){
   if(zona === 'Zona norte' && soloSI && e.muni !== 'San Isidro') return false;
   return true;
 }
-function pasa(e, sinCats){
+function pasa(e, sinCats, conOcultos){
+  if(!conOcultos && oculto(e)) return false;
   if(!pasaDonde(e)) return false;
   if(gratis && e.precio !== 'gratis') return false;
   if(!sinCats && nCats() && !cats[grupo(e)]) return false;
@@ -148,6 +197,9 @@ function delDia(d){
   agenda.sort(porHora); abiertos.sort(porHora);
   return {agenda: agenda, abiertos: abiertos};
 }
+function ocultosDelDia(d){
+  return EVENTOS.filter(function(e){ return oculto(e) && e.ini <= d && d <= e.fin && pasa(e, false, true); }).sort(porHora);
+}
 function hayPlanes(d){ return delDia(d).agenda.length > 0; }
 
 /* ---------- piezas ---------- */
@@ -162,17 +214,33 @@ var ICO = {
   der: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>',
   abajo: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
   cal: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>',
-  mapa: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.25"/></svg>'
+  mapa: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.25"/></svg>',
+  marca: '<svg class="ico ico-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.75h10a1 1 0 011 1V20.5l-6-4.25-6 4.25V4.75a1 1 0 011-1z"/></svg>',
+  share: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.75M7.75 8L12 3.75 16.25 8"/><path d="M8 11H6.5a1.5 1.5 0 00-1.5 1.5v6A1.5 1.5 0 006.5 20h11a1.5 1.5 0 001.5-1.5v-6a1.5 1.5 0 00-1.5-1.5H16"/></svg>'
 };
+function botonMarca(e){
+  var on = guardado(e.id);
+  return '<button type="button" class="mark" data-save="' + esc(e.id) + '" aria-pressed="' + on + '" aria-label="Guardar ' + esc(e.t) + '">' + ICO.marca + '</button>';
+}
 function fila(e, d){
   var h = horaDe(e);
-  return '<a class="row" href="#evento-' + encodeURIComponent(e.id) + '" data-go>' +
+  return '<div class="item"><a class="row" href="#evento-' + encodeURIComponent(e.id) + '" data-go>' +
     '<span class="hora' + (h ? '' : ' sin') + '">' + (h ? esc(h.txt) : '—') + '</span>' +
     '<span class="body">' +
       '<span class="t">' + esc(e.t) + '</span>' +
       (e.res ? '<span class="r">' + esc(e.res) + '</span>' : '') +
       '<span class="m"><span>' + esc(e.lugarCorto) + '</span> · ' + precio(e) + hastaNota(e, d) + '</span>' +
-    '</span></a>';
+      (EN_DATOS[e.id] ? '' : '<span class="gone">Ya no figura en la agenda actual</span>') +
+    '</span></a>' + botonMarca(e) + '</div>';
+}
+function htmlOcultos(d){
+  var oc = ocultosDelDia(d);
+  if(!oc.length) return '';
+  return '<details class="ocultos"><summary>Mostrar ' + oc.length + (oc.length === 1 ? ' oculto' : ' ocultos') + '</summary>' +
+    oc.map(function(e){
+      return '<div class="row-o"><span class="t">' + esc(e.t) + '</span><span class="m">' + esc(e.lugarCorto) + '</span>' +
+        '<button type="button" class="text-btn" data-unhide="' + esc(e.id) + '">Volver a mostrar</button></div>';
+    }).join('') + '</details>';
 }
 function filaCorta(e){
   return '<a class="row-c" href="#evento-' + encodeURIComponent(e.id) + '" data-go>' +
@@ -272,6 +340,7 @@ function htmlDia(d){
     html += '<details class="abiertos"><summary><span>También abiertos estos días (' + r.abiertos.length + ')</span>' + ICO.abajo + '</summary>' +
       '<div class="abiertos-body">' + r.abiertos.map(filaCorta).join('') + '</div></details>';
   }
+  html += htmlOcultos(d);
   NAV = r.agenda.concat(r.abiertos);
   return html;
 }
@@ -353,9 +422,186 @@ function proximoConPlanes(desde){
   for(var k = i - 1; k >= 0; k--) if(hayPlanes(DIAS[k])) return DIAS[k];
   return null;
 }
+function guardarFiltros(){
+  var def = zona === 'todo' && !soloSI && !gratis && !nCats();
+  ST.filtros = def ? null : {donde: zona, sanIsidro: soloSI, cats: Object.keys(cats), gratis: gratis};
+  escribir();
+}
+function restaurarFiltros(){
+  var f = ST.filtros; if(!f) return;
+  if(['todo','CABA','Zona norte'].indexOf(f.donde) > -1) zona = f.donde;
+  soloSI = zona === 'Zona norte' && f.sanIsidro === true;
+  gratis = f.gratis === true;
+  cats = {};
+  if(Array.isArray(f.cats)) f.cats.forEach(function(k){
+    if(GRUPOS.some(function(g){ return g.k === k; })) cats[k] = true;
+  });
+}
 function filtrosCambiaron(){
+  guardarFiltros();
   renderLista();
   renderGrupos();
+}
+
+/* ---------- Mis planes ---------- */
+function buscarEv(id){
+  return EVENTOS.filter(function(x){ return x.id === id; })[0] || (ST.guardados[id] && ST.guardados[id].ev) || null;
+}
+function listaGuardados(){
+  var h = iso(hoy()), prox = [], pasados = [];
+  Object.keys(ST.guardados).forEach(function(id){
+    var e = buscarEv(id);
+    if(e) (e.fin >= h ? prox : pasados).push(e);
+  });
+  prox.sort(function(a, b){
+    var ga = diaGrupo(a), gb = diaGrupo(b);
+    return ga < gb ? -1 : ga > gb ? 1 : porHora(a, b);
+  });
+  pasados.sort(function(a, b){ return a.fin < b.fin ? 1 : a.fin > b.fin ? -1 : porHora(a, b); });
+  return {prox: prox, pasados: pasados};
+}
+function renderBadge(){
+  var n = listaGuardados().prox.length, b = $('planesN');
+  b.hidden = !n; b.textContent = n ? String(n) : '';
+  $('openPlanes').setAttribute('aria-label', n ? 'Mis planes, ' + n + (n === 1 ? ' guardado' : ' guardados') : 'Mis planes');
+}
+function renderPlanes(){
+  var g = listaGuardados();
+  NAV = g.prox.concat(g.pasados);
+  if(!NAV.length){
+    elPlanesList.innerHTML = '<div class="empty"><p>Todavía no guardaste planes. Tocá el marcador de un evento para tenerlo acá</p></div>';
+    return;
+  }
+  var html = '', last = '';
+  g.prox.forEach(function(e){
+    var d = diaGrupo(e);
+    if(d !== last){
+      if(last) html += '</div>';
+      last = d;
+      html += '<h3 class="res-day">' + esc(diaLargo(d)) + '</h3><div class="agenda">';
+    }
+    html += fila(e, d);
+  });
+  if(last) html += '</div>';
+  if(g.pasados.length){
+    html += '<details class="abiertos pasaron"><summary><span>Ya pasaron (' + g.pasados.length + ')</span>' + ICO.abajo + '</summary>' +
+      '<div class="abiertos-body agenda">' + g.pasados.map(function(e){ return fila(e, e.fin); }).join('') + '</div></details>';
+  }
+  elPlanesList.innerHTML = html;
+}
+function abrirPlanes(){
+  vista = 'planes'; planesScroll = 0;
+  if(!elDet.hidden){
+    if(desdeLista){ history.back(); return; }
+    history.pushState(null, '', location.pathname + location.search);
+    transicion('back', render);
+    return;
+  }
+  listScroll = window.scrollY;
+  transicion('fwd', render);
+}
+function cerrarPlanes(){
+  vista = 'lista';
+  renderLista();
+  transicion('back', function(){ render(); $('openPlanes').focus({preventScroll:true}); });
+}
+/* Vuelve a dibujar las listas después de guardar, quitar u ocultar. */
+function refrescarListas(){
+  if(!DATA) return;
+  renderLista();
+  if(vista === 'planes') renderPlanes();
+  renderBadge();
+}
+
+/* ---------- aviso (toast) ---------- */
+var elToast = $('toast'), toastTimer = 0, toastFn = null;
+function toast(msg, accion, fn){
+  clearTimeout(toastTimer);
+  $('toastMsg').textContent = msg;
+  var b = $('toastAct');
+  b.hidden = !accion; b.textContent = accion || '';
+  toastFn = fn || null;
+  if(elToast.hidden){ elToast.hidden = false; elToast.getBoundingClientRect(); }
+  elToast.classList.add('show');
+  toastTimer = setTimeout(cerrarToast, 2500);
+}
+function cerrarToast(){
+  clearTimeout(toastTimer);
+  elToast.classList.remove('show');
+  toastTimer = setTimeout(function(){ elToast.hidden = true; }, 200);
+}
+$('toastAct').addEventListener('click', function(){ var fn = toastFn; cerrarToast(); if(fn) fn(); });
+// Con el foco adentro (teclado) el aviso no se va solo.
+elToast.addEventListener('focusin', function(){ clearTimeout(toastTimer); });
+elToast.addEventListener('focusout', function(){ if(elToast.classList.contains('show')) toastTimer = setTimeout(cerrarToast, 2500); });
+
+/* ---------- guardar, ocultar, compartir ---------- */
+function marcar(e, on, previo){
+  if(on){
+    ST.guardados[e.id] = previo || {ev: copia(e), guardadoEl: new Date().toISOString()};
+    delete ST.ocultos[e.id]; // guardar gana
+    pedirPersistencia();
+  } else delete ST.guardados[e.id];
+  escribir();
+}
+function sincronizarMarcas(id){
+  var on = guardado(id);
+  Array.prototype.forEach.call(document.querySelectorAll('.mark'), function(m){
+    if(m.dataset.save === id) m.setAttribute('aria-pressed', String(on));
+  });
+  var sv = $('save');
+  if(sv && sv.dataset.id === id){
+    sv.setAttribute('aria-pressed', String(on));
+    sv.lastChild.textContent = on ? 'Guardado' : 'Guardar';
+  }
+}
+/* Feedback al guardar: el ícono vuelve de 0.85 a 1. */
+function latido(btn){
+  var svg = btn && btn.querySelector('svg');
+  if(!svg || !svg.animate || reduce.matches) return;
+  svg.animate([{transform:'scale(.85)'},{transform:'scale(1)'}], {duration:200, easing:EASE_OUT});
+}
+function alternarGuardado(e, btn){
+  var on = !guardado(e.id), estabaOculto = oculto(e), previo = ST.guardados[e.id];
+  marcar(e, on);
+  sincronizarMarcas(e.id);
+  if(on){
+    latido(btn);
+    toast('Guardado en Mis planes', 'Ver', abrirPlanes);
+  } else {
+    toast('Quitado de Mis planes', 'Deshacer', function(){ marcar(e, true, previo); sincronizarMarcas(e.id); refrescarListas(); });
+  }
+  if(estabaOculto || vista === 'planes') refrescarListas(); else renderBadge();
+}
+function ocultar(e){
+  ST.ocultos[e.id] = e.fin; escribir();
+  refrescarListas();
+  volver();
+  toast('Ocultaste ' + e.t, 'Deshacer', function(){ mostrar(e.id); });
+}
+function mostrar(id){ delete ST.ocultos[id]; escribir(); refrescarListas(); }
+function urlEvento(e){ return location.origin + location.pathname + '#evento-' + encodeURIComponent(e.id); }
+function copiarLink(url){
+  var c = navigator.clipboard;
+  if(c && c.writeText) c.writeText(url).then(function(){ toast('Link copiado'); }, function(){ toast('No pudimos copiar el link'); });
+  else toast('No pudimos copiar el link');
+}
+function compartir(e){
+  var url = urlEvento(e);
+  if(typeof navigator.share === 'function'){
+    var p;
+    try{ p = navigator.share({title: e.t, text: [e.res, e.cuando, e.lugarCorto].filter(Boolean).join(' · '), url: url}); }
+    catch(_){ copiarLink(url); return; }
+    if(p && p.catch) p.catch(function(err){ if(!err || err.name !== 'AbortError') copiarLink(url); });
+    return;
+  }
+  copiarLink(url);
+}
+function clickMarca(ev){
+  var m = ev.target.closest('[data-save]'); if(!m) return false;
+  ev.preventDefault(); ev.stopPropagation();
+  var e = buscarEv(m.dataset.save); if(e) alternarGuardado(e, m);
+  return true;
 }
 
 /* ---------- hoja "Qué hacer" ---------- */
@@ -450,20 +696,40 @@ function fold(line){
   out.push(cur);
   return out.join('\r\n ');
 }
+var TZID = 'America/Argentina/Buenos_Aires';
+/* Fecha-hora local "YYYYMMDDTHHMM00" (aritmética en UTC para no depender del huso del navegador). */
+function icsHora(ini, min){
+  var p = ini.split('-'), t = new Date(Date.UTC(+p[0], +p[1]-1, +p[2]) + min * 6e4);
+  var z = function(n){ return String(n).padStart(2,'0'); };
+  return t.getUTCFullYear() + z(t.getUTCMonth()+1) + z(t.getUTCDate()) + 'T' + z(t.getUTCHours()) + z(t.getUTCMinutes()) + '00';
+}
 function icsHref(e){
   var stamp = new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
+  // Con hora legible: primer día a esa hora, 2 h de duración y aviso 2 h antes.
+  // Sin hora: día completo y aviso a las 9 del día anterior.
+  var h = largo(e) ? null : horaDe(e);
+  if(h && h.min >= 24*60) h = null;
+  var tz = h ? ['BEGIN:VTIMEZONE', 'TZID:' + TZID, 'BEGIN:STANDARD', 'DTSTART:19700101T000000',
+    'TZOFFSETFROM:-0300', 'TZOFFSETTO:-0300', 'TZNAME:-03', 'END:STANDARD', 'END:VTIMEZONE'] : [];
+  var cuando = h
+    ? ['DTSTART;TZID=' + TZID + ':' + icsHora(e.ini, h.min), 'DTEND;TZID=' + TZID + ':' + icsHora(e.ini, h.min + 120)]
+    : ['DTSTART;VALUE=DATE:' + e.ini.replace(/-/g,''), 'DTEND;VALUE=DATE:' + iso(addDays(D(e.fin), 1)).replace(/-/g,'')];
   var lines = [
-    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Eventos//ES', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Eventos//ES', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH'
+  ].concat(tz, [
     'BEGIN:VEVENT',
     'UID:' + icsText(e.id) + '-' + e.ini.replace(/-/g,'') + '@eventos',
-    'DTSTAMP:' + stamp,
-    'DTSTART;VALUE=DATE:' + e.ini.replace(/-/g,''),
-    'DTEND;VALUE=DATE:' + iso(addDays(D(e.fin), 1)).replace(/-/g,''),
+    'DTSTAMP:' + stamp
+  ], cuando, [
     'SUMMARY:' + icsText(e.t),
     'LOCATION:' + icsText(e.dir),
     'DESCRIPTION:' + icsText((e.res || '') + '\n' + (e.cuando || '')),
+    'URL:' + urlEvento(e),
+    'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + icsText(e.t),
+    h ? 'TRIGGER:-PT2H' : 'TRIGGER;RELATED=START:-PT15H',
+    'END:VALARM',
     'END:VEVENT', 'END:VCALENDAR'
-  ];
+  ]);
   return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(lines.map(fold).join('\r\n') + '\r\n');
 }
 function mapsHref(e){
@@ -482,12 +748,17 @@ function renderDetalle(e){
   var html = '<button type="button" class="back" id="back">' + ICO.izq + 'Volver</button>';
   html += '<p class="tag">' + esc(e.cat) + ' · ' + esc(e.zona) + '</p><h1>' + esc(e.t) + '</h1>';
   html += '<p class="det-meta">' + (h ? '<span>' + esc(h.txt) + '</span> · ' : '') + '<span>' + esc(e.lugarCorto) + '</span> · ' + precio(e) + '</p>';
+  if(!EN_DATOS[e.id]) html += '<p class="gone">Ya no figura en la agenda actual</p>';
 
-  var maps = mapsHref(e);
+  var maps = mapsHref(e), on = guardado(e.id);
   html += '<div class="actions">' +
     '<a class="act act-main" href="' + esc(icsHref(e)) + '" download="' + esc(e.id) + '.ics" id="ics">' + ICO.cal + 'Agregar al calendario</a>' +
     (maps ? '<a class="act act-alt" href="' + esc(maps) + '" target="_blank" rel="noopener noreferrer" id="maps">' + ICO.mapa + 'Cómo llegar</a>' : '') +
-    '</div>';
+    '</div><div class="actions actions-2">' +
+    '<button type="button" class="act act-alt act-save" id="save" data-id="' + esc(e.id) + '" aria-pressed="' + on + '">' + ICO.marca + '<span>' + (on ? 'Guardado' : 'Guardar') + '</span></button>' +
+    '<button type="button" class="act act-alt" id="share">' + ICO.share + 'Compartir</button>' +
+    '</div>' +
+    '<button type="button" class="text-btn hide-btn" id="hide">' + (oculto(e) ? 'Volver a mostrar' : 'No me interesa') + '</button>';
 
   html += '<dl class="facts">' +
     '<div class="fact"><dt>Cuándo</dt><dd>' + esc(e.cuando) + '</dd></div>' +
@@ -520,22 +791,31 @@ function renderDetalle(e){
 function actual(){
   var m = location.hash.match(/^#evento-(.+)$/);
   if(!m) return null;
-  var id = decodeURIComponent(m[1]);
-  return EVENTOS.filter(function(x){ return x.id === id; })[0] || null;
+  var id;
+  try{ id = decodeURIComponent(m[1]); }catch(_){ return null; }
+  return buscarEv(id);
 }
 function render(){
   if(!DATA) return;
   var e = actual();
   if(e){
     renderDetalle(e);
-    elLista.hidden = true; elDet.hidden = false;
+    elLista.hidden = true; elPlanes.hidden = true; elDet.hidden = false;
     window.scrollTo(0, 0);
   } else {
     desdeLista = false;
-    document.title = 'Eventos';
-    elDet.hidden = true; elLista.hidden = false;
-    moverIndicador(false);
-    window.scrollTo(0, listScroll);
+    elDet.hidden = true;
+    if(vista === 'planes'){
+      document.title = 'Mis planes · Eventos';
+      renderPlanes();
+      elLista.hidden = true; elPlanes.hidden = false;
+      window.scrollTo(0, planesScroll);
+    } else {
+      document.title = 'Eventos';
+      elPlanes.hidden = true; elLista.hidden = false;
+      moverIndicador(false);
+      window.scrollTo(0, listScroll);
+    }
   }
 }
 /* Lista -> detalle entra desde la derecha; volver entra desde la izquierda. */
@@ -547,7 +827,7 @@ function transicion(dir, fn){
     return;
   }
   fn();
-  var v = elDet.hidden ? elLista : elDet;
+  var v = !elDet.hidden ? elDet : !elPlanes.hidden ? elPlanes : elLista;
   if(!v.animate) return;
   if(reduce.matches) v.animate([{opacity:0},{opacity:1}], {duration:120});
   else v.animate([{opacity:0, transform:'translateX(' + (dir === 'back' ? -24 : 24) + 'px)'},{opacity:1, transform:'none'}],
@@ -589,13 +869,21 @@ $('sheetClear').addEventListener('click', function(){ cats = {}; filtrosCambiaro
 elGroups.addEventListener('click', function(ev){
   var b = ev.target.closest('.grp'); if(!b) return;
   if(cats[b.dataset.g]) delete cats[b.dataset.g]; else cats[b.dataset.g] = true;
+  guardarFiltros();
   renderLista(); // la hoja queda abierta; solo se actualiza el botón
   b.setAttribute('aria-checked', String(!!cats[b.dataset.g]));
 });
 document.addEventListener('keydown', function(ev){
   if(ev.key !== 'Escape') return;
   if(!elSheetWrap.hidden && elSheetWrap.classList.contains('open')){ cerrarHoja(); return; }
-  if(!$('searchBar').hidden) cerrarBusqueda();
+  if(!elPlanes.hidden){ cerrarPlanes(); return; }
+  if(!$('searchBar').hidden && !elLista.hidden) cerrarBusqueda();
+});
+$('openPlanes').addEventListener('click', abrirPlanes);
+$('closePlanes').addEventListener('click', cerrarPlanes);
+elPlanesList.addEventListener('click', function(ev){
+  if(clickMarca(ev)) return;
+  if(ev.target.closest('[data-go]')){ planesScroll = window.scrollY; desdeLista = true; }
 });
 $('openSearch').addEventListener('click', abrirBusqueda);
 $('closeSearch').addEventListener('click', cerrarBusqueda);
@@ -607,6 +895,9 @@ elQ.addEventListener('input', function(){
   if(was && !query) moverIndicador('start');
 });
 elResults.addEventListener('click', function(ev){
+  if(clickMarca(ev)) return;
+  var u = ev.target.closest('[data-unhide]');
+  if(u){ mostrar(u.dataset.unhide); return; }
   if(ev.target.closest('[data-reset]')){ limpiar(); return; }
   if(ev.target.closest('[data-next]')){ elegirDia(proximoConPlanes(dia)); return; }
   if(ev.target.closest('[data-go]')){ listScroll = window.scrollY; desdeLista = true; }
@@ -615,6 +906,9 @@ elDet.addEventListener('click', function(ev){
   var t = ev.target.closest('button'); if(!t) return;
   if(t.id === 'back'){ volver(); return; }
   var e = actual(); if(!e) return;
+  if(t.id === 'save'){ alternarGuardado(e, t); return; }
+  if(t.id === 'share'){ compartir(e); return; }
+  if(t.id === 'hide'){ if(oculto(e)){ mostrar(e.id); t.textContent = 'No me interesa'; } else ocultar(e); return; }
   var list = navList(e), i = list.indexOf(e), j = t.id === 'prev' ? i - 1 : t.id === 'next' ? i + 1 : -1;
   if(j < 0 || j >= list.length) return;
   transicion(j > i ? 'fwd' : 'back', function(){
@@ -635,9 +929,16 @@ function cargar(){
     .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function(d){
       DATA = d;
-      var h = iso(hoy());
-      EVENTOS = (Array.isArray(d.eventos) ? d.eventos : [])
-        .filter(function(e){ return e && e.id && e.ini && e.fin && e.fin >= h; });
+      var h = iso(hoy()), todos = (Array.isArray(d.eventos) ? d.eventos : [])
+        .filter(function(e){ return e && e.id && e.ini && e.fin; });
+      // Los guardados que siguen en events.json se refrescan con la versión nueva.
+      EN_DATOS = {};
+      todos.forEach(function(e){
+        EN_DATOS[e.id] = true;
+        if(ST.guardados[e.id]) ST.guardados[e.id].ev = copia(e);
+      });
+      escribir();
+      EVENTOS = todos.filter(function(e){ return e.fin >= h; });
       var ini = d.desde && d.desde > h ? d.desde : h, fin = d.hasta || iso(addDays(hoy(), 30));
       if(ini > fin) ini = d.desde || h;
       DIAS = [];
@@ -645,7 +946,7 @@ function cargar(){
       dia = DIAS[0] || h;
       if(!hayPlanes(dia)) dia = proximoConPlanes(dia) || dia;
       armarTira();
-      renderHeader(); banners(); renderLista();
+      renderHeader(); banners(); renderLista(); renderBadge();
       moverIndicador('start');
       requestAnimationFrame(function(){ elStrip.classList.add('ready'); });
       render();
@@ -658,6 +959,9 @@ function cargar(){
       $('retry').addEventListener('click', function(){ elStrip.hidden = false; elFilters.hidden = false; cargar(); });
     });
 }
+leer();
+limpiarVencidos();
+restaurarFiltros();
 cargar();
 
 if('serviceWorker' in navigator){
