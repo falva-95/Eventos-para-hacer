@@ -1,7 +1,7 @@
 {
-  "name": "Eventos",
-  "short_name": "Eventos",
-  "description": "Eventos de los próximos 30 días en CABA y zona norte",
+  "name": "Planazo",
+  "short_name": "Planazo",
+  "description": "Planazo: salidas de los próximos 30 días en CABA y zona norte",
   "lang": "es-AR",
   "dir": "ltr",
   "id": "./",

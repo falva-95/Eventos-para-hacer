@@ -1,4 +1,4 @@
-# Eventos para hacer
+# Planazo (antes "Eventos para hacer")
 
 App instalable (PWA) con los eventos de los próximos 30 días en CABA y zona norte.
 
