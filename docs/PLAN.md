@@ -36,7 +36,7 @@
 **Verificación:** Playwright a 390×844 en claro y oscuro, sin errores de consola.
 
 ### Tarea 2: Capa PWA (subagente)
-**Archivos:** `public/manifest.webmanifest`, `public/sw.js`, `public/icons/*` (192, 512, maskable 512, apple-touch 180), `scripts/make-icons.mjs` (talón de Planazo; antes `make-icons.py`)
+**Archivos:** `public/manifest.webmanifest`, `public/sw.js`, `public/icons/*` (192, 512, maskable 512, apple-touch 180), `scripts/make-icons.mjs` (talón de Planazos; antes `make-icons.py`)
 - manifest: name "Eventos", short_name "Eventos", lang es-AR, display standalone, start_url `./`, theme `#0d6b6b`, bg `#f4f1ec`.
 - sw.js: precache shell versionado; network-first para `events.json`; stale-while-revalidate para Google Fonts.
 **Verificación:** Playwright: tras primera carga, `context.setOffline(true)` y recarga muestra eventos.

@@ -839,7 +839,7 @@ function renderDetalle(e){
     '<span class="pos">' + (idx + 1) + ' de ' + list.length + '</span>' +
     '<button type="button" id="next"' + (idx >= list.length-1 ? ' disabled' : '') + '>Siguiente' + ICO.der + '</button></div>';
   elDet.innerHTML = html;
-  document.title = e.t + ' · Planazo';
+  document.title = e.t + ' · Planazos';
 }
 
 /* ---------- router ---------- */
@@ -864,12 +864,12 @@ function render(){
     elTabs.hidden = false;
     marcarTabs();
     if(vista === 'planes'){
-      document.title = 'Mis planes · Planazo';
+      document.title = 'Mis planes · Planazos';
       renderPlanes();
       elLista.hidden = true; elPlanes.hidden = false;
       window.scrollTo(0, planesScroll);
     } else {
-      document.title = 'Planazo';
+      document.title = 'Planazos';
       elPlanes.hidden = true; elLista.hidden = false;
       moverIndicador(false);
       window.scrollTo(0, listScroll);

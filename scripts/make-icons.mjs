@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Genera los iconos de Planazo (el talón: entrada con troquel que dice "hoy").
+// Genera los iconos de Planazos (el talón: entrada con troquel que dice "hoy").
 // Uso: node scripts/make-icons.mjs   (escribe en public/icons/; usa el Chromium de Playwright
 // y la fuente Bricolage Grotesque de Google Fonts para el "hoy").
 import { createRequire } from 'node:module';
