@@ -304,7 +304,8 @@ function moverIndicador(scroll){
 
 /* ---------- lista ---------- */
 function renderHeader(){
-  elSub.textContent = 'Actualización ' + diaMes(DATA.actualizado);
+  // Sin fecha arriba: leía como app abandonada. La fecha queda en el pie y el aviso de +20 días.
+  elSub.textContent = ''; elSub.hidden = true;
   elFoot.innerHTML = '<p>Actualizado el ' + esc(fmtLarga(DATA.actualizado)) + '</p>' +
     (DATA.nota ? '<p>' + esc(DATA.nota) + '</p>' : '');
 }
@@ -978,7 +979,7 @@ window.addEventListener('resize', function(){ if(!elLista.hidden) moverIndicador
 
 /* ---------- carga ---------- */
 function cargar(){
-  elSub.textContent = 'Cargando eventos…';
+  elSub.textContent = 'Cargando eventos…'; elSub.hidden = false;
   elResults.innerHTML = '';
   fetch('./events.json', {cache: 'no-cache'})
     .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
