@@ -9,16 +9,17 @@
   --ease-out:cubic-bezier(0.23, 1, 0.32, 1);
   --ease-drawer:cubic-bezier(0.32, 0.72, 0, 1);
   --tabbar-h:56px;
+  --logo-papel:#0d6b6b; --logo-sombra:#0a5050; --logo-tinta:#f4f1ec;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#12191d; --card:#1b252b; --ink:#e8eef0; --muted:#9aa9b0; --line:rgba(232,238,240,.10);
   --accent:#4cc3c3; --accent-ink:#0b1417;
-  --ok:#6fd08f; --ok-bg:#183626; --warn:#f0c46a; --warn-bg:#3a2e12; --paid:#f0a595; --paid-bg:#3d221c; color-scheme:dark;}}
+  --ok:#6fd08f; --ok-bg:#183626; --warn:#f0c46a; --warn-bg:#3a2e12; --paid:#f0a595; --paid-bg:#3d221c; --logo-papel:#f4f1ec; --logo-sombra:#06302f; --logo-tinta:#0d6b6b; color-scheme:dark;}}
 :root[data-theme="dark"]{
   --bg:#12191d; --card:#1b252b; --ink:#e8eef0; --muted:#9aa9b0; --line:rgba(232,238,240,.10);
   --accent:#4cc3c3; --accent-ink:#0b1417;
-  --ok:#6fd08f; --ok-bg:#183626; --warn:#f0c46a; --warn-bg:#3a2e12; --paid:#f0a595; --paid-bg:#3d221c; color-scheme:dark;}
+  --ok:#6fd08f; --ok-bg:#183626; --warn:#f0c46a; --warn-bg:#3a2e12; --paid:#f0a595; --paid-bg:#3d221c; --logo-papel:#f4f1ec; --logo-sombra:#06302f; --logo-tinta:#0d6b6b; color-scheme:dark;}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--body);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
@@ -49,8 +50,14 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
 
 /* Encabezado */
 .head-row{display:flex;align-items:center;gap:8px;min-height:44px}
-.head h1{font-size:28px;line-height:1.1;font-weight:600;letter-spacing:-.015em;flex:1}
+.head h1{font-size:28px;line-height:1.1;font-weight:600;letter-spacing:-.015em;flex:0 1 auto}
 .sub{margin:4px 0 0;color:var(--muted);font-size:14px}
+#headTitle .sub{margin:0 0 0 auto;font-size:13px;text-align:right;flex:none}
+/* Logo: el talón. En claro, papel teal con tinta crema; en oscuro, al revés. */
+.logo{width:46px;height:33px;flex:none;margin-left:-4px}
+.logo-papel{fill:var(--logo-papel)} .logo-sombra{fill:var(--logo-sombra)}
+.logo-tinta{fill:var(--logo-tinta)} .logo-troquel{stroke:var(--logo-tinta)}
+.logo text{font-family:var(--display);font-weight:800;font-size:18px}
 /* Contador de Mis planes, sobre el ícono de la pestaña */
 .badge{
   position:absolute;top:-5px;left:12px;min-width:16px;height:16px;padding:0 4px;border-radius:8px;

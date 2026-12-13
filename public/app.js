@@ -304,7 +304,7 @@ function moverIndicador(scroll){
 
 /* ---------- lista ---------- */
 function renderHeader(){
-  elSub.textContent = (DATA.zonas || 'CABA y zona norte') + ' · actualizado el ' + diaMes(DATA.actualizado);
+  elSub.textContent = 'Actualización ' + diaMes(DATA.actualizado);
   elFoot.innerHTML = '<p>Actualizado el ' + esc(fmtLarga(DATA.actualizado)) + '</p>' +
     (DATA.nota ? '<p>' + esc(DATA.nota) + '</p>' : '');
 }
@@ -1007,7 +1007,7 @@ function cargar(){
       render();
     })
     .catch(function(){
-      elSub.textContent = 'CABA y zona norte';
+      elSub.textContent = '';
       elStrip.hidden = true; elFilters.hidden = true;
       elResults.innerHTML = '<div class="empty"><p>No pudimos cargar los eventos. Revisá tu conexión y volvé a intentar</p>' +
         '<button type="button" class="btn-line" id="retry">Volver a intentar</button></div>';
