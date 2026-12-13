@@ -370,7 +370,7 @@
    "t": "Naesqui Fest",
    "zona": "CABA",
    "lugarCorto": "Villa Ortúzar",
-   "cat": "Libros y música",
+   "cat": "Arte y libros",
    "ini": "2026-12-05",
    "fin": "2026-12-05",
    "cuando": "Sábado 5 de diciembre, desde las 16 h",
@@ -546,7 +546,7 @@
    "id": "sonido-konex-dic5",
    "t": "Sonido Konex: Buenos Vampiros, Nina Suárez y Tomates en Verano",
    "zona": "CABA",
-   "barrio": "Abasto",
+   "barrio": "Balvanera",
    "lugarCorto": "Ciudad Cultural Konex, Abasto",
    "cat": "Música",
    "ini": "2026-12-05",
@@ -665,7 +665,7 @@
    "t": "Tango para tres",
    "zona": "Zona norte",
    "lugarCorto": "Auditorio municipal, Tigre",
-   "cat": "Espectáculo",
+   "cat": "Danza",
    "ini": "2026-12-05",
    "fin": "2026-12-05",
    "cuando": "Sábado 5 de diciembre, 20 h",
@@ -769,7 +769,7 @@
    "t": "Villa Ocampo",
    "zona": "Zona norte",
    "lugarCorto": "Beccar",
-   "cat": "Casa museo",
+   "cat": "Museo y paseo",
    "ini": "2026-12-05",
    "fin": "2026-12-31",
    "cuando": "Viernes 12:30 a 18 h. Sábados, domingos y feriados 10 a 19 h",
@@ -880,7 +880,7 @@
      "Festival Viví Circular"
     ]
    ],
-   "barrio": "Villa Urquiza"
+   "barrio": "Vicente López"
   },
   {
    "id": "aguirre-york",
@@ -956,7 +956,7 @@
    "t": "Belgrano cobra vida en el Museo",
    "zona": "CABA",
    "lugarCorto": "Museo Casa Rosada",
-   "cat": "Teatro musical",
+   "cat": "Teatro",
    "ini": "2026-12-06",
    "fin": "2026-12-06",
    "cuando": "Domingo 6 de diciembre, 17 h",
@@ -1269,7 +1269,7 @@
    "t": "Consejo en vivo",
    "zona": "CABA",
    "lugarCorto": "Costanera Sur",
-   "cat": "Sin confirmar",
+   "cat": "Running",
    "ini": "2026-12-07",
    "fin": "2026-12-07",
    "cuando": "Lunes 7 de diciembre, según la agenda oficial",
@@ -1291,7 +1291,7 @@
      "Carrera Consejo, Consejo Profesional de Ciencias Económicas"
     ]
    ],
-   "barrio": "Costanera"
+   "barrio": "Puerto Madero"
   },
   {
    "id": "festum-schussheim-rivarola",
@@ -1872,7 +1872,8 @@
      "https://buenosaires.gob.ar/sites/default/files/2026-11/Muestras%20PCB.pdf",
      "Muestras de centros culturales (PDF oficial)"
     ]
-   ]
+   ],
+   "barrio": "Varios"
   },
   {
    "zona": "CABA",
@@ -2844,7 +2845,8 @@
      "https://buenosaires.gob.ar/eventos-etiquetas/10",
      "Eventos de la Ciudad, buenosaires.gob.ar"
     ]
-   ]
+   ],
+   "barrio": "Varios"
   },
   {
    "id": "cena-carmen-exmasterchef-dic17",
@@ -3279,7 +3281,7 @@
    "t": "La Noche de las Librerías",
    "zona": "CABA",
    "lugarCorto": "Av. Corrientes",
-   "cat": "Libros",
+   "cat": "Arte y libros",
    "ini": "2026-12-19",
    "fin": "2026-12-19",
    "cuando": "Sábado 19 de diciembre, desde las 18 h",
@@ -3991,7 +3993,7 @@
    "pill": "USD 190",
    "id": "ano-nuevo-enero-costanera",
    "t": "Año Nuevo frente al río en Enero Costanera",
-   "barrio": "Costanera Norte",
+   "barrio": "Belgrano",
    "lugarCorto": "Enero, Costanera Norte",
    "cat": "Gastronomía",
    "ini": "2026-12-31",
@@ -4064,7 +4066,7 @@
      "San Silvestre 2025, Canal 26"
     ]
    ],
-   "barrio": "Microcentro"
+   "barrio": "San Nicolás"
   }
  ]
 }
