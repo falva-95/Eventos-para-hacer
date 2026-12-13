@@ -17,7 +17,7 @@ export const SITIO = 'https://planazos.com.ar';
 /** Autoría: va en metadatos (meta author, JSON-LD, llms.txt, humans.txt), nunca en la parte visible. */
 export const AUTOR = {
   nombre: 'Francisco Alvarado',
-  perfiles: ['https://github.com/falva-95'], // sumar LinkedIn y otros perfiles acá
+  perfiles: ['https://www.linkedin.com/in/francisco-alvarado-/', 'https://github.com/falva-95'], // sumar otros perfiles acá
 };
 const PERSONA = { '@type': 'Person', '@id': `${SITIO}/#autor`, name: AUTOR.nombre, sameAs: AUTOR.perfiles };
 export const LD_SITIO = {

@@ -110,7 +110,7 @@ test('autoría solo en metadatos: meta author, JSON-LD, llms.txt y humans.txt', 
     assert.match(html, /<meta name="author" content="Francisco Alvarado">/, p);
     const persona = ldDe(html).flatMap((o) => o['@graph'] || [o]).find((o) => o['@type'] === 'Person');
     assert.equal(persona?.name, 'Francisco Alvarado', p);
-    assert.ok(persona.sameAs.includes('https://github.com/falva-95'));
+    assert.ok(persona.sameAs.includes('https://www.linkedin.com/in/francisco-alvarado-/'));
     const body = html.slice(html.indexOf('<body'));
     assert.ok(!body.includes('Francisco Alvarado'), `no se ve en la página: ${p}`);
   }
