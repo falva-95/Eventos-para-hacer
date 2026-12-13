@@ -151,7 +151,7 @@ export function resumen(eventos, donde, hoy, hasta) {
   const top = [...tipos].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([n]) => n.toLowerCase());
   let s = `Hay ${plural(eventos.length, 'plan', 'planes')} ${donde} entre el ${diaMes(hoy)} y el ${diaMes(hasta)}`;
   s += gratis ? `, ${gratis === eventos.length ? (gratis === 1 ? 'y es gratis' : 'todos gratis') : `${gratis} ${gratis === 1 ? 'gratis' : 'gratis'}`}.` : '.';
-  if (top.length) s += ` Lo que más hay: ${top.join(' y ')}.`;
+  if (top.length) s += ` Lo que más hay: ${top.join(', seguido de ')}.`;
   if (enFinde) s += ` Este fin de semana (${dosDias(sab, dom)}): ${plural(enFinde, 'plan', 'planes')}.`;
   return s;
 }
