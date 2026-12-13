@@ -1,0 +1,25 @@
+/* Páginas del sitio (barrio, tipo de plan, evento): mismas piezas que la app, sin barra inferior. */
+body.web .wrap{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+.web-head{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin-bottom:8px}
+.marca{display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font-family:var(--display);font-size:22px;font-weight:600;letter-spacing:-.015em}
+.abrir{font-weight:600;font-size:15px;text-decoration:none;color:var(--accent);padding:10px 0}
+.migas ol{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:2px 0;font-size:14px;color:var(--muted)}
+.migas li:not(:last-child)::after{content:"/";margin:0 8px;color:var(--line)}
+.migas a{color:var(--muted)}
+.migas [aria-current]{color:var(--ink-2);max-width:28ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.web h1{font-size:30px;line-height:1.1;font-weight:600;letter-spacing:-.015em;margin:12px 0 8px}
+.intro{margin:0 0 8px;font-size:17px;color:var(--ink-2);max-width:62ch}
+.sub-h{font-size:15px;font-weight:600;margin:20px 0 6px}
+.vecinos{margin:16px 0 6px;color:var(--muted);font-size:15px}
+.vacio{color:var(--muted);margin:24px 0}
+.dia{margin-top:28px}
+.agenda{list-style:none;margin:0;padding:0}
+.web .item .row{padding-right:0}
+.web-det h2{font-size:18px;font-weight:600;margin:32px 0 8px}
+.web-det .lead{font-size:18px;line-height:1.45;margin:12px 0 0;max-width:62ch}
+.web-det .banner{margin-top:8px}
+.fuentes{margin:0;padding-left:20px}
+.fuentes li{margin:4px 0}
+.web .actions{margin:20px 0 4px}
+.web-foot{margin-top:56px}
+.web-foot .explorar{margin:0 0 24px;padding:0;border:0}

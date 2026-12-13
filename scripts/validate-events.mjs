@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 // Validador y podador de public/events.json. ESM, Node 22, sin dependencias.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { resolve } from 'node:path';
+import { resolve, dirname, relative } from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { ubicar, categoria, CATEGORIAS, norm } from './lugares.mjs';
 
 const CAMPOS_TEXTO = ['id', 't', 'zona', 'lugarCorto', 'cat', 'cuando', 'lugar', 'dir', 'precioTxt', 'res', 'desc'];
 const PRECIOS = ['gratis', 'confirmar', 'pago'];
@@ -41,6 +43,17 @@ function validarEvento(e, i, vistos) {
   if (!iniOk) err(`el campo "ini" no es una fecha válida AAAA-MM-DD (${JSON.stringify(e.ini)}).`);
   if (!finOk) err(`el campo "fin" no es una fecha válida AAAA-MM-DD (${JSON.stringify(e.fin)}).`);
   if (iniOk && finOk && e.ini > e.fin) err(`"ini" (${e.ini}) es posterior a "fin" (${e.fin}).`);
+
+  if (textoNoVacio(e.cat) && !categoria(e.cat)) {
+    err(`la categoría ${JSON.stringify(e.cat)} no está en la lista. Usá una de: ${CATEGORIAS.join(', ')}.`);
+  }
+  if (textoNoVacio(e.zona)) {
+    const u = ubicar(e);
+    if (u.error) err(u.error);
+    else if (u.partido === 'San Isidro' && e.muni !== 'San Isidro') err('es del partido de San Isidro: agregá "muni": "San Isidro".');
+    else if (e.muni && u.partido && e.muni !== u.partido) err(`"muni" dice ${JSON.stringify(e.muni)} pero ${u.barrio} es del partido de ${u.partido}.`);
+    else if (e.muni && !u.partido && !u.varios) err('"muni" solo va en eventos de zona norte.');
+  }
 
   if (!PRECIOS.includes(e.precio)) err(`el campo "precio" tiene que ser ${PRECIOS.join(', ')} (vino ${JSON.stringify(e.precio)}).`);
 
@@ -90,6 +103,52 @@ export function prune(data, hoy) {
   return { ...structuredClone(data), eventos };
 }
 
+/** Eventos que pasan al archivo al podar: los que ya terminaron. */
+export function terminados(data, hoy) {
+  return data.eventos.filter((e) => e.fin < hoy);
+}
+
+const restarDias = (iso, n) => new Date(Date.parse(`${iso}T00:00:00Z`) - n * 864e5).toISOString().slice(0, 10);
+
+/**
+ * Archivo de eventos pasados (data/pasados.json): el sitio les mantiene la página
+ * unos 30 días con el cartel "Ya pasó". Suma los nuevos terminados y descarta los
+ * que terminaron hace más de 30 días.
+ */
+export function archivar(pasados, nuevos, hoy) {
+  const porId = new Map((pasados?.eventos || []).map((e) => [e.id, e]));
+  for (const e of nuevos) porId.set(e.id, structuredClone(e));
+  const limite = restarDias(hoy, 30);
+  const eventos = [...porId.values()].filter((e) => e.fin >= limite).sort((a, b) => (a.fin < b.fin ? -1 : a.fin > b.fin ? 1 : 0));
+  return { actualizado: hoy, eventos };
+}
+
+/**
+ * Avisos (no errores) cuando un evento que ya estaba aparece con otro id: la página
+ * /evento/<id>/ cambia de dirección y Google pierde lo que había indexado.
+ */
+export function avisosIds(anterior, actual) {
+  if (!anterior?.eventos) return [];
+  const clave = (e) => `${norm(e.t)}|${norm(e.lugarCorto)}`;
+  const previos = new Map(anterior.eventos.map((e) => [clave(e), e.id]));
+  const ids = new Set(anterior.eventos.map((e) => e.id));
+  const avisos = [];
+  for (const e of actual.eventos) {
+    const antes = previos.get(clave(e));
+    if (antes && antes !== e.id && !ids.has(e.id)) avisos.push(`"${e.t}" antes tenía id "${antes}" y ahora "${e.id}". Si es el mismo evento, conservá "${antes}".`);
+  }
+  return avisos;
+}
+
+function leerVersionGit(archivo) {
+  try {
+    const dir = dirname(resolve(archivo));
+    const raiz = execFileSync('git', ['rev-parse', '--show-toplevel'], { cwd: dir, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    const rel = relative(raiz, resolve(archivo)).split('\\').join('/');
+    return JSON.parse(execFileSync('git', ['show', `HEAD:${rel}`], { cwd: raiz, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 64 << 20 }));
+  } catch { return null; }
+}
+
 function main(argv) {
   const args = argv.slice(2);
   const i = args.indexOf('--prune');
@@ -112,7 +171,14 @@ function main(argv) {
     for (const e of errores) console.error(`- ${e}`);
     return 1;
   }
+  for (const a of avisosIds(leerVersionGit(archivo), data)) console.warn(`Aviso: ${a}`);
   if (hoy) {
+    const archivoPasados = resolve(dirname(resolve(archivo)), '..', 'data', 'pasados.json');
+    let pasados = null;
+    try { pasados = JSON.parse(readFileSync(archivoPasados, 'utf8')); } catch { /* todavía no existe */ }
+    const nuevo = archivar(pasados, terminados(data, hoy), hoy);
+    mkdirSync(dirname(archivoPasados), { recursive: true });
+    writeFileSync(archivoPasados, JSON.stringify(nuevo, null, 1) + '\n');
     data = prune(data, hoy);
     writeFileSync(archivo, JSON.stringify(data, null, 1) + '\n');
   }

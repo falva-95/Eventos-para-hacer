@@ -175,12 +175,12 @@ async function day(p, d){ await p.click(`.day[data-d="${d}"]`); await wait(p, 45
     await p.evaluate(() => { window.__shareMode = 'none'; });
     await p.click('#share'); await wait(p, 300);
     ok(await p.$eval('#toastMsg', e => e.textContent) === 'Link copiado', 'share fallback toast Link copiado');
-    ok(await p.evaluate(() => navigator.clipboard.readText()) === BASE + '#evento-nelken-line', 'clipboard has event url');
+    ok(await p.evaluate(() => navigator.clipboard.readText()) === BASE + 'evento/nelken-line/', 'clipboard has event url');
     await p.evaluate(() => { window.__shareMode = 'ok'; });
     await p.click('#share'); await wait(p, 200);
     const sh = await p.evaluate(() => window.__shared);
     const ev = EVENTS.eventos.find(e => e.id === 'nelken-line');
-    ok(sh && sh.url === BASE + '#evento-nelken-line' && sh.title === ev.t && sh.text === ev.res + ' · ' + ev.cuando + ' · ' + ev.lugarCorto, 'navigator.share called with right data');
+    ok(sh && sh.url === BASE + 'evento/nelken-line/' && sh.title === ev.t && sh.text === ev.res + ' · ' + ev.cuando + ' · ' + ev.lugarCorto, 'navigator.share called with right data');
     await p.evaluate(() => { window.__shareMode = 'abort'; });
     await p.click('#share'); await wait(p, 300);
 
@@ -190,7 +190,7 @@ async function day(p, d){ await p.click(`.day[data-d="${d}"]`); await wait(p, 45
     ok(ics.includes('DTSTART;TZID=America/Argentina/Buenos_Aires:20261205T190000') && ics.includes('DTEND;TZID=America/Argentina/Buenos_Aires:20261205T210000'), 'timed DTSTART/DTEND with TZID');
     ok(ics.includes('BEGIN:VTIMEZONE') && ics.includes('TZOFFSETTO:-0300'), 'VTIMEZONE Buenos Aires');
     ok(/BEGIN:VALARM\r\nACTION:DISPLAY\r\nDESCRIPTION:[^\r]+\r\nTRIGGER:-PT2H\r\nEND:VALARM/.test(ics), 'VALARM -PT2H');
-    ok(ics.includes('URL:' + BASE + '#evento-nelken-line'), 'URL line');
+    ok(ics.includes('URL:' + BASE + 'evento/nelken-line/'), 'URL line');
     await p.goto(BASE + '#evento-lerner-si'); await wait(p, 500);
     ics = await icsOf();
     ok(ics.includes('DTSTART;VALUE=DATE:20261206') && ics.includes('TRIGGER;RELATED=START:-PT15H') && !ics.includes('VTIMEZONE') && !ics.includes('TRIGGER:-PT2H'), 'all-day with -PT15H');

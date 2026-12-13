@@ -1,5 +1,7 @@
 {
-  "outputDirectory": "public",
+  "buildCommand": "node scripts/build-site.mjs",
+  "outputDirectory": "dist",
+  "crons": [{ "path": "/api/redeploy", "schedule": "0 6 * * *" }],
   "headers": [
     {
       "source": "/sw.js",
@@ -15,6 +17,10 @@
     {
       "source": "/manifest.webmanifest",
       "headers": [{ "key": "Content-Type", "value": "application/manifest+json" }]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
     }
   ]
 }

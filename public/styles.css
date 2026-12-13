@@ -414,3 +414,15 @@ button.act{cursor:pointer;flex-basis:0;flex-grow:1}
   .toast,.toast.show{transform:none}
   .ocultos[open] .row-o{animation:fade 120ms linear!important}
 }
+
+/* Explorar: enlaces a las páginas por barrio, tipo y momento (home y pie de las páginas) */
+.explorar{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.explorar h2{font-size:18px;font-weight:600;color:var(--ink);margin:0 0 4px}
+.explorar h3,.web-foot .explorar h2{font-family:var(--body);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:20px 0 6px}
+.explorar p{margin:0 0 8px}
+.enlaces{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px}
+.enlaces li{white-space:nowrap}
+.enlaces a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;font-weight:500}
+.enlaces a:hover{text-decoration-color:currentColor}
+.enlaces .c{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+.explorar > p:last-child{margin-top:20px}
