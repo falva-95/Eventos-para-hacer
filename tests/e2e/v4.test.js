@@ -36,7 +36,7 @@ const item = id => `.agenda .item:has(a.row[href="#evento-${id}"])`;
     ok(tabSt[0][0] === ink && tabSt[0][1] === '600' && tabSt[1][0] !== ink && tabSt[1][1] === '500', 'active ink/600, inactive muted/500');
     ok(tabSt.every(t => t[2] === 'rgba(0, 0, 0, 0)' && t[3] === '12px'), 'no fill behind tabs, 12px labels');
     ok(await p.$eval('#headTitle', e => e.querySelectorAll('button').length === 0) && await p.$('#openSearch') === null && await p.$('#openPlanes') === null, 'header has no icon buttons');
-    ok(await p.isVisible('#sub'), 'header keeps subtitle');
+    ok(await p.isHidden('#sub'), 'header shows no update date once loaded');
 
     // --- Última fila y pie no quedan tapados
     await p.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight)); await wait(p, 200);

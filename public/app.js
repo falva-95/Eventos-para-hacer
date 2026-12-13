@@ -304,7 +304,8 @@ function moverIndicador(scroll){
 
 /* ---------- lista ---------- */
 function renderHeader(){
-  elSub.textContent = (DATA.zonas || 'CABA y zona norte') + ' · actualizado el ' + diaMes(DATA.actualizado);
+  // Sin fecha arriba: leía como app abandonada. La fecha queda en el pie y el aviso de +20 días.
+  elSub.textContent = ''; elSub.hidden = true;
   elFoot.innerHTML = '<p>Actualizado el ' + esc(fmtLarga(DATA.actualizado)) + '</p>' +
     (DATA.nota ? '<p>' + esc(DATA.nota) + '</p>' : '');
 }
@@ -839,7 +840,7 @@ function renderDetalle(e){
     '<span class="pos">' + (idx + 1) + ' de ' + list.length + '</span>' +
     '<button type="button" id="next"' + (idx >= list.length-1 ? ' disabled' : '') + '>Siguiente' + ICO.der + '</button></div>';
   elDet.innerHTML = html;
-  document.title = e.t + ' · Planazo';
+  document.title = e.t + ' · Planazos';
 }
 
 /* ---------- router ---------- */
@@ -864,12 +865,12 @@ function render(){
     elTabs.hidden = false;
     marcarTabs();
     if(vista === 'planes'){
-      document.title = 'Mis planes · Planazo';
+      document.title = 'Mis planes · Planazos';
       renderPlanes();
       elLista.hidden = true; elPlanes.hidden = false;
       window.scrollTo(0, planesScroll);
     } else {
-      document.title = 'Planazo';
+      document.title = 'Planazos';
       elPlanes.hidden = true; elLista.hidden = false;
       moverIndicador(false);
       window.scrollTo(0, listScroll);
@@ -978,7 +979,7 @@ window.addEventListener('resize', function(){ if(!elLista.hidden) moverIndicador
 
 /* ---------- carga ---------- */
 function cargar(){
-  elSub.textContent = 'Cargando eventos…';
+  elSub.textContent = 'Cargando eventos…'; elSub.hidden = false;
   elResults.innerHTML = '';
   fetch('./events.json', {cache: 'no-cache'})
     .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
@@ -1007,7 +1008,7 @@ function cargar(){
       render();
     })
     .catch(function(){
-      elSub.textContent = 'CABA y zona norte';
+      elSub.textContent = '';
       elStrip.hidden = true; elFilters.hidden = true;
       elResults.innerHTML = '<div class="empty"><p>No pudimos cargar los eventos. Revisá tu conexión y volvé a intentar</p>' +
         '<button type="button" class="btn-line" id="retry">Volver a intentar</button></div>';
