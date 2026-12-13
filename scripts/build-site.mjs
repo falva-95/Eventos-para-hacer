@@ -14,6 +14,23 @@ import { validate } from './validate-events.mjs';
 import { ubicar, tipoDe, TIPOS, PARTIDOS, FOCO_CABA, slug, norm } from './lugares.mjs';
 
 export const SITIO = 'https://planazos.com.ar';
+/** Autoría: va en metadatos (meta author, JSON-LD, llms.txt, humans.txt), nunca en la parte visible. */
+export const AUTOR = {
+  nombre: 'Francisco Alvarado',
+  perfiles: ['https://github.com/falva-95'], // sumar LinkedIn y otros perfiles acá
+};
+const PERSONA = { '@type': 'Person', '@id': `${SITIO}/#autor`, name: AUTOR.nombre, sameAs: AUTOR.perfiles };
+export const LD_SITIO = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', '@id': `${SITIO}/#sitio`, name: 'Planazos', url: `${SITIO}/`, inLanguage: 'es-AR', description: 'Agenda de salidas de los próximos 30 días en CABA y zona norte.', creator: { '@id': `${SITIO}/#autor` }, publisher: { '@id': `${SITIO}/#org` } },
+    { '@type': 'Organization', '@id': `${SITIO}/#org`, name: 'Planazos', url: `${SITIO}/`, logo: `${SITIO}/icons/icon-512.png`, founder: { '@id': `${SITIO}/#autor` } },
+    PERSONA,
+  ],
+};
+export const headAutor = () => `<meta name="author" content="${esc(AUTOR.nombre)}">\n<link rel="author" href="/humans.txt">\n${jsonLd(LD_SITIO)}`;
+export const humansTxt = () => `/* TEAM */\nHecho por: ${AUTOR.nombre}\n${AUTOR.perfiles.map((u) => `Perfil: ${u}`).join('\n')}\nDesde: Buenos Aires, Argentina\n\n/* SITE */\nIdioma: español rioplatense\nHecho con: HTML, CSS y JavaScript sin frameworks, Vercel\n`;
+
 export const MIN_INDEXAR = 3; // menos planes que esto: la página existe pero no se indexa
 const INDEXNOW_KEY = '5f3c9a1e7b2d4c8e9a6f1b3d5e7c9a2b';
 const TZ = 'America/Argentina/Buenos_Aires';
@@ -193,6 +210,7 @@ ${index ? '' : '<meta name="robots" content="noindex, follow">\n'}<meta property
 <link rel="stylesheet" href="/web.css">
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
+${headAutor()}
 ${[...ldMigas, ...ld].map(jsonLd).join('\n')}
 </head>
 <body class="web">
@@ -439,6 +457,9 @@ ${linksPartidos.filter((x) => x.c).map(l).join('\n')}
 ## Datos
 - [events.json](${SITIO}/events.json): todos los eventos vigentes en JSON (id, título, zona, barrio, categoría, fechas, horario, lugar, dirección, precio, resumen, fuentes).
 - [Cómo armamos la agenda](${SITIO}/sobre/)
+
+## Autor
+Hecho por ${AUTOR.nombre}: ${AUTOR.perfiles.join(', ')}.
 `;
 }
 
@@ -479,8 +500,9 @@ export async function build({ raiz, out, hoy }) {
     writeFileSync(f, p.html);
   }
   const home = readFileSync(join(pub, 'index.html'), 'utf8');
-  if (!home.includes('<!--explorar-->')) throw new Error('public/index.html no tiene el marcador <!--explorar-->');
-  writeFileSync(join(out, 'index.html'), home.replace('<!--explorar-->', explorarHome(r.links, r.vigentes, r.hasta)));
+  for (const m of ['<!--explorar-->', '<!--autor-->']) if (!home.includes(m)) throw new Error(`public/index.html no tiene el marcador ${m}`);
+  writeFileSync(join(out, 'index.html'), home.replace('<!--explorar-->', explorarHome(r.links, r.vigentes, r.hasta)).replace('<!--autor-->', headAutor()));
+  writeFileSync(join(out, 'humans.txt'), humansTxt());
   writeFileSync(join(out, '404.html'), PAGINA_404());
   writeFileSync(join(out, 'sitemap.xml'), sitemap(r.paginas, data.actualizado, hoy));
   writeFileSync(join(out, 'robots.txt'), ROBOTS);

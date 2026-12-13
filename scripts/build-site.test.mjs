@@ -104,6 +104,21 @@ test('todos los enlaces internos apuntan a algo que existe', () => {
   assert.deepEqual([...rotos], []);
 });
 
+test('autoría solo en metadatos: meta author, JSON-LD, llms.txt y humans.txt', () => {
+  for (const p of ['index.html', 'barrio/palermo/index.html', 'evento/belkis-ayon-malba/index.html']) {
+    const html = leer(p);
+    assert.match(html, /<meta name="author" content="Francisco Alvarado">/, p);
+    const persona = ldDe(html).flatMap((o) => o['@graph'] || [o]).find((o) => o['@type'] === 'Person');
+    assert.equal(persona?.name, 'Francisco Alvarado', p);
+    assert.ok(persona.sameAs.includes('https://github.com/falva-95'));
+    const body = html.slice(html.indexOf('<body'));
+    assert.ok(!body.includes('Francisco Alvarado'), `no se ve en la página: ${p}`);
+  }
+  assert.ok(!leer('index.html').includes('<!--autor-->'));
+  assert.match(leer('humans.txt'), /Hecho por: Francisco Alvarado/);
+  assert.match(leer('llms.txt'), /Hecho por Francisco Alvarado/);
+});
+
 test('sitemap, robots y llms.txt', () => {
   const sm = leer('sitemap.xml');
   assert.match(sm, /^<\?xml/);
