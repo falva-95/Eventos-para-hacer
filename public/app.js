@@ -583,7 +583,8 @@ function ocultar(e){
   toast('Ocultaste ' + e.t, 'Deshacer', function(){ mostrar(e.id); });
 }
 function mostrar(id){ delete ST.ocultos[id]; escribir(); refrescarListas(); }
-function urlEvento(e){ return location.origin + location.pathname + '#evento-' + encodeURIComponent(e.id); }
+/* Link público del evento: su página estática (con vista previa al compartir). */
+function urlEvento(e){ return location.origin + '/evento/' + encodeURIComponent(e.id) + '/'; }
 function copiarLink(url){
   var c = navigator.clipboard;
   if(c && c.writeText) c.writeText(url).then(function(){ toast('Link copiado'); }, function(){ toast('No pudimos copiar el link'); });

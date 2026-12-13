@@ -2,7 +2,7 @@
  * Subir VERSION cada vez que cambie el shell (HTML/CSS/JS/iconos) para forzar la actualizacion.
  * events.json no necesita cambio de version: va network-first.
  */
-const VERSION = 'eventos-v10';
+const VERSION = 'eventos-v11';
 const SHELL_CACHE = `shell-${VERSION}`;
 const DATA_CACHE = 'data-v1';
 const FONT_CACHE = 'fonts-v1';
@@ -59,10 +59,17 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(staleWhileRevalidate(event, req));
     return;
   }
-  if (url.origin === self.location.origin) {
+  if (url.origin !== self.location.origin) return;
+  // El shell de la app sale del cache. Las páginas del sitio (/barrio/..., /evento/..., /hoy/)
+  // y el resto de archivos van por la red, para no mostrar agendas viejas.
+  if (SHELL_PATHS.has(url.pathname)) {
     event.respondWith(cacheFirst(req));
+  } else if (req.mode === 'navigate') {
+    event.respondWith(fetch(req).catch(async () => (await caches.match('./index.html')) || Response.error()));
   }
 });
+
+const SHELL_PATHS = new Set(SHELL.map((u) => new URL(u, self.location).pathname));
 
 // Una sola clave para events.json (ignora ?v=... u otros query params de cache-busting)
 const DATA_KEY = new URL('./events.json', self.location).href;
